@@ -9,7 +9,7 @@ import time
 # --- Configuration de la page ---
 st.set_page_config(
     page_title="DataSight - Plateforme Intelligente",
-    page_icon="🏙️",
+    page_icon="public/icon-192.png",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -291,7 +291,7 @@ def main():
         
         # Sidebar
         with st.sidebar:
-            st.image("https://placehold.co/200x60/2a7ae2/ffffff?text=DataSight", use_container_width=True)
+            st.image("public/icon-512.png", use_container_width=True)
             st.write(f"Bienvenue, *{st.session_state['name']}*")
             
             st.markdown("---")
