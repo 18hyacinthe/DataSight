@@ -291,7 +291,16 @@ def main():
         
         # Sidebar
         with st.sidebar:
-            st.image("public/icon-512.png", use_container_width=True)
+            # Branding pill
+            # st.image("public/icon-512.png", use_container_width=True)
+            st.markdown(
+                """
+                <div style="background:#2a7ae2;color:white;font-weight:700;padding:12px 16px;border-radius:12px;text-align:center;font-size:20px;letter-spacing:-0.02em;">
+                    DataSight
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
             st.write(f"Bienvenue, *{st.session_state['name']}*")
             
             st.markdown("---")
