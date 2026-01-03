@@ -757,20 +757,24 @@ def main():
                 
                 # Préparer le contexte avec les données actuelles
                 try:
+                    zone_counts = df['Zone'].value_counts() if 'Zone' in df.columns else pd.Series(dtype=int)
+                    cat_counts = df['Catégorie'].value_counts() if 'Catégorie' in df.columns else pd.Series(dtype=int)
+
                     stats_context = {
                         "total_points": len(df),
-                        "zones": df['Zone'].nunique() if 'Zone' in df.columns else 0,
-                        "zones_list": df['Zone'].unique().tolist() if 'Zone' in df.columns else [],
-                        "categories": df['Catégorie'].value_counts().head(5).to_dict() if 'Catégorie' in df.columns else {},
+                        "zones": zone_counts.nunique() if not zone_counts.empty else 0,
+                        "zones_list": zone_counts.index.tolist() if not zone_counts.empty else [],
+                        "zones_top": zone_counts.head(10).to_dict() if not zone_counts.empty else {},
+                        "categories": cat_counts.head(10).to_dict() if not cat_counts.empty else {},
                         "taux_formel": f"{(len(df[df['Statut']=='Formel'])/len(df)*100):.1f}%" if 'Statut' in df.columns and len(df) > 0 else "N/A",
-                        "top_zone": df['Zone'].value_counts().index[0] if 'Zone' in df.columns and len(df) > 0 else "N/A"
+                        "top_zone": zone_counts.index[0] if not zone_counts.empty else "N/A"
                     }
                     
                     context_text = f"""
 DONNÉES DATASIGHT DISPONIBLES:
 - Total de points de vente: {stats_context['total_points']:,}
 - Nombre de zones: {stats_context['zones']}
-- Zones: {', '.join(stats_context['zones_list'][:10])}{'...' if len(stats_context['zones_list']) > 10 else ''}
+- Zones (Top): {stats_context['zones_top']}
 - Top catégories: {stats_context['categories']}
 - Taux de formalité: {stats_context['taux_formel']}
 - Zone la plus dense: {stats_context['top_zone']}
@@ -792,14 +796,40 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                 
                 st.markdown("---")
                 
+                # Fonctions utilitaires pour répondre localement
+                def try_local_answer(prompt_text: str):
+                    if df.empty:
+                        return None
+                    p = prompt_text.lower()
+                    # Compter points par zone si la zone est mentionnée
+                    if 'zone' in df.columns and ('combien' in p or 'nombre' in p or 'count' in p) and ('point' in p or 'vente' in p):
+                        for z in stats_context.get('zones_list', []):
+                            if z.lower() in p:
+                                count_z = (df['Zone'] == z).sum()
+                                return f"📍 {z}: **{count_z:,}** points de vente."
+                    # Zone la plus dense / top zone
+                    if ('zone la plus dense' in p or 'plus dense' in p or 'top zone' in p) and stats_context.get('top_zone'):
+                        topz = stats_context.get('top_zone')
+                        count_topz = stats_context.get('zones_top', {}).get(topz, 0)
+                        return f"🔥 Zone la plus dense: **{topz}** avec **{count_topz:,}** points."
+                    # Top catégories
+                    if ('top catégories' in p or 'top categorie' in p or 'catégories' in p) and stats_context.get('categories'):
+                        cats = stats_context.get('categories')
+                        items = [f"{k}: {v:,}" for k, v in cats.items()]
+                        return "🏷️ Top catégories: " + ", ".join(items)
+                    # Taux de formalité
+                    if 'taux de formalité' in p or 'formal' in p:
+                        return f"⚖️ Taux de formalité: {stats_context.get('taux_formel', 'N/A')}"
+                    return None
+
                 # Afficher l'historique des messages
                 for message in st.session_state.chat_messages:
                     with st.chat_message(message["role"]):
                         st.markdown(message["content"])
-                
+
                 # Variable pour stocker le prompt (de l'input ou d'un bouton)
                 prompt = None
-                
+
                 # Input utilisateur
                 if user_input := st.chat_input("Ex: Combien de points de vente à Casablanca?"):
                     prompt = user_input
@@ -827,6 +857,14 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                     
                     with st.chat_message("user"):
                         st.markdown(prompt)
+
+                    # Tentative de réponse locale (basée sur df)
+                    local_answer = try_local_answer(prompt)
+                    if local_answer:
+                        with st.chat_message("assistant"):
+                            st.markdown(local_answer)
+                        st.session_state.chat_messages.append({"role": "assistant", "content": local_answer})
+                        st.rerun()
                     
                     # Préparer les messages pour Groq
                     messages = [
