@@ -755,21 +755,38 @@ def main():
                 if "chat_messages" not in st.session_state:
                     st.session_state.chat_messages = []
                 
-                # Préparer le contexte avec les données actuelles
+                # Préparer le contexte avec les données actuelles (mis en cache simple)
                 try:
-                    zone_counts = df['Zone'].value_counts() if 'Zone' in df.columns else pd.Series(dtype=int)
-                    cat_counts = df['Catégorie'].value_counts() if 'Catégorie' in df.columns else pd.Series(dtype=int)
+                    stats_key = (
+                        len(df),
+                        df['Zone'].nunique() if 'Zone' in df.columns else 0,
+                        df['Catégorie'].nunique() if 'Catégorie' in df.columns else 0,
+                        df['Statut'].nunique() if 'Statut' in df.columns else 0,
+                    )
+                    cache_ok = (
+                        'stats_context_key' in st.session_state
+                        and st.session_state.get('stats_context_key') == stats_key
+                        and 'stats_context' in st.session_state
+                    )
 
-                    stats_context = {
-                        "total_points": len(df),
-                        "zones": zone_counts.nunique() if not zone_counts.empty else 0,
-                        "zones_list": zone_counts.index.tolist() if not zone_counts.empty else [],
-                        "zones_top": zone_counts.head(10).to_dict() if not zone_counts.empty else {},
-                        "categories": cat_counts.head(10).to_dict() if not cat_counts.empty else {},
-                        "taux_formel": f"{(len(df[df['Statut']=='Formel'])/len(df)*100):.1f}%" if 'Statut' in df.columns and len(df) > 0 else "N/A",
-                        "top_zone": zone_counts.index[0] if not zone_counts.empty else "N/A"
-                    }
-                    
+                    if cache_ok:
+                        stats_context = st.session_state['stats_context']
+                    else:
+                        zone_counts = df['Zone'].value_counts() if 'Zone' in df.columns else pd.Series(dtype=int)
+                        cat_counts = df['Catégorie'].value_counts() if 'Catégorie' in df.columns else pd.Series(dtype=int)
+
+                        stats_context = {
+                            "total_points": len(df),
+                            "zones": zone_counts.nunique() if not zone_counts.empty else 0,
+                            "zones_list": zone_counts.index.tolist() if not zone_counts.empty else [],
+                            "zones_top": zone_counts.head(10).to_dict() if not zone_counts.empty else {},
+                            "categories": cat_counts.head(10).to_dict() if not cat_counts.empty else {},
+                            "taux_formel": f"{(len(df[df['Statut']=='Formel'])/len(df)*100):.1f}%" if 'Statut' in df.columns and len(df) > 0 else "N/A",
+                            "top_zone": zone_counts.index[0] if not zone_counts.empty else "N/A"
+                        }
+                        st.session_state['stats_context'] = stats_context
+                        st.session_state['stats_context_key'] = stats_key
+
                     context_text = f"""
 DONNÉES DATASIGHT DISPONIBLES:
 - Total de points de vente: {stats_context['total_points']:,}
@@ -803,6 +820,7 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                     p = prompt_text.lower()
                     zones_list = stats_context.get('zones_list', [])
                     zones_top = stats_context.get('zones_top', {})
+                    cats_top = stats_context.get('categories', {})
                     # Compter points par zone si la zone est mentionnée
                     if 'zone' in df.columns and ('combien' in p or 'nombre' in p or 'count' in p) and ('point' in p or 'vente' in p):
                         matched_zone = next((z for z in zones_list if z and z.lower() in p), None)
@@ -820,6 +838,26 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                             leader = z1 if c1 >= c2 else z2
                             diff = abs(c1 - c2)
                             return f"🤝 Comparatif {z1} vs {z2} → {leader} en tête (+{diff} points). {z1}: {c1:,} • {z2}: {c2:,}."
+                    # Taux de formalité par zone
+                    if 'zone' in df.columns and ('taux' in p and 'form' in p):
+                        matched_zone = next((z for z in zones_list if z and z.lower() in p), None)
+                        if matched_zone:
+                            zone_df = df[df['Zone'] == matched_zone]
+                            if not zone_df.empty and 'Statut' in zone_df.columns:
+                                formels = len(zone_df[zone_df['Statut'] == 'Formel'])
+                                taux = (formels / len(zone_df) * 100) if len(zone_df) else 0
+                                return f"⚖️ Taux de formalité pour {matched_zone}: {taux:.1f}% ({formels}/{len(zone_df)})."
+                        return "Je ne trouve pas cette zone pour calculer le taux de formalité."
+                    # Top catégories par zone
+                    if 'zone' in df.columns and 'cat' in p:
+                        matched_zone = next((z for z in zones_list if z and z.lower() in p), None)
+                        if matched_zone:
+                            zone_df = df[df['Zone'] == matched_zone]
+                            if 'Catégorie' in zone_df.columns and not zone_df.empty:
+                                top_cats_zone = zone_df['Catégorie'].value_counts().head(3)
+                                items = ", ".join([f"{k}: {v:,}" for k, v in top_cats_zone.items()])
+                                return f"🏷️ Top catégories à {matched_zone}: {items}"
+                        # pas de zone explicite -> continuer
                     # Top 3 zones
                     if ('top 3 zones' in p or 'top trois zones' in p or 'top zones' in p) and zones_top:
                         top_items = list(zones_top.items())[:3]
@@ -832,9 +870,14 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                         return f"🔥 Zone la plus dense: **{topz}** avec **{count_topz:,}** points."
                     # Top catégories
                     if ('top catégories' in p or 'top categorie' in p or 'catégories' in p) and stats_context.get('categories'):
-                        cats = stats_context.get('categories')
-                        items = [f"{k}: {v:,}" for k, v in cats.items()]
+                        items = [f"{k}: {v:,}" for k, v in cats_top.items()]
                         return "🏷️ Top catégories: " + ", ".join(items)
+                    # Combien de catégories / zones (globaux)
+                    if 'combien' in p or 'nombre' in p:
+                        if 'catégor' in p and cats_top:
+                            return f"📦 Nombre de catégories distinctes: {len(cats_top)} (top: {', '.join(list(cats_top.keys())[:3])})"
+                        if 'zone' in p and zones_list:
+                            return f"🗺️ Nombre de zones couvertes: {len(zones_list)}"
                     # Taux de formalité
                     if 'taux de formalité' in p or 'formal' in p:
                         return f"⚖️ Taux de formalité: {stats_context.get('taux_formel', 'N/A')}"
@@ -888,6 +931,7 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                     # Tentative de réponse locale (basée sur df)
                     local_answer = try_local_answer(prompt)
                     if local_answer:
+                        local_answer = f"🧮 Réponse locale\n{local_answer}"
                         with st.chat_message("assistant"):
                             st.markdown(local_answer)
                         st.session_state.chat_messages.append({"role": "assistant", "content": local_answer})
