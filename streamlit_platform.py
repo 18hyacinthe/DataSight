@@ -304,7 +304,7 @@ def main():
             st.write(f"Bienvenue, *{st.session_state['name']}*")
             
             st.markdown("---")
-            menu = st.radio("Navigation", ["Dashboard", "Explorateur de Données", "Carte Interactive", "🧪 Labo - Scraping"], label_visibility="collapsed")
+            menu = st.radio("Navigation", ["Dashboard", "Explorateur de Données", "Carte Interactive", "💬 Assistant IA", "🧪 Labo - Scraping"], label_visibility="collapsed")
             
             st.markdown("### Filtres Globaux")
             df, city = load_data()
@@ -731,6 +731,150 @@ def main():
                             st.write(f"**Répartition par {color_by} :**")
                             distribution = map_df[color_by].value_counts()
                             st.bar_chart(distribution)
+        
+        elif menu == "💬 Assistant IA":
+            from groq import Groq
+            
+            st.title("💬 Assistant DataSight")
+            st.markdown("Posez vos questions sur les données en langage naturel. Propulsé par **LLaMA 3.3 70B** via Groq.")
+            
+            # Vérifier si la clé API est configurée
+            if "GROQ_API_KEY" not in st.secrets:
+                st.error("🔑 Clé API Groq manquante! Configurez `GROQ_API_KEY` dans les secrets Streamlit.")
+                st.info("""
+                **Pour configurer:**
+                1. Allez dans Settings → Secrets sur Streamlit Cloud
+                2. Ajoutez: `GROQ_API_KEY = "votre_clé_ici"`
+                3. Obtenez votre clé sur: https://console.groq.com
+                """)
+            else:
+                # Initialiser le client Groq
+                client = Groq(api_key=st.secrets["GROQ_API_KEY"])
+                
+                # Initialiser l'historique de conversation
+                if "chat_messages" not in st.session_state:
+                    st.session_state.chat_messages = []
+                
+                # Préparer le contexte avec les données actuelles
+                try:
+                    stats_context = {
+                        "total_points": len(df),
+                        "zones": df['Zone'].nunique() if 'Zone' in df.columns else 0,
+                        "zones_list": df['Zone'].unique().tolist() if 'Zone' in df.columns else [],
+                        "categories": df['Catégorie'].value_counts().head(5).to_dict() if 'Catégorie' in df.columns else {},
+                        "taux_formel": f"{(len(df[df['Statut']=='Formel'])/len(df)*100):.1f}%" if 'Statut' in df.columns and len(df) > 0 else "N/A",
+                        "top_zone": df['Zone'].value_counts().index[0] if 'Zone' in df.columns and len(df) > 0 else "N/A"
+                    }
+                    
+                    context_text = f"""
+DONNÉES DATASIGHT DISPONIBLES:
+- Total de points de vente: {stats_context['total_points']:,}
+- Nombre de zones: {stats_context['zones']}
+- Zones: {', '.join(stats_context['zones_list'][:10])}{'...' if len(stats_context['zones_list']) > 10 else ''}
+- Top catégories: {stats_context['categories']}
+- Taux de formalité: {stats_context['taux_formel']}
+- Zone la plus dense: {stats_context['top_zone']}
+
+Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est pas disponible, dis-le clairement.
+"""
+                except Exception as e:
+                    context_text = "Données non disponibles. Lancez un scraping d'abord."
+                
+                # Boutons d'action
+                col_clear, col_info = st.columns([1, 3])
+                with col_clear:
+                    if st.button("🗑️ Effacer l'historique"):
+                        st.session_state.chat_messages = []
+                        st.rerun()
+                
+                with col_info:
+                    st.caption(f"📊 {stats_context.get('total_points', 0):,} points • {stats_context.get('zones', 0)} zones • LLaMA 3.3 70B")
+                
+                st.markdown("---")
+                
+                # Afficher l'historique des messages
+                for message in st.session_state.chat_messages:
+                    with st.chat_message(message["role"]):
+                        st.markdown(message["content"])
+                
+                # Variable pour stocker le prompt (de l'input ou d'un bouton)
+                prompt = None
+                
+                # Input utilisateur
+                if user_input := st.chat_input("Ex: Combien de points de vente à Casablanca?"):
+                    prompt = user_input
+                # Suggestions de questions
+                if len(st.session_state.chat_messages) == 0:
+                    st.markdown("### 💡 Questions suggestions")
+                    suggestions = [
+                        "Combien de points de vente à Casablanca?",
+                        "Quelle est la zone la plus dense?",
+                        "Compare Rabat et Marrakech",
+                        "Quel est le taux de formalité moyen?",
+                        "Quelles sont les top catégories?"
+                    ]
+                    
+                    cols = st.columns(2)
+                    for idx, suggestion in enumerate(suggestions):
+                        with cols[idx % 2]:
+                            if st.button(f"💬 {suggestion}", key=f"sug_{idx}", use_container_width=True):
+                                prompt = suggestion
+                
+                # Traiter le prompt (de l'input ou des suggestions)
+                if prompt:
+                    # Ajouter le message utilisateur
+                    st.session_state.chat_messages.append({"role": "user", "content": prompt})
+                    
+                    with st.chat_message("user"):
+                        st.markdown(prompt)
+                    
+                    # Préparer les messages pour Groq
+                    messages = [
+                        {
+                            "role": "system",
+                            "content": f"""Tu es un assistant IA spécialisé dans l'analyse de données pour DataSight, une plateforme d'analyse de points de vente au Maroc.
+
+{context_text}
+
+Réponds de manière claire, précise et professionnelle. Utilise des émojis pour rendre les réponses plus engageantes. Si on te demande des analyses, fournis des insights pertinents."""
+                        }
+                    ]
+                    
+                    # Ajouter les derniers messages (limiter à 10 pour le contexte)
+                    messages.extend(st.session_state.chat_messages[-10:])
+                    
+                    # Appeler Groq avec streaming
+                    with st.chat_message("assistant"):
+                        message_placeholder = st.empty()
+                        full_response = ""
+                        
+                        try:
+                            with st.spinner("🤔 Réflexion..."):
+                                completion = client.chat.completions.create(
+                                    model="llama-3.3-70b-versatile",
+                                    messages=messages,
+                                    temperature=0.7,
+                                    max_completion_tokens=1024,
+                                    top_p=1,
+                                    stream=True,
+                                )
+                                
+                                for chunk in completion:
+                                    if chunk.choices[0].delta.content:
+                                        full_response += chunk.choices[0].delta.content
+                                        message_placeholder.markdown(full_response + "▌")
+                                
+                                message_placeholder.markdown(full_response)
+                            
+                            # Ajouter la réponse à l'historique
+                            st.session_state.chat_messages.append({"role": "assistant", "content": full_response})
+                            
+                        except Exception as e:
+                            error_msg = f"❌ Erreur lors de l'appel à Groq: {str(e)}"
+                            st.error(error_msg)
+                            st.session_state.chat_messages.append({"role": "assistant", "content": error_msg})
+                    
+                    st.rerun()
         
         elif menu == "🧪 Labo - Scraping":
             import sys
