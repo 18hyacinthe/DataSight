@@ -801,12 +801,30 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                     if df.empty:
                         return None
                     p = prompt_text.lower()
+                    zones_list = stats_context.get('zones_list', [])
+                    zones_top = stats_context.get('zones_top', {})
                     # Compter points par zone si la zone est mentionnée
                     if 'zone' in df.columns and ('combien' in p or 'nombre' in p or 'count' in p) and ('point' in p or 'vente' in p):
-                        for z in stats_context.get('zones_list', []):
-                            if z.lower() in p:
-                                count_z = (df['Zone'] == z).sum()
-                                return f"📍 {z}: **{count_z:,}** points de vente."
+                        matched_zone = next((z for z in zones_list if z and z.lower() in p), None)
+                        if matched_zone:
+                            count_z = zones_top.get(matched_zone, int((df['Zone'] == matched_zone).sum()))
+                            return f"📍 {matched_zone}: **{count_z:,}** points de vente." if count_z else f"📍 {matched_zone}: aucune donnée."
+                        return "Je ne trouve pas cette zone dans les données. Vérifie l'orthographe ou lance un scraping."
+                    # Comparaison entre deux zones mentionnées
+                    if 'zone' in df.columns and ('compare' in p or ' vs ' in p or 'versus' in p):
+                        mentioned = [z for z in zones_list if z and z.lower() in p]
+                        if len(mentioned) >= 2:
+                            z1, z2 = mentioned[0], mentioned[1]
+                            c1 = zones_top.get(z1, int((df['Zone'] == z1).sum()))
+                            c2 = zones_top.get(z2, int((df['Zone'] == z2).sum()))
+                            leader = z1 if c1 >= c2 else z2
+                            diff = abs(c1 - c2)
+                            return f"🤝 Comparatif {z1} vs {z2} → {leader} en tête (+{diff} points). {z1}: {c1:,} • {z2}: {c2:,}."
+                    # Top 3 zones
+                    if ('top 3 zones' in p or 'top trois zones' in p or 'top zones' in p) and zones_top:
+                        top_items = list(zones_top.items())[:3]
+                        formatted = ", ".join([f"{z}: {c:,}" for z, c in top_items])
+                        return f"🏆 Top zones: {formatted}"
                     # Zone la plus dense / top zone
                     if ('zone la plus dense' in p or 'plus dense' in p or 'top zone' in p) and stats_context.get('top_zone'):
                         topz = stats_context.get('top_zone')
@@ -836,12 +854,21 @@ Tu dois répondre UNIQUEMENT en te basant sur ces données. Si une donnée n'est
                 # Suggestions de questions
                 if len(st.session_state.chat_messages) == 0:
                     st.markdown("### 💡 Questions suggestions")
+                    top_zone = stats_context.get('top_zone', 'cette zone')
+                    top_zones_keys = list(stats_context.get('zones_top', {}).keys())
+                    default_compare = "Compare Rabat et Marrakech"
+                    if len(top_zones_keys) >= 2:
+                        default_compare = f"Compare {top_zones_keys[0]} et {top_zones_keys[1]}"
+
+                    top_cat_keys = list(stats_context.get('categories', {}).keys())
+                    top_cat = top_cat_keys[0] if top_cat_keys else "les top catégories"
+
                     suggestions = [
-                        "Combien de points de vente à Casablanca?",
-                        "Quelle est la zone la plus dense?",
-                        "Compare Rabat et Marrakech",
+                        f"Combien de points de vente à {top_zone}?" if top_zone != "N/A" else "Combien de points de vente dans une zone donnée?",
+                        "Quelles sont les top 3 zones?",
+                        default_compare,
                         "Quel est le taux de formalité moyen?",
-                        "Quelles sont les top catégories?"
+                        f"Quelles sont les top catégories?" if top_cat_keys else "Quelles sont les catégories principales?"
                     ]
                     
                     cols = st.columns(2)
