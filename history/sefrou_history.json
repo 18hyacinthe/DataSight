@@ -1,0 +1,21 @@
+{
+  "zone": "Sefrou",
+  "created_at": "2026-01-03T23:34:54.027633",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:34:54.027640",
+      "operation": "save",
+      "stats": {
+        "added": 40,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 41,
+        "total_after": 40,
+        "operation": "initial_import"
+      },
+      "log_file": "sefrou_20260103_233453.log",
+      "backup_file": null
+    }
+  ]
+}

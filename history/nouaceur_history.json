@@ -1,0 +1,21 @@
+{
+  "zone": "Nouaceur",
+  "created_at": "2026-01-03T23:31:10.720637",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:31:10.720645",
+      "operation": "save",
+      "stats": {
+        "added": 52,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 52,
+        "total_after": 52,
+        "operation": "initial_import"
+      },
+      "log_file": "nouaceur_20260103_233110.log",
+      "backup_file": null
+    }
+  ]
+}

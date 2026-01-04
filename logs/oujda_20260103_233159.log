@@ -1,0 +1,17 @@
+[2026-01-03 23:31:59] [INFO] 📝 DataManager initialisé pour: Oujda
+[2026-01-03 23:31:59] [INFO] 🔄 Début de la fusion de 536 nouvelles entrées
+[2026-01-03 23:31:59] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:31:59] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:32:09] [INFO] ============================================================
+[2026-01-03 23:32:09] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:32:09] [INFO] ============================================================
+[2026-01-03 23:32:09] [INFO]    ➕ Nouveaux ajoutés: 530
+[2026-01-03 23:32:09] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:32:09] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:32:09] [INFO]    🗑️  Doublons internes supprimés: 6
+[2026-01-03 23:32:09] [INFO]    📊 Total avant: 536
+[2026-01-03 23:32:09] [INFO]    📊 Total après: 530
+[2026-01-03 23:32:09] [INFO] ============================================================
+[2026-01-03 23:32:09] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:32:09] [INFO] 💾 Sauvegardé 530 entrées: data\points_vente_oujda_complet.csv
+[2026-01-03 23:32:09] [INFO] 📜 Historique mis à jour: history\oujda_history.json

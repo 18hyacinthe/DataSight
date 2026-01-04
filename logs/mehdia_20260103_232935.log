@@ -1,0 +1,17 @@
+[2026-01-03 23:29:35] [INFO] 📝 DataManager initialisé pour: Mehdia
+[2026-01-03 23:29:35] [INFO] 🔄 Début de la fusion de 350 nouvelles entrées
+[2026-01-03 23:29:35] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:29:35] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:29:52] [INFO] ============================================================
+[2026-01-03 23:29:52] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:29:52] [INFO] ============================================================
+[2026-01-03 23:29:52] [INFO]    ➕ Nouveaux ajoutés: 342
+[2026-01-03 23:29:52] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:29:52] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:29:52] [INFO]    🗑️  Doublons internes supprimés: 8
+[2026-01-03 23:29:52] [INFO]    📊 Total avant: 350
+[2026-01-03 23:29:52] [INFO]    📊 Total après: 342
+[2026-01-03 23:29:52] [INFO] ============================================================
+[2026-01-03 23:29:52] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:29:52] [INFO] 💾 Sauvegardé 342 entrées: data\points_vente_mehdia_complet.csv
+[2026-01-03 23:29:52] [INFO] 📜 Historique mis à jour: history\mehdia_history.json

@@ -1,0 +1,21 @@
+{
+  "zone": "Fès",
+  "created_at": "2026-01-03T23:21:42.639177",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:21:42.639190",
+      "operation": "save",
+      "stats": {
+        "added": 3270,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 146,
+        "total_before": 3416,
+        "total_after": 3270,
+        "operation": "initial_import"
+      },
+      "log_file": "fès_20260103_231507.log",
+      "backup_file": null
+    }
+  ]
+}

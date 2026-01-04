@@ -1,0 +1,21 @@
+{
+  "zone": "Selouane",
+  "created_at": "2026-01-03T23:35:01.320957",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:35:01.321006",
+      "operation": "save",
+      "stats": {
+        "added": 102,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 3,
+        "total_before": 105,
+        "total_after": 102,
+        "operation": "initial_import"
+      },
+      "log_file": "selouane_20260103_233459.log",
+      "backup_file": null
+    }
+  ]
+}

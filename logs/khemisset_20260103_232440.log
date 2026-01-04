@@ -1,0 +1,17 @@
+[2026-01-03 23:24:40] [INFO] 📝 DataManager initialisé pour: Khemisset
+[2026-01-03 23:24:40] [INFO] 🔄 Début de la fusion de 71 nouvelles entrées
+[2026-01-03 23:24:40] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:24:40] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:24:41] [INFO] ============================================================
+[2026-01-03 23:24:41] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:24:41] [INFO] ============================================================
+[2026-01-03 23:24:41] [INFO]    ➕ Nouveaux ajoutés: 69
+[2026-01-03 23:24:41] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:24:41] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:24:41] [INFO]    🗑️  Doublons internes supprimés: 2
+[2026-01-03 23:24:41] [INFO]    📊 Total avant: 71
+[2026-01-03 23:24:41] [INFO]    📊 Total après: 69
+[2026-01-03 23:24:41] [INFO] ============================================================
+[2026-01-03 23:24:41] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:24:41] [INFO] 💾 Sauvegardé 69 entrées: data\points_vente_khemisset_complet.csv
+[2026-01-03 23:24:41] [INFO] 📜 Historique mis à jour: history\khemisset_history.json

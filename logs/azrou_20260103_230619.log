@@ -1,0 +1,17 @@
+[2026-01-03 23:06:19] [INFO] 📝 DataManager initialisé pour: Azrou
+[2026-01-03 23:06:19] [INFO] 🔄 Début de la fusion de 53 nouvelles entrées
+[2026-01-03 23:06:19] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:06:19] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:06:20] [INFO] ============================================================
+[2026-01-03 23:06:20] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:06:20] [INFO] ============================================================
+[2026-01-03 23:06:20] [INFO]    ➕ Nouveaux ajoutés: 51
+[2026-01-03 23:06:20] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:06:20] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:06:20] [INFO]    🗑️  Doublons internes supprimés: 2
+[2026-01-03 23:06:20] [INFO]    📊 Total avant: 53
+[2026-01-03 23:06:20] [INFO]    📊 Total après: 51
+[2026-01-03 23:06:20] [INFO] ============================================================
+[2026-01-03 23:06:20] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:06:20] [INFO] 💾 Sauvegardé 51 entrées: data\points_vente_azrou_complet.csv
+[2026-01-03 23:06:20] [INFO] 📜 Historique mis à jour: history\azrou_history.json

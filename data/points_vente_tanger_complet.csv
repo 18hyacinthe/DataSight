@@ -1,0 +1,863 @@
+﻿Zone,Nom,Catégorie,Statut,Adresse,Latitude,Longitude,Image,Source
+Tanger,Aswak Assalam أسواق السلام,Supermarché,Formel,Aswak Assalam أسواق السلام,35.7379579,-5.8742949,icons/supermarket.png,OSM
+Tanger,Marjane,Supermarché,Formel,Marjane,35.7462167,-5.8448104,icons/supermarket.png,OSM
+Tanger,Epsilon,Café,Formel,Epsilon,35.7345696,-5.8930403,icons/cafe.png,OSM
+Tanger,Hamadi,Café,Formel,Hamadi,35.7346741,-5.8958298,icons/cafe.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,35.7731438,-5.830179,icons/convenience.png,OSM
+Tanger,La framboise,Café,Formel,Rue Zallaka,35.7711194,-5.8088995,icons/cafe.png,OSM
+Tanger,Supermarché Al Baraka,Supermarché,Formel,Rue Omar Bnou Khattab,35.7724151,-5.8076345,icons/supermarket.png,OSM
+Tanger,Salon de Thê Picasso,Café,Formel,Avenue Sidi Mohamed Ben Abdellah,35.7707049,-5.8118565,icons/cafe.png,OSM
+Tanger,La Fuga,Café,Formel,Rue Ibn Zaidoun,35.7816162,-5.8226557,icons/cafe.png,OSM
+Tanger,Eric Kayser,Café,Formel,Eric Kayser,35.7817885,-5.8239208,icons/cafe.png,OSM
+Tanger,Café Panorama,Café,Formel,Avenue Mohammed VI,35.7758148,-5.7869988,icons/cafe.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7846927,-5.8122314,icons/greengrocer.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7846057,-5.8122152,icons/bakery.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7843975,-5.8122589,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7844345,-5.8123126,icons/restaurant.png,OSM
+Tanger,Café Tingis,Café,Formel,Café Tingis,35.7854332,-5.8105503,icons/cafe.png,OSM
+Tanger,Pharmacie Anegay صيدلية أنغاي,Parapharmacie,Formel,"Rue Siaghine, Tanger طنجة",35.7851172,-5.8124517,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bab Bhar صيدلية باب البحر,Parapharmacie,Formel,"Rue Bab El Assa, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7878722,-5.8117732,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Maghrib صيدلية المغرب,Parapharmacie,Formel,"Rue de la Liberté شارع الحرية, طنجة",35.7826008,-5.8129687,icons/pharmacy.png,OSM
+Tanger,Las Chicas,Restaurant,Formel,Las Chicas,35.7883955,-5.8156558,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7591228,-5.8287602,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Avenue Ben Abi Zarae,35.760154,-5.8325841,icons/cafe.png,OSM
+Tanger,Détroit,Restaurant,Formel,Détroit,35.7889276,-5.8127391,icons/restaurant.png,OSM
+Tanger,Le Saveur du Poisson,Restaurant,Formel,Le Saveur du Poisson,35.7825553,-5.8125675,icons/restaurant.png,OSM
+Tanger,Le Salon Bleu,Restaurant,Formel,Le Salon Bleu,35.7886157,-5.8118877,icons/restaurant.png,OSM
+Tanger,La Tulipe,Café,Formel,La Tulipe,35.7805985,-5.815255,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7886579,-5.8144986,icons/cafe.png,OSM
+Tanger,Virginia Ice,Café,Formel,Avenue Sidi Mohamed Ben Abdellah,35.7729463,-5.8160678,icons/cafe.png,OSM
+Tanger,Boulangerie Patisserie de Paris,Boulangerie,Formel,"Avenue Sidi Mohamed Ben Abdellah, Tanger",35.7731493,-5.8163906,icons/bakery.png,OSM
+Tanger,Gran café central,Café,Formel,طنجة,35.785553,-5.8106631,icons/cafe.png,OSM
+Tanger,panoramic view restaurant,Restaurant,Formel,28 bab el assa tanger Morocco,35.7865603,-5.8129456,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7860905,-5.8127364,icons/restaurant.png,OSM
+Tanger,Art & Gourmet,Restaurant,Formel,Art & Gourmet,35.784622,-5.8124776,icons/restaurant.png,OSM
+Tanger,Café Rihab Essalam,Café,Formel,Café Rihab Essalam,35.7361142,-5.8782858,icons/cafe.png,OSM
+Tanger,Café Bab Andalouss,Café,Formel,Café Bab Andalouss,35.7364125,-5.8782025,icons/cafe.png,OSM
+Tanger,Snack El Zahrae,Restaurant,Formel,Snack El Zahrae,35.7340159,-5.8844259,icons/restaurant.png,OSM
+Tanger,Pharmacie La Cité Universitaire صيدلية الحي الجامعي,Parapharmacie,Formel,"Route Boukhalef, Tanger طنجة",35.7338104,-5.8846632,icons/pharmacy.png,OSM
+Tanger,Café El Mazar,Café,Formel,Café El Mazar,35.7337448,-5.8828669,icons/cafe.png,OSM
+Tanger,Bricoma,Supermarché,Formel,Bricoma,35.7275731,-5.8874373,icons/supermarket.png,OSM
+Tanger,Snack Costa Del Sol,Restaurant,Formel,Snack Costa Del Sol,35.7322037,-5.8823839,icons/restaurant.png,OSM
+Tanger,Café El-Marouani,Café,Formel,Café El-Marouani,35.7338312,-5.884495,icons/cafe.png,OSM
+Tanger,Kiosk- Bureau de tabac,Kiosque,Informel,Kiosk- Bureau de tabac,35.7339596,-5.8827086,icons/kiosk.png,OSM
+Tanger,Top Regalo,Épicerie,Informel,Top Regalo,35.7790207,-5.8142174,icons/greengrocer.png,OSM
+Tanger,Snack Alia,Restaurant,Formel,Snack Alia,35.7778869,-5.8188945,icons/restaurant.png,OSM
+Tanger,Place Jedida,Épicerie,Informel,Place Jedida,35.7784944,-5.8138939,icons/greengrocer.png,OSM
+Tanger,Cafe Semara,Café,Formel,Cafe Semara,35.7789192,-5.8140949,icons/cafe.png,OSM
+Tanger,Mahalaba Hollanda,Restaurant,Formel,Mahalaba Hollanda,35.7789097,-5.8143361,icons/restaurant.png,OSM
+Tanger,Mr. Cod,Restaurant,Formel,Mr. Cod,35.7798501,-5.817535,icons/restaurant.png,OSM
+Tanger,Afriquia أفريقيا,Café,Formel,Afriquia أفريقيا,35.7800043,-5.8144947,icons/cafe.png,OSM
+Tanger,McDonald's,Restaurant,Formel,McDonald's,35.7750647,-5.7879868,icons/restaurant.png,OSM
+Tanger,Cafe Normandie,Café,Formel,Boulevard Angleterre,35.7771294,-5.8197882,icons/cafe.png,OSM
+Tanger,Cafe Rain Sky,Café,Formel,Boulevard Angleterre,35.7770588,-5.8196622,icons/cafe.png,OSM
+Tanger,Cafe Dakhla,Café,Formel,Cafe Dakhla,35.775792,-5.8203585,icons/cafe.png,OSM
+Tanger,Supermarche Oasis,Supermarché,Formel,Supermarche Oasis,35.7802824,-5.8200605,icons/supermarket.png,OSM
+Tanger,Café Glasgow,Café,Formel,Café Glasgow,35.7805033,-5.8201121,icons/cafe.png,OSM
+Tanger,Pizzeria Lux,Restaurant,Formel,Pizzeria Lux,35.77964,-5.8157369,icons/restaurant.png,OSM
+Tanger,Café du Parc,Café,Formel,Café du Parc,35.7829294,-5.8141985,icons/cafe.png,OSM
+Tanger,Gran Café De Paris,Café,Formel,Rue de la Liberté,35.7811246,-5.8126051,icons/cafe.png,OSM
+Tanger,Pizza Hut,Restaurant,Formel,Rue Abou Ali El Mâari,35.7778836,-5.8028529,icons/restaurant.png,OSM
+Tanger,Cafe Metropole,Café,Formel,Cafe Metropole,35.7804274,-5.8104384,icons/cafe.png,OSM
+Tanger,Darna Restaurant,Restaurant,Formel,Darna Restaurant,35.7798709,-5.8143009,icons/restaurant.png,OSM
+Tanger,Cafe DaVinci,Café,Formel,Cafe DaVinci,35.7772721,-5.8059814,icons/cafe.png,OSM
+Tanger,Menzah,Café,Formel,Menzah,35.7809598,-5.8159402,icons/cafe.png,OSM
+Tanger,Café Hafa,Restaurant,Formel,Café Hafa,35.7914,-5.8219757,icons/restaurant.png,OSM
+Tanger,World Coffee,Café,Formel,World Coffee,35.7813511,-5.8159279,icons/cafe.png,OSM
+Tanger,Rapido Pizza,Restaurant,Formel,Rapido Pizza,35.7759487,-5.8140365,icons/restaurant.png,OSM
+Tanger,Café Pollock,Café,Formel,Café Pollock,35.7804399,-5.8195128,icons/cafe.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7812474,-5.8228213,icons/supermarket.png,OSM
+Tanger,Cafe Iberia,Café,Formel,Cafe Iberia,35.7815556,-5.8209546,icons/cafe.png,OSM
+Tanger,Cafe Atlantic,Café,Formel,Cafe Atlantic,35.779163,-5.8131458,icons/cafe.png,OSM
+Tanger,Cafe Hanafta,Café,Formel,Cafe Hanafta,35.7892777,-5.820286,icons/cafe.png,OSM
+Tanger,Pharmacie Moderne صيدلية العصرية,Parapharmacie,Formel,"Place du 9 avril, Tanger طنجة",35.784065,-5.8126868,icons/pharmacy.png,OSM
+Tanger,Cafe De Parque,Café,Formel,Cafe De Parque,35.7890677,-5.8204868,icons/cafe.png,OSM
+Tanger,Café Place De France,Café,Formel,Café Place De France,35.7806683,-5.812678,icons/cafe.png,OSM
+Tanger,Anna e Paolo انا اي بولو طنجه,Restaurant,Formel,Anna e Paolo انا اي بولو طنجه,35.7770456,-5.811325,icons/restaurant.png,OSM
+Tanger,Cafe Madison,Café,Formel,Cafe Madison,35.7754498,-5.8008432,icons/cafe.png,OSM
+Tanger,Cafe Dulcinea,Café,Formel,Cafe Dulcinea,35.776486,-5.8045881,icons/cafe.png,OSM
+Tanger,Casa Nona,Restaurant,Formel,Casa Nona,35.7770765,-5.8139396,icons/restaurant.png,OSM
+Tanger,Cafe Oscar,Café,Formel,Cafe Oscar,35.7770005,-5.8126221,icons/cafe.png,OSM
+Tanger,Cafe Kandinsky,Café,Formel,Cafe Kandinsky,35.774982,-5.784774,icons/cafe.png,OSM
+Tanger,Supermarche Centro,Supermarché,Formel,Avenue d'Espagne,35.7739257,-5.7952921,icons/supermarket.png,OSM
+Tanger,Panadería Florida,Boulangerie,Formel,Tanger طنجة,35.7799078,-5.8158476,icons/bakery.png,OSM
+Tanger,DeliPanos,Restaurant,Formel,DeliPanos,35.7796938,-5.8124855,icons/restaurant.png,OSM
+Tanger,Cafe Orio Serio,Café,Formel,Avenue d'Espagne,35.7742978,-5.7964493,icons/cafe.png,OSM
+Tanger,Baysar,Restaurant,Formel,Baysar,35.7796389,-5.8111535,icons/restaurant.png,OSM
+Tanger,Bachir Restaurant,Restaurant,Formel,Bachir Restaurant,35.7795656,-5.8110644,icons/restaurant.png,OSM
+Tanger,Quatre Saisons Sandwich,Restaurant,Formel,Quatre Saisons Sandwich,35.7794845,-5.8109748,icons/restaurant.png,OSM
+Tanger,FSTT cafétéria,Café,Formel,FSTT cafétéria,35.7358238,-5.8945974,icons/cafe.png,OSM
+Tanger,Cappuccino,Restaurant,Formel,"Avenue Mohammed 6, Tanger طنجة",35.7836481,-5.7613756,icons/restaurant.png,OSM
+Tanger,Pharmacie Cervantes صيدلية سيرفانطيس,Parapharmacie,Formel,"Rue Anoual زنقة انوال, Tanger طنجة",35.7826706,-5.8104385,icons/pharmacy.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7855814,-5.8103747,icons/cafe.png,OSM
+Tanger,Le Bistro du Petit Socco,Restaurant,Formel,Place Souk Dakhel - Petit Secco,35.7855406,-5.8103459,icons/restaurant.png,OSM
+Tanger,À L' anglaise,Café,Formel,Rue de la Kasbah,35.7876603,-5.8147619,icons/cafe.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,طنجة,35.7808564,-5.8154975,icons/convenience.png,OSM
+Tanger,Comedia,Restaurant,Formel,Comedia,35.778644,-5.807614,icons/restaurant.png,OSM
+Tanger,Café Rif,Café,Formel,Café Rif,35.7838544,-5.8134062,icons/cafe.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,طنجة,35.7859356,-5.8133285,icons/convenience.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7859006,-5.8149393,icons/cafe.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,طنجة,35.7857833,-5.8159423,icons/convenience.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,طنجة,35.7814255,-5.8125426,icons/convenience.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,طنجة,35.7806356,-5.8129476,icons/restaurant.png,OSM
+Tanger,Bab Al Madina,Boulangerie,Formel,Bab Al Madina,35.7857274,-5.8128613,icons/bakery.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7844025,-5.8137797,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7805206,-5.8115589,icons/cafe.png,OSM
+Tanger,La Fabrique,Restaurant,Formel,La Fabrique,35.7816091,-5.8163346,icons/restaurant.png,OSM
+Tanger,Acima (Super Marche),Supermarché,Formel,Acima (Super Marche),35.775457,-5.8057198,icons/supermarket.png,OSM
+Tanger,Casa de Italia كازا إيطاليا,Restaurant,Formel,Tánger طنجة,35.7852601,-5.8215451,icons/restaurant.png,OSM
+Tanger,El Morocco Club,Restaurant,Formel,El Morocco Club,35.7887881,-5.8144928,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7811367,-5.8122089,icons/restaurant.png,OSM
+Tanger,Number-One,Restaurant,Formel,"Boulevard Mohamed V, Tanger",35.7796663,-5.808379,icons/restaurant.png,OSM
+Tanger,Le Nabab,Restaurant,Formel,Le Nabab,35.7869862,-5.8111344,icons/restaurant.png,OSM
+Tanger,Romeo,Restaurant,Formel,Rue Abou Ali El Mâari,35.7781914,-5.8042879,icons/restaurant.png,OSM
+Tanger,Mokhtar,Restaurant,Formel,Lot Albassatine,35.7697679,-5.8313853,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.774664,-5.788424,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7532715,-5.8218975,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7805078,-5.8091167,icons/restaurant.png,OSM
+Tanger,Restaurant Al Andalous,Restaurant,Formel,Rue Hafid Ibn Abdelbarre,35.771313,-5.8174446,icons/restaurant.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7773968,-5.8314215,icons/supermarket.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7776829,-5.8324258,icons/bakery.png,OSM
+Tanger,Restaurant Bachir,Restaurant,Formel,Rue Zeriabe,35.7794197,-5.810983,icons/restaurant.png,OSM
+Tanger,El Dorado,Restaurant,Formel,El Dorado,35.7780388,-5.8100102,icons/restaurant.png,OSM
+Tanger,Dialna,Café,Formel,Dialna,35.7829845,-5.8083715,icons/cafe.png,OSM
+Tanger,Snack orientale,Restaurant,Formel,Rue Taroudant,35.7525113,-5.8076027,icons/restaurant.png,OSM
+Tanger,Dg. Abdalass et associe,Supérette / Mini-market,Formel,Dg. Abdalass et associe,35.7267282,-5.8090153,icons/convenience.png,OSM
+Tanger,Dg. Tafilalt,Supérette / Mini-market,Formel,Dg. Tafilalt,35.7371358,-5.8862498,icons/convenience.png,OSM
+Tanger,Cafe A Doha,Café,Formel,Cafe A Doha,35.7592404,-5.7910316,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue Dar Baroud,35.7866007,-5.8095165,icons/restaurant.png,OSM
+Tanger,Pizza Caravaggio,Restaurant,Formel,Avenue Moussa Bnou Noussair,35.7792538,-5.8089663,icons/restaurant.png,OSM
+Tanger,Dg. Cafe dakhla,Café,Formel,Dg. Cafe dakhla,35.7306014,-5.8833699,icons/cafe.png,OSM
+Tanger,مقهى ميمون,Café,Formel,مقهى ميمون,35.7749533,-5.8197755,icons/cafe.png,OSM
+Tanger,Pharmacie Masjid Al Azhar صيدلية مسجد الأزهر,Parapharmacie,Formel,"Rue Abderahman Kawakibi, Tanger طنجة",35.7606341,-5.825484,icons/pharmacy.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7786781,-5.8095433,icons/restaurant.png,OSM
+Tanger,Boulangerie Boukhalef,Boulangerie,Formel,Boulevard Moulay Rachid,35.7718829,-5.8303603,icons/bakery.png,OSM
+Tanger,Victoria فيكتوريا,Café,Formel,Avenue Sidi Mohamed Ben Abdellah,35.7734591,-5.8167095,icons/cafe.png,OSM
+Tanger,Chez Amy,Restaurant,Formel,"Rue Mokhtar Ahardane, Tanger طنجة",35.7853014,-5.8097734,icons/restaurant.png,OSM
+Tanger,Pharmacie Al Aouama Al Gharbia صيدلية العوامة الغربية,Parapharmacie,Formel,"Avenue Al Quds, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7261824,-5.8038898,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Hanae صيدلية الهناء,Parapharmacie,Formel,"Avenue Al Quds, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7308435,-5.8029761,icons/pharmacy.png,OSM
+Tanger,مقهى بوليندو,Café,Formel,مقهى بوليندو,35.748192,-5.8085524,icons/cafe.png,OSM
+Tanger,مقهى ميلانو,Café,Formel,مقهى ميلانو,35.7355746,-5.8203254,icons/cafe.png,OSM
+Tanger,Pharmacie Al Machkouri صيدلية المشكوري,Parapharmacie,Formel,Tanger,35.7329935,-5.8152164,icons/pharmacy.png,OSM
+Tanger,Tanger Moment,Café,Formel,Tanger Moment,35.7860508,-5.8116741,icons/cafe.png,OSM
+Tanger,Khalijia Nord,Restaurant,Formel,Avenue Oujda,35.7749414,-5.7957175,icons/restaurant.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Boutique de confiserie sans nom,35.7758636,-5.8005049,icons/confectionery.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7768579,-5.7717313,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7931908,-5.7534146,icons/restaurant.png,OSM
+Tanger,Mini Market Al jazeera,Supérette / Mini-market,Formel,Rue Carnot,35.7744746,-5.8126452,icons/convenience.png,OSM
+Tanger,Marjane,Supermarché,Formel,Marjane,35.7265529,-5.7567388,icons/supermarket.png,OSM
+Tanger,Pharmacie Marbella صيدلية مربيا,Parapharmacie,Formel,"Route de Tétouan, Tanger",35.7264593,-5.7564234,icons/pharmacy.png,OSM
+Tanger,Istanbul Grill,Restaurant,Formel,Istanbul Grill,35.7767041,-5.8007236,icons/restaurant.png,OSM
+Tanger,La Geletaria,Café,Formel,La Geletaria,35.7774364,-5.7990771,icons/cafe.png,OSM
+Tanger,Luigi di mare,Restaurant,Formel,Luigi di mare,35.7773675,-5.7989748,icons/restaurant.png,OSM
+Tanger,La Véranda,Café,Formel,La Véranda,35.7761054,-5.7851427,icons/cafe.png,OSM
+Tanger,Café Istanbul,Café,Formel,Café Istanbul,35.7746879,-5.7859844,icons/cafe.png,OSM
+Tanger,Jurjura,Café,Formel,Jurjura,35.7761725,-5.795455,icons/cafe.png,OSM
+Tanger,Maison La Ruche,Café,Formel,Maison La Ruche,35.7764371,-5.7962405,icons/cafe.png,OSM
+Tanger,Pharmacie De La Plage صيدلية الشاطئ,Parapharmacie,Formel,"Avenue Yousef Bnou Tachafine, Tanger طنجة",35.7788382,-5.8025471,icons/pharmacy.png,OSM
+Tanger,Glaciers Colors,Café,Formel,Glaciers Colors,35.7793327,-5.803074,icons/cafe.png,OSM
+Tanger,Pizza Dialy,Restaurant,Formel,Pizza Dialy,35.7763785,-5.8013247,icons/restaurant.png,OSM
+Tanger,El Tangerino,Restaurant,Formel,Avenue Mohammed VI شارع محمد السادس,35.7773404,-5.798919,icons/restaurant.png,OSM
+Tanger,Dar Lidam,Restaurant,Formel,Dar Lidam,35.787866,-5.8120191,icons/restaurant.png,OSM
+Tanger,Carrefour,Supermarché,Formel,Carrefour,35.781562,-5.8414366,icons/supermarket.png,OSM
+Tanger,Domino's,Restaurant,Formel,Domino's,35.7809568,-5.8402076,icons/restaurant.png,OSM
+Tanger,Burger King,Restaurant,Formel,Burger King,35.7814355,-5.8409318,icons/restaurant.png,OSM
+Tanger,Carrefour,Supermarché,Formel,Carrefour,35.7811613,-5.8407924,icons/supermarket.png,OSM
+Tanger,Pharmacie Aswak Assalam صيدلية أسواق السلام,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7379607,-5.8736926,icons/pharmacy.png,OSM
+Tanger,Le Grand Cafe Mella,Café,Formel,Avenue Mohammed 6,35.7760893,-5.7865779,icons/cafe.png,OSM
+Tanger,Pure Food,Restaurant,Formel,Pure Food,35.7792553,-5.810402,icons/restaurant.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7855788,-5.8309912,icons/bakery.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7749054,-5.7829157,icons/supermarket.png,OSM
+Tanger,Costa,Café,Formel,Costa,35.7773664,-5.8021067,icons/cafe.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7780638,-5.8023918,icons/supermarket.png,OSM
+Tanger,Café sans nom,Café,Formel,Avenue d'Espagne,35.7746036,-5.7985296,icons/cafe.png,OSM
+Tanger,Carrefour,Supermarché,Formel,Carrefour,35.777436,-5.8012904,icons/supermarket.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7435648,-5.8304285,icons/cafe.png,OSM
+Tanger,Super Marché,Supermarché,Formel,Rue Abi Jarir Tabari,35.7719634,-5.8004447,icons/supermarket.png,OSM
+Tanger,"Anais, Spécialité Poisson",Restaurant,Formel,Rue Liban,35.7742013,-5.7998309,icons/restaurant.png,OSM
+Tanger,Smiley Mini Market,Supérette / Mini-market,Formel,Smiley Mini Market,35.7743121,-5.7979955,icons/convenience.png,OSM
+Tanger,Tropea,Restaurant,Formel,Avenue Ben Abi Zarae,35.7628363,-5.838363,icons/restaurant.png,OSM
+Tanger,Alia Garden´,Restaurant,Formel,Avenue des Forces Armées Royales,35.7591142,-5.8287444,icons/restaurant.png,OSM
+Tanger,Mini Market,Supérette / Mini-market,Formel,Rue Ibn Ardoune,35.7627133,-5.8317822,icons/convenience.png,OSM
+Tanger,Res. Amlak Riad,Restaurant,Formel,Rue Salah Ben Ghadbane,35.7634531,-5.8364978,icons/restaurant.png,OSM
+Tanger,Cafe Singapour,Restaurant,Formel,Tangier,35.7590233,-5.791517,icons/restaurant.png,OSM
+Tanger,Pharmacie du Soleil صيدلية الشمس,Parapharmacie,Formel,"Boulevard Prince Heritier, Tanger طنجة",35.7748656,-5.810182,icons/pharmacy.png,OSM
+Tanger,ماكدونالدز,Restaurant,Formel,Rue Prince My Abdellah,35.7794392,-5.8096855,icons/restaurant.png,OSM
+Tanger,Sandwich Alyasmin,Restaurant,Formel,Avenue D'Anfa,35.7702821,-5.8264372,icons/restaurant.png,OSM
+Tanger,Cafétal,Restaurant,Formel,Avenue Lay'th Bnou Saad,35.7697651,-5.8294131,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Avenue Al Quds,35.737771,-5.8009543,icons/restaurant.png,OSM
+Tanger,Province,Restaurant,Formel,Rue Arriad,35.7381751,-5.7978688,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue Arriad,35.7391072,-5.7975157,icons/restaurant.png,OSM
+Tanger,Mini Market,Supérette / Mini-market,Formel,Rue Arriad,35.7411946,-5.796756,icons/convenience.png,OSM
+Tanger,Café Restaurant Amaazoui,Restaurant,Formel,Rue Jaddah,35.7426699,-5.7961846,icons/restaurant.png,OSM
+Tanger,Cafe Restaurant Imran et Rayan,Restaurant,Formel,Rue Jaddah,35.7425788,-5.7958219,icons/restaurant.png,OSM
+Tanger,Elta Conf,Boutique de confiserie,Informel,Al Oqssor,35.7414023,-5.7952641,icons/confectionery.png,OSM
+Tanger,Al Ana Moda Confection,Boutique de confiserie,Informel,Al Oqssor,35.7411366,-5.7953809,icons/confectionery.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue Beyrouth,35.73977,-5.7978775,icons/restaurant.png,OSM
+Tanger,Superette Lyoum,Restaurant,Formel,Rue Baalabak,35.7417304,-5.7976518,icons/restaurant.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Rue Baalabak,35.7422671,-5.7974596,icons/confectionery.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue Sadad,35.7436915,-5.7981835,icons/restaurant.png,OSM
+Tanger,Pharmacie Europharm صيدلية أوروفارم,Parapharmacie,Formel,Tanger طنجة,35.7150964,-5.8043066,icons/pharmacy.png,OSM
+Tanger,Cafe 4G,Café,Formel,Avenue Aicha al-Moussafir,35.734824,-5.8052213,icons/cafe.png,OSM
+Tanger,Cremerie,Restaurant,Formel,Rue 70,35.7356905,-5.8018274,icons/restaurant.png,OSM
+Tanger,Snack Pizzeria ITRAN,Restaurant,Formel,Rue 70,35.7357048,-5.8018481,icons/restaurant.png,OSM
+Tanger,Pharmacie du Conseil صيدلية النصيحة,Parapharmacie,Formel,"Avenue Koweit, Tanger طنجة",35.7377338,-5.8085571,icons/pharmacy.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,P4605,35.7457013,-5.8297703,icons/greengrocer.png,OSM
+Tanger,Café Rakrak,Café,Formel,P4605,35.7459961,-5.8299143,icons/cafe.png,OSM
+Tanger,Pharmacie Makarim صيدلية مكارم,Parapharmacie,Formel,Tanger طنجة,35.7411624,-5.8314178,icons/pharmacy.png,OSM
+Tanger,Al Khayr,Restaurant,Formel,P4605,35.7406779,-5.8314386,icons/restaurant.png,OSM
+Tanger,Café Des Amis,Café,Formel,Rue Al Iqbal,35.7403415,-5.8314734,icons/cafe.png,OSM
+Tanger,Salon de the Anglet,Café,Formel,P4605,35.7401554,-5.8314959,icons/cafe.png,OSM
+Tanger,Snack adderrahim Sport,Restaurant,Formel,Snack adderrahim Sport,35.7400796,-5.8298293,icons/restaurant.png,OSM
+Tanger,Sur Le Grill,Restaurant,Formel,Sur Le Grill,35.7816205,-5.823978,icons/restaurant.png,OSM
+Tanger,Pharmacie Al Baraka صيدلية البركة,Parapharmacie,Formel,"Place du Koweit, Tanger طنجة",35.7815245,-5.8211285,icons/pharmacy.png,OSM
+Tanger,Mini Market Rayan,Supérette / Mini-market,Formel,Rue des Pins,35.7540402,-5.8414036,icons/convenience.png,OSM
+Tanger,Mini Market Besmiallah Serrurier,Supérette / Mini-market,Formel,Avenue de Genévriers,35.7582392,-5.8378486,icons/convenience.png,OSM
+Tanger,Delisa,Boulangerie,Formel,Rue des Pins,35.755855,-5.8396406,icons/bakery.png,OSM
+Tanger,Cafe Dlea Migitat,Café,Formel,Cafe Dlea Migitat,35.7451389,-5.8471243,icons/cafe.png,OSM
+Tanger,Pharmacie Branes 2 صيدلية برانس,Parapharmacie,Formel,"Avenue Ben Abi Zarae, Tanger طنجة",35.7614251,-5.8360408,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sidi Boukhari صيدلية سيدي البخاري,Parapharmacie,Formel,"Avenue Sidi Boukhari, Tanger",35.7829045,-5.8319132,icons/pharmacy.png,OSM
+Tanger,Supermarché Zahra,Supermarché,Formel,Avenue al Imam at-Tirmidi,35.7786883,-5.8314965,icons/supermarket.png,OSM
+Tanger,Al Bassatine,Restaurant,Formel,Avenue Allouz,35.7698558,-5.8311127,icons/restaurant.png,OSM
+Tanger,Caramella,Restaurant,Formel,Avenue Allouz,35.7700094,-5.8312038,icons/restaurant.png,OSM
+Tanger,صيدلية ياسين,Parapharmacie,Formel,"Avenue Lait Ben Saad, Tanger طنجة",35.7696784,-5.8275932,icons/pharmacy.png,OSM
+Tanger,Mini Mercado Lina,Supérette / Mini-market,Formel,Avenue Allouz,35.7696463,-5.8310509,icons/convenience.png,OSM
+Tanger,Cafe Emirate,Café,Formel,Rue des Cedres,35.7582906,-5.832872,icons/cafe.png,OSM
+Tanger,Belgo Burger,Restaurant,Formel,Avenue de Genévriers,35.7565436,-5.8362386,icons/restaurant.png,OSM
+Tanger,Cafe Nawras,Café,Formel,Cafe Nawras,35.7573173,-5.8376518,icons/cafe.png,OSM
+Tanger,KFC,Restaurant,Formel,"Avenue Mohammed VI, Tangier",35.7752075,-5.7854799,icons/restaurant.png,OSM
+Tanger,Fifties Diner,Restaurant,Formel,Boulevard Royaume d'Arabie Saoudite,35.7444783,-5.832128,icons/restaurant.png,OSM
+Tanger,Café La Fleur Bleue,Café,Formel,Boulevard Royaume d'Arabie Saoudite,35.7466812,-5.8385483,icons/cafe.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Rue Somalie,35.7469364,-5.8375381,icons/convenience.png,OSM
+Tanger,Café Londi´z,Café,Formel,Café Londi´z,35.7460218,-5.8346472,icons/cafe.png,OSM
+Tanger,Ensyr Supermarché,Supermarché,Formel,Boulevard Royaume d'Arabie Saoudite,35.7445726,-5.8330681,icons/supermarket.png,OSM
+Tanger,Crémerie,Restaurant,Formel,Crémerie,35.7497028,-5.8337258,icons/restaurant.png,OSM
+Tanger,Pharmacie El Moufid صيدلية المفيد,Parapharmacie,Formel,Tanger طنجة,35.7468356,-5.8354746,icons/pharmacy.png,OSM
+Tanger,Cafe Adhraghaddou,Café,Formel,Boulevard Royaume d'Arabie Saoudite,35.7445486,-5.8322998,icons/cafe.png,OSM
+Tanger,Cafe Salon De The Karim,Café,Formel,Rue Somalie,35.7467168,-5.8375456,icons/cafe.png,OSM
+Tanger,Burger Story,Restaurant,Formel,Boulevard Moulay Youssef,35.7762154,-5.8185022,icons/restaurant.png,OSM
+Tanger,Andalus,Épicerie,Informel,Avenue Al Hiwar,35.7424622,-5.8365058,icons/greengrocer.png,OSM
+Tanger,Patisserie Boulangerie,Restaurant,Formel,Patisserie Boulangerie,35.7372546,-5.855899,icons/restaurant.png,OSM
+Tanger,Elmhaya,Restaurant,Formel,Boulevard Moulay Rachid,35.7503906,-5.8545041,icons/restaurant.png,OSM
+Tanger,Tolosa,Restaurant,Formel,Boulevard Moulay Rachid,35.7486886,-5.8576116,icons/restaurant.png,OSM
+Tanger,Droguerie أجزاخانة,Parapharmacie,Formel,Droguerie أجزاخانة,35.7336139,-5.8813982,icons/pharmacy.png,OSM
+Tanger,Café Irfane,Café,Formel,Café Irfane,35.734177,-5.8809739,icons/cafe.png,OSM
+Tanger,Pharmacie Boukhalef صيدلية بوخالف,Parapharmacie,Formel,"Avenue Moulay Rachid, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7352745,-5.8798639,icons/pharmacy.png,OSM
+Tanger,Droguerie Assalam,Parapharmacie,Formel,Droguerie Assalam,35.7373966,-5.8857644,icons/pharmacy.png,OSM
+Tanger,Corsica,Restaurant,Formel,Corsica,35.7516465,-5.8468888,icons/restaurant.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7522345,-5.848008,icons/greengrocer.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7523388,-5.848227,icons/bakery.png,OSM
+Tanger,7 Frutas,Restaurant,Formel,Boulevard Moulay Rachid,35.7594822,-5.8430996,icons/restaurant.png,OSM
+Tanger,"Rama Snack, Chawarma Pizza",Restaurant,Formel,Avenue Abderrahmane Youssoufi,35.7698142,-5.8103308,icons/restaurant.png,OSM
+Tanger,Cafe Amrah,Café,Formel,Boulevard Moulay Youssef,35.7701961,-5.8054654,icons/cafe.png,OSM
+Tanger,Market para,Supermarché,Formel,Avenue Sidi Mohamed Ben Abdellah,35.7746599,-5.8177988,icons/supermarket.png,OSM
+Tanger,Cafe Agadir,Café,Formel,Cafe Agadir,35.737119,-5.8850027,icons/cafe.png,OSM
+Tanger,Azzeddine,Restaurant,Formel,Azzeddine,35.7371338,-5.8863571,icons/restaurant.png,OSM
+Tanger,Café Anasim,Café,Formel,Café Anasim,35.7371328,-5.8864136,icons/cafe.png,OSM
+Tanger,Cafe Wardat Meknes,Café,Formel,Cafe Wardat Meknes,35.7371423,-5.8870679,icons/cafe.png,OSM
+Tanger,Café Yasmine,Café,Formel,Café Yasmine,35.7315217,-5.8825361,icons/cafe.png,OSM
+Tanger,Cafe Roma,Café,Formel,Cafe Roma,35.7327177,-5.8822717,icons/cafe.png,OSM
+Tanger,Restaurant Dubai,Restaurant,Formel,Boulevard Tarik Ibn Ziad,35.7635059,-5.8036955,icons/restaurant.png,OSM
+Tanger,Boughaz,Restaurant,Formel,Boughaz,35.7840764,-5.8086915,icons/restaurant.png,OSM
+Tanger,CAP Cafe,Café,Formel,Rue Omar El Mokahtar,35.759728,-5.8025577,icons/cafe.png,OSM
+Tanger,Pharmacie Sidi Bouwafi صيدلية سيدي بوافي,Parapharmacie,Formel,"Avenue Abou El Kacem Chrif Sebti, Tanger طنجة",35.7650061,-5.8235157,icons/pharmacy.png,OSM
+Tanger,Salon de Thé Sofia,Café,Formel,Boulevard Tarik Ibn Ziad,35.7626158,-5.8032635,icons/cafe.png,OSM
+Tanger,Super Marché Del Moll,Supermarché,Formel,Avenue Abdellah Ibn Rouaha,35.7654692,-5.7989172,icons/supermarket.png,OSM
+Tanger,Pharmacie Afilal صيدلية أفيلال,Parapharmacie,Formel,"Avenue Allal El Fassi, Tanger",35.7619903,-5.7998232,icons/pharmacy.png,OSM
+Tanger,L'herboriste du Nord,Restaurant,Formel,Avenue Allal El Fassi,35.7629541,-5.7986798,icons/restaurant.png,OSM
+Tanger,Al Jazira,Restaurant,Formel,Avenue Allal El Fassi,35.7623229,-5.7994579,icons/restaurant.png,OSM
+Tanger,Jawhara,Restaurant,Formel,Avenue Allal El Fassi,35.7624974,-5.7992265,icons/restaurant.png,OSM
+Tanger,Passion Pizzaria,Restaurant,Formel,Boulevard Tarik Ibn Ziad,35.7642273,-5.8039975,icons/restaurant.png,OSM
+Tanger,Pharmacie Place Des Arômes صيدلية العبير,Parapharmacie,Formel,Tanger,35.7608613,-5.7958861,icons/pharmacy.png,OSM
+Tanger,Pharmacie Metioui صيدلية المتيوي,Parapharmacie,Formel,"Avenue Mohamed V, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7748294,-5.7980371,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Madkhal Al Karim صيدلية المدخل الكريم,Parapharmacie,Formel,Tanger طنجة,35.7698574,-5.7893742,icons/pharmacy.png,OSM
+Tanger,Pharmacie Doha صيدلية الضحى,Parapharmacie,Formel,Tanger,35.7601813,-5.7913394,icons/pharmacy.png,OSM
+Tanger,Cafe Bayrout,Café,Formel,Cafe Bayrout,35.7582534,-5.7921327,icons/cafe.png,OSM
+Tanger,Pharmacie De Tanger صيدلية طنجة,Parapharmacie,Formel,Tanger,35.7546704,-5.7927828,icons/pharmacy.png,OSM
+Tanger,Cremerie Bilal,Restaurant,Formel,Rue Echahid Zaidi Mohamed Ben Daoud,35.7524566,-5.7977698,icons/restaurant.png,OSM
+Tanger,Cafe Bassime,Café,Formel,Rue Ibn El Kadi El Meknassi,35.7595401,-5.7931783,icons/cafe.png,OSM
+Tanger,Cafe Andaluza,Café,Formel,Route de Tétouan,35.7584573,-5.7932282,icons/cafe.png,OSM
+Tanger,Pharmacie Touzani صيدلية التوزاني,Parapharmacie,Formel,"Route de Tétouan, Tanger",35.7586041,-5.7933354,icons/pharmacy.png,OSM
+Tanger,Cafe Star,Café,Formel,Route de Tétouan,35.7596279,-5.7939755,icons/cafe.png,OSM
+Tanger,Sarayah food,Restaurant,Formel,Avenue Moussa Bnou Noussair,35.7782187,-5.8098772,icons/restaurant.png,OSM
+Tanger,Lubina blanca,Restaurant,Formel,Lubina blanca,35.7534427,-5.8294342,icons/restaurant.png,OSM
+Tanger,Yemma Yenou,Restaurant,Formel,Yemma Yenou,35.7830942,-5.8084091,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7785577,-5.8074694,icons/cafe.png,OSM
+Tanger,Venezia Ice,Restaurant,Formel,Venezia Ice,35.7831612,-5.7973306,icons/restaurant.png,OSM
+Tanger,Vintage,Restaurant,Formel,Vintage,35.7744725,-5.7821183,icons/restaurant.png,OSM
+Tanger,Restaurante Mesana Tanger,Restaurant,Formel,"Avenue Mohamed V, Bahia Azhar, Tangier",35.7758175,-5.7856324,icons/restaurant.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Rue Al Boussiri 3,35.7794744,-5.8117251,icons/supermarket.png,OSM
+Tanger,Café Babá,Café,Formel,Rue Sidi Hassani,35.7877895,-5.8115525,icons/cafe.png,OSM
+Tanger,Abou Tayssir,Restaurant,Formel,"Rue d'Italie, Tangier",35.7864705,-5.8134839,icons/restaurant.png,OSM
+Tanger,عند حسن باب القصبة,Restaurant,Formel,Rue de la Kasbah,35.7868317,-5.8138821,icons/restaurant.png,OSM
+Tanger,La Boutique,Café,Formel,La Boutique,35.7827736,-5.7981185,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue Siaghine,35.7850694,-5.8123981,icons/restaurant.png,OSM
+Tanger,Nord-Pinus Restaurant,Restaurant,Formel,"Rue Riad Sultan, Tanger طنجة",35.7889455,-5.813482,icons/restaurant.png,OSM
+Tanger,La Terrasse de Dar El Kasbah,Restaurant,Formel,Rue de la Kasbah,35.7870429,-5.8140617,icons/restaurant.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Boutique de confiserie sans nom,35.7814913,-5.8125256,icons/confectionery.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,طنجة,35.784618,-5.8126094,icons/convenience.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,طنجة,35.7863702,-5.8131715,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7883914,-5.7599003,icons/restaurant.png,OSM
+Tanger,Dar Naji دار ناجي,Restaurant,Formel,Dar Naji دار ناجي,35.7717159,-5.8054498,icons/restaurant.png,OSM
+Tanger,LA salon rouge,Restaurant,Formel,LA salon rouge,35.7813968,-5.8079454,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7101329,-5.8050767,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7102211,-5.8050207,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7747044,-5.7968578,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7739602,-5.797774,icons/restaurant.png,OSM
+Tanger,موزارت,Boulangerie,Formel,موزارت,35.7745092,-5.7981098,icons/bakery.png,OSM
+Tanger,Omega3,Restaurant,Formel,Omega3,35.7590564,-5.8376034,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Avenue Mohammed VI شارع محمد السادس,35.7797053,-5.8041314,icons/restaurant.png,OSM
+Tanger,Dall'Italiano,Restaurant,Formel,Dall'Italiano,35.7755629,-5.7870405,icons/restaurant.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7847006,-5.8126972,icons/bakery.png,OSM
+Tanger,Charaf,Café,Formel,Rue Smarine,35.7848293,-5.8126495,icons/cafe.png,OSM
+Tanger,Restaurant Tanger,Restaurant,Formel,Restaurant Tanger,35.7796045,-5.8109461,icons/restaurant.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7865882,-5.8122905,icons/supermarket.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7896471,-5.8098951,icons/restaurant.png,OSM
+Tanger,Red Cross,Restaurant,Formel,Red Cross,35.7819768,-5.8180782,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue des Postes,35.7853135,-5.8099199,icons/restaurant.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7837799,-5.8142468,icons/greengrocer.png,OSM
+Tanger,Souk des Femmes de la Montagne Jbala,Épicerie,Informel,Souk des Femmes de la Montagne Jbala,35.7838161,-5.8146277,icons/greengrocer.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7887248,-5.8100461,icons/cafe.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7769233,-5.8048463,icons/greengrocer.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7786193,-5.8072571,icons/bakery.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7757172,-5.80048,icons/bakery.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7769865,-5.8043187,icons/cafe.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7826343,-5.8197861,icons/bakery.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7850746,-5.8128026,icons/greengrocer.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Rue de la Kasbah,35.787554,-5.8146765,icons/confectionery.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7835692,-5.8128978,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.779473,-5.8106996,icons/restaurant.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.778166,-5.8142764,icons/bakery.png,OSM
+Tanger,Marché aux épices,Supermarché,Formel,Marché aux épices,35.7842951,-5.8119074,icons/supermarket.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7884742,-5.816124,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7778445,-5.8136961,icons/cafe.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Boutique de confiserie sans nom,35.7883908,-5.8155602,icons/confectionery.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7807945,-5.8123733,icons/cafe.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7834513,-5.8112135,icons/bakery.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7865415,-5.8122587,icons/bakery.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7861202,-5.8131583,icons/bakery.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Boutique de confiserie sans nom,35.7850601,-5.8121541,icons/confectionery.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7850185,-5.8124786,icons/cafe.png,OSM
+Tanger,Jawda Fruits,Café,Formel,Jawda Fruits,35.7846159,-5.8133084,icons/cafe.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7863833,-5.8135215,icons/bakery.png,OSM
+Tanger,Taj el Amrani,Boutique de confiserie,Informel,Rue de la Liberté,35.7831423,-5.8128852,icons/confectionery.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7866716,-5.8140228,icons/greengrocer.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7834673,-5.8111539,icons/cafe.png,OSM
+Tanger,MiniMarkt Belair,Supermarché,Formel,"Avenue Abi Chouaib Doukkali, Tanger طنجة",35.7731405,-5.8256375,icons/supermarket.png,OSM
+Tanger,Diala Food,Restaurant,Formel,Diala Food,35.7760452,-5.8200797,icons/restaurant.png,OSM
+Tanger,The Gold Crémerie,Restaurant,Formel,The Gold Crémerie,35.7505638,-5.8538928,icons/restaurant.png,OSM
+Tanger,Sandwich Yassin سندويش ياسين,Restaurant,Formel,Sandwich Yassin سندويش ياسين,35.729395,-5.7937451,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7829073,-5.798467,icons/restaurant.png,OSM
+Tanger,Anji Restaurant,Restaurant,Formel,Anji Restaurant,35.7792339,-5.8028536,icons/restaurant.png,OSM
+Tanger,Pharmacie El Irfane صيدلية العرفان 2,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7412978,-5.886864,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Faraj صيدلية الفرج,Parapharmacie,Formel,Tanger,35.7374727,-5.8835907,icons/pharmacy.png,OSM
+Tanger,Pharmacie Cap Spartel صيدلية كاب سبارطيل,Parapharmacie,Formel,Tanger طنجة,35.737151,-5.8875324,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Irfane صيدلية العرفان,Parapharmacie,Formel,"Avenue Moulay Rachid, Tanger",35.7324127,-5.8819208,icons/pharmacy.png,OSM
+Tanger,Pharmacie Route de Rabat صيدلية طريق الرباط,Parapharmacie,Formel,"Avenue des Forces Armées Royales شارع الجيش الملكي, Tanger",35.7296197,-5.8802996,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Moustakbal صيدلية المستقبل,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7338,-5.8686245,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bennani صيدلية بناني,Parapharmacie,Formel,"Route des Grottes d'Hercule, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7403433,-5.8778488,icons/pharmacy.png,OSM
+Tanger,Pharmacie Achakkar صيدلية أشقار,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7447997,-5.8845612,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Hamd صيدلية الحمد,Parapharmacie,Formel,"Avenue des Forces Armées Royales شارع الجيش الملكي, Tanger طنجة",35.7355071,-5.8587766,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hassani صيدلية الحسني,Parapharmacie,Formel,Tanger طنجة,35.7371355,-5.8556197,icons/pharmacy.png,OSM
+Tanger,Pharmacie Nour Moujamma Hassani صيدلية نور المجمع الحسني,Parapharmacie,Formel,Tanger طنجة,35.7309886,-5.8524769,icons/pharmacy.png,OSM
+Tanger,Pharmacie Wissal صيدلية وصال,Parapharmacie,Formel,Tanger طنجة,35.7323562,-5.8557741,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bayti صيدلية بيتي,Parapharmacie,Formel,Tanger طنجة,35.7315199,-5.848763,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ajial صيدلية أجيال,Parapharmacie,Formel,Tanger,35.7304537,-5.8458172,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bir El Ghazi صيدلية بئر الغازي,Parapharmacie,Formel,Tanger طنجة,35.7132712,-5.8109078,icons/pharmacy.png,OSM
+Tanger,Pharmacie La Perle du Boughaz صيدلية جوهرة البوغاز,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7096498,-5.8066446,icons/pharmacy.png,OSM
+Tanger,Pharmacie la Vie صيدلية الحياة,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7121675,-5.804804,icons/pharmacy.png,OSM
+Tanger,Pharmacie Salima صيدلية سليمة,Parapharmacie,Formel,Tanger,35.7205009,-5.7919902,icons/pharmacy.png,OSM
+Tanger,Pharmacie Khadak Dir صيدلية خضر دير,Parapharmacie,Formel,Tanger,35.7229624,-5.7918022,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hjar Sfar صيدلية حجر الصفر,Parapharmacie,Formel,Tanger,35.7230817,-5.7891985,icons/pharmacy.png,OSM
+Tanger,Pharmacie Madcher Al Aouama صيدلية مدشر العوامة,Parapharmacie,Formel,Tanger,35.7218432,-5.794929,icons/pharmacy.png,OSM
+Tanger,Pharmacie Azhar Chifae صيدلية أزهار الشفاء,Parapharmacie,Formel,Tanger,35.7203982,-5.7979005,icons/pharmacy.png,OSM
+Tanger,Pharmacie Aïn Dalya صيدلية عين دالية,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7201044,-5.8044386,icons/pharmacy.png,OSM
+Tanger,Pharmacie Khandaq El Ward صيدلية خندق الورد,Parapharmacie,Formel,Tanger طنجة,35.7278783,-5.7930472,icons/pharmacy.png,OSM
+Tanger,Pharmacie Abdelmajid Al Atia صيدلية عبد المجيد العطية,Parapharmacie,Formel,Tanger,35.7279901,-5.7880793,icons/pharmacy.png,OSM
+Tanger,Pharmacie Adam صيدلية اًدم,Parapharmacie,Formel,Tanger,35.7320608,-5.7882049,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ward El Aouama صيدلية ورد العوامة,Parapharmacie,Formel,Tanger,35.7305111,-5.7850469,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Assil صيدلية الأصيل,Parapharmacie,Formel,Tanger,35.7315316,-5.7661858,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sekka Aouama صيدلية السكة العوامة,Parapharmacie,Formel,Tanger طنجة,35.7322381,-5.7944065,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al karam صيدلية الكرم,Parapharmacie,Formel,Tanger طنجة,35.7274639,-5.768369,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ain Echifae صيدلية عين الشفاء,Parapharmacie,Formel,Tanger طنجة,35.7352668,-5.8510317,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Aouama Charkia صيدلية العوامة الشرقية,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7240954,-5.79953,icons/pharmacy.png,OSM
+Tanger,Pharmacie Gare Routière صيدلية المحطة الطرقية,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7228895,-5.8610412,icons/pharmacy.png,OSM
+Tanger,Pharmacie du Grand Stade صيدلية الملعب الكبير,Parapharmacie,Formel,Tanger طنجة,35.7382582,-5.847701,icons/pharmacy.png,OSM
+Tanger,Pharmacie Lilia صيدلية ليليا,Parapharmacie,Formel,Tanger,35.7153469,-5.8846399,icons/pharmacy.png,OSM
+Tanger,Pharmacie L'Amitié صيدلية الصداقة,Parapharmacie,Formel,Tanger,35.723227,-5.878017,icons/pharmacy.png,OSM
+Tanger,Pharmacie Houssam صيدلية حسام,Parapharmacie,Formel,Tanger,35.7118735,-5.8938187,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Filali صيدلية الفيلالي,Parapharmacie,Formel,Tanger,35.7097019,-5.8987876,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Al Arabi صيدلية ابن العربي,Parapharmacie,Formel,Tanger,35.7402627,-5.8677095,icons/pharmacy.png,OSM
+Tanger,Pharmacie Marshan صيدلية مرشان,Parapharmacie,Formel,Tanger,35.7409228,-5.8663561,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Khaldoun صيدلية ابن خلدون,Parapharmacie,Formel,Tanger,35.7469497,-5.7956736,icons/pharmacy.png,OSM
+Tanger,Pharmacie Dar Tounsi صيدلية دار التونسي,Parapharmacie,Formel,"Avenue Abdeslam Ben Bouhout, Tanger طنجة",35.7525722,-5.7988798,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Yakine صيدلية اليقين,Parapharmacie,Formel,Tanger طنجة,35.7521903,-5.7963115,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Majd صيدلية المجد,Parapharmacie,Formel,Tanger طنجة,35.7450726,-5.7963218,icons/pharmacy.png,OSM
+Tanger,Pharmacie La Source صيدلية المنبع,Parapharmacie,Formel,Tanger طنجة,35.7421059,-5.7966406,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mountassir صيدلية منتصر,Parapharmacie,Formel,Tanger طنجة,35.7379854,-5.7990585,icons/pharmacy.png,OSM
+Tanger,Pharmacie Grand Maghreb صيدلية المغرب الكبير,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.728395,-5.8061626,icons/pharmacy.png,OSM
+Tanger,Pharmacie Doha Louama صيدلية الضحى العوامة,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7243955,-5.806841,icons/pharmacy.png,OSM
+Tanger,Pharmacie Route El Aouama صيدلية طريق العوامة,Parapharmacie,Formel,"Avenue Al Quds شارع القدس, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7339531,-5.8018479,icons/pharmacy.png,OSM
+Tanger,Pharmacie Zineb صيدلية زينب,Parapharmacie,Formel,"Avenue Aicha Al-Moussafir, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7344339,-5.8052226,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Attabi صيدلية العتابي,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.737058,-5.8029729,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Zahara صيدلية الزهارة,Parapharmacie,Formel,Tanger طنجة,35.7408118,-5.8012384,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Hambra صيدلية الحمراء,Parapharmacie,Formel,"Avenue Aicha Al-Moussafir, Tanger طنجة",35.7389882,-5.8055448,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Aouda صيدلية العودة,Parapharmacie,Formel,"Rue Tunisie زنقة تونس, Tanger طنجة",35.7470338,-5.8057471,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hamza صيدلية حمزة,Parapharmacie,Formel,"Rue Yemen, Tanger طنجة",35.7482557,-5.8017203,icons/pharmacy.png,OSM
+Tanger,Pharmacie Anoual صيدلية أنوال,Parapharmacie,Formel,"Avenue Al Quds شارع القدس, Tanger طنجة",35.750137,-5.7993912,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Houria صيدلية الحرية,Parapharmacie,Formel,Tanger طنجة,35.7467466,-5.8003376,icons/pharmacy.png,OSM
+Tanger,Pharmacie Annour صيدلية النور,Parapharmacie,Formel,"Rue Mauritanie, Tanger طنجة",35.7447193,-5.8017768,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sania صيدلية السانيا,Parapharmacie,Formel,"Avenue Aicha Al-Moussafir, Tanger طنجة",35.7429855,-5.8060324,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Aouama صيدلية العوامة,Parapharmacie,Formel,"Boulevard Royaume d'Arabie Saoudite, Tanger طنجة",35.7433347,-5.7997666,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jirari صيدلية الجيراري,Parapharmacie,Formel,"Avenue Aicha Al-Moussafir, Tanger طنجة",35.7488173,-5.80866,icons/pharmacy.png,OSM
+Tanger,Pharmacie Afriquia صيدلية إفريقيا,Parapharmacie,Formel,"Avenue Moulay Ali Cherif, Tanger طنجة",35.752572,-5.8070116,icons/pharmacy.png,OSM
+Tanger,Pharmacie Moulay Ali Cherif صيدلية مولي علي الشريف,Parapharmacie,Formel,"Avenue Moulay Ali Cherif, Tanger طنجة",35.7515983,-5.8020735,icons/pharmacy.png,OSM
+Tanger,Pharmacie Fares صيدلية فارس,Parapharmacie,Formel,"Avenue Abdeslam Ben Bouhout, Tanger",35.7555289,-5.7948987,icons/pharmacy.png,OSM
+Tanger,Pharmacie du Quartier صيدلية الحي,Parapharmacie,Formel,"Avenue R'gaia, Tanger",35.7572738,-5.7965159,icons/pharmacy.png,OSM
+Tanger,Pharmacie Irchad صيدلية الإرشاد,Parapharmacie,Formel,"Avenue R'gaia, Tanger طنجة",35.7553991,-5.7989719,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Raha صيدلية الراحة,Parapharmacie,Formel,"Boulevard Tarik Ibn Ziad شارع طارق بن زياد, Tanger طنجة",35.7660064,-5.8049135,icons/pharmacy.png,OSM
+Tanger,Pharmacie Passadena صيدلية باسادينا,Parapharmacie,Formel,"Route de Tétouan, Tanger طنجة",35.7660792,-5.7995678,icons/pharmacy.png,OSM
+Tanger,Grande Pharmacie Rif صيدلية الريف الكبرى,Parapharmacie,Formel,"Avenue Moulay Ali Cherif, Tanger طنجة",35.7539222,-5.8100232,icons/pharmacy.png,OSM
+Tanger,Pharmacie Benallal صيدلية ابن علال,Parapharmacie,Formel,"Boulevard Fatima Zahra, Tanger طنجة",35.7554299,-5.8020759,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hay Bouhout صيدلية حي بوحوت,Parapharmacie,Formel,"Avenue Abdelkhalek Torres, Tanger طنجة",35.7553348,-5.8055756,icons/pharmacy.png,OSM
+Tanger,Pharmacie de la Santé صيدلية الصحة,Parapharmacie,Formel,"Boulevard Tarik Ibn Ziad شارع طارق بن زياد, Tanger",35.7581749,-5.8015535,icons/pharmacy.png,OSM
+Tanger,Pharmacie Tafilalet صيدلية تافيلالت,Parapharmacie,Formel,Tanger طنجة,35.7571433,-5.8103002,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Hikma صيدلية الحكمة,Parapharmacie,Formel,"Rue Omar El Mokhtar, Tanger طنجة",35.7591814,-5.8048347,icons/pharmacy.png,OSM
+Tanger,Pharmacie Drissia صيدلية الإدريسية,Parapharmacie,Formel,"Boulevard Tarik Ibn Ziad شارع طارق بن زياد, Tanger طنجة",35.7622996,-5.8034792,icons/pharmacy.png,OSM
+Tanger,Pharmacie du Parc صيدلية الروض,Parapharmacie,Formel,"Boulevard Moulay Soulayman, Tanger طنجة",35.7630107,-5.8126443,icons/pharmacy.png,OSM
+Tanger,Pharmacie Province صيدلية العمالة,Parapharmacie,Formel,"Rue de la Province, Tanger طنجة",35.7643841,-5.8082636,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Kodss صيدلية القدس,Parapharmacie,Formel,"Rue Mansour Ben Abi Amir, Tanger طنجة",35.7625622,-5.8065548,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Fahs صيدلية الفحص,Parapharmacie,Formel,Tanger طنجة,35.7503577,-5.8147573,icons/pharmacy.png,OSM
+Tanger,Pharmacie Assalam صيدلية السلام,Parapharmacie,Formel,"Rue Oued Ouargha شارع وادي ورغة, Tanger طنجة",35.7518181,-5.8116118,icons/pharmacy.png,OSM
+Tanger,Pharmacie Zaoudia صيدلية الزاودية,Parapharmacie,Formel,"Avenue Achouhada, Tanger طنجة",35.7555978,-5.8166095,icons/pharmacy.png,OSM
+Tanger,Pharmacie Masjid Mabrouka صيدلية مسجد مبروكة,Parapharmacie,Formel,Tanger طنجة,35.7572922,-5.8132476,icons/pharmacy.png,OSM
+Tanger,Pharmacie Beni Makada صيدلية بني مكادة,Parapharmacie,Formel,"Boulevard Moulay Soulayman, Tanger طنجة",35.7591748,-5.8128161,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mabrouka صيدلية مبروكة,Parapharmacie,Formel,"Rue Ai Benbtaher Abih, Tanger طنجة",35.7582633,-5.8147929,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Kantara صيدلية القنطرة,Parapharmacie,Formel,Tanger طنجة,35.7589782,-5.8214875,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Annafis صيدلية بن النفيس,Parapharmacie,Formel,"Rue My Tahar Ben Abdelkrim Boughaz, Tanger طنجة",35.7613621,-5.8172393,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hay Al Boughaz صيدلية حي البوغاز,Parapharmacie,Formel,Tanger طنجة,35.7611284,-5.8141052,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mouadafine صيدلية الموظفين,Parapharmacie,Formel,Tanger طنجة,35.7587386,-5.8186058,icons/pharmacy.png,OSM
+Tanger,Pharmacie Préfecture Beni Makada صيدلية عمالة بني مكادة,Parapharmacie,Formel,"Rue El Hind, Tanger طنجة",35.7418415,-5.8097779,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Fath صيدلية الفتح,Parapharmacie,Formel,"Boulevard Royaume d'Arabie Saoudite, Tanger",35.7421352,-5.8125651,icons/pharmacy.png,OSM
+Tanger,Pharmacie Badr صيدلية بدر,Parapharmacie,Formel,"Rue El Hind, Tanger طنجة",35.7450738,-5.8094117,icons/pharmacy.png,OSM
+Tanger,Pharmacie Belkacem صيدلية بلقاسم,Parapharmacie,Formel,Tanger طنجة,35.7472566,-5.8114154,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ouled Allal صيدلية أولاد علال,Parapharmacie,Formel,"Boulevard Royaume d'Arabie Saoudite, Tanger طنجة",35.7435833,-5.8152877,icons/pharmacy.png,OSM
+Tanger,Pharmacie Nouvelle الصيدلية الجديدة,Parapharmacie,Formel,"Rue 4 زنقة, Tanger طنجة",35.7573328,-5.8242892,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Hilal صيدلية الهلال,Parapharmacie,Formel,Tanger طنجة,35.7542749,-5.8302825,icons/pharmacy.png,OSM
+Tanger,Pharmacie du Nord صيدلية الشمال,Parapharmacie,Formel,Tanger طنجة,35.7584477,-5.8280272,icons/pharmacy.png,OSM
+Tanger,Pharmacie Anas صيدلية أنس,Parapharmacie,Formel,"Avenue El Hoceima, Tanger طنجة",35.751932,-5.8318449,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bni Touzine صيدلية بني توزين,Parapharmacie,Formel,Tanger طنجة,35.7361164,-5.8436013,icons/pharmacy.png,OSM
+Tanger,Pharmacie Riad ahlen صيدلية رياض أهلا,Parapharmacie,Formel,Tanger طنجة,35.742425,-5.843168,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sara صيدلية سارة,Parapharmacie,Formel,Tanger طنجة,35.7381529,-5.8357057,icons/pharmacy.png,OSM
+Tanger,Pharmacie Chems Ahlan صيدلية شمس أهلا,Parapharmacie,Formel,"Rue Al Fidae, Tanger طنجة",35.7423713,-5.8384262,icons/pharmacy.png,OSM
+Tanger,Grande Pharmacie Assia صيدلية اسيا الكبرى,Parapharmacie,Formel,"Boulevard Royaume d'Arabie Saoudite, Tanger طنجة",35.7444463,-5.8328432,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Kaoutar صيدلية الكوثر,Parapharmacie,Formel,Tanger طنجة,35.7450295,-5.8393477,icons/pharmacy.png,OSM
+Tanger,Pharmacie Taferssiti صيدلية تافرسيتي,Parapharmacie,Formel,"Avenue Al Afw, Tanger طنجة",35.7414332,-5.8336189,icons/pharmacy.png,OSM
+Tanger,Pharmacie Annasr صيدلية النصر,Parapharmacie,Formel,"Avenue Martil, Tanger طنجة",35.7504079,-5.8295296,icons/pharmacy.png,OSM
+Tanger,Pharmacie Beni Ouriaghel صيدلية بني ورياغل,Parapharmacie,Formel,Tanger طنجة,35.7461918,-5.8298527,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ahlan صيدلية أهلا,Parapharmacie,Formel,"Boulevard Royaume d'Arabie Saoudite, Tanger طنجة",35.7475809,-5.8404456,icons/pharmacy.png,OSM
+Tanger,Pharmacie Erradi صيدلية الراضي,Parapharmacie,Formel,"Avenue Nigeria, Tanger طنجة",35.7486334,-5.8376615,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bendibane صيدلية بن ديبن,Parapharmacie,Formel,Tanger طنجة,35.7559422,-5.8209421,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Firdaous صيدلية الفردوس,Parapharmacie,Formel,Tanger طنجة,35.7543733,-5.8277417,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hay Ouarda صيدلية حي الوردة,Parapharmacie,Formel,"Avenue Moulay Ali Cherif, Tanger طنجة",35.7538142,-5.818627,icons/pharmacy.png,OSM
+Tanger,Pharmacie Madrid صيدلية مدريد,Parapharmacie,Formel,"Rue Iran زنقة إيران, Tanger طنجة",35.7527334,-5.8220466,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ghailane صيدلية غيلان,Parapharmacie,Formel,"Rue Malaisie, Tanger طنجة",35.7516884,-5.8184929,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Mouna صيدلية المنى,Parapharmacie,Formel,Tanger,35.7491823,-5.8174646,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Idrissi صيدلية الإدريسي,Parapharmacie,Formel,Tanger طنجة,35.7462614,-5.8170134,icons/pharmacy.png,OSM
+Tanger,Pharmacie Zemzem صيدلية زمزم,Parapharmacie,Formel,Tanger,35.7460004,-5.8207251,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Jamae صيدلية الجامع,Parapharmacie,Formel,"Boulevard Royaume d'Arabie Saoudite, Tanger",35.7432827,-5.82036,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Toufail صيدلية بن طفيل,Parapharmacie,Formel,Tanger,35.7450041,-5.8233534,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bir Chifae صيدلية بير الشفاء,Parapharmacie,Formel,"Boulevard Royaume d'Arabie Saoudite, Tanger",35.7428183,-5.8259495,icons/pharmacy.png,OSM
+Tanger,Pharmacie Avenue Koweït صيدلية شارع الكويت,Parapharmacie,Formel,Tanger طنجة,35.7393423,-5.8120831,icons/pharmacy.png,OSM
+Tanger,Pharmacie Zouitina صيدلية الزويتينة,Parapharmacie,Formel,Tanger,35.732901,-5.8116348,icons/pharmacy.png,OSM
+Tanger,Pharmacie Andalucia صيدلية الأندلسية,Parapharmacie,Formel,"Rue 1 زنقة, Tanger طنجة",35.7312268,-5.8070085,icons/pharmacy.png,OSM
+Tanger,Pharmacie Imam Ali صيدلية إمام علي,Parapharmacie,Formel,Tanger,35.7294235,-5.8124782,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Ouroud Malika صيدلية الورود مليكة,Parapharmacie,Formel,Tanger طنجة,35.7264792,-5.8093655,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Mers صيدلية المرس,Parapharmacie,Formel,Tanger,35.7391683,-5.8252248,icons/pharmacy.png,OSM
+Tanger,Pharmacie Achennad صيدلية أشناد,Parapharmacie,Formel,Tanger,35.7404209,-5.8286718,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Hadri صيدلية الحضري,Parapharmacie,Formel,Tanger,35.7360571,-5.8306417,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bayt Al Makdisse صيدلية بيت المقدس,Parapharmacie,Formel,Tanger,35.7384796,-5.8319203,icons/pharmacy.png,OSM
+Tanger,Pharmacie Riad Achifaa صيدلية رياض الشفاء,Parapharmacie,Formel,Tanger,35.735227,-5.8341992,icons/pharmacy.png,OSM
+Tanger,Pharmacie Salama صيدلية السلامة,Parapharmacie,Formel,Tanger,35.7376483,-5.8278288,icons/pharmacy.png,OSM
+Tanger,Pharmacie Beni Said صيدلية بني سعيد,Parapharmacie,Formel,Tanger,35.7328169,-5.8318572,icons/pharmacy.png,OSM
+Tanger,Pharmacie Boughlala صيدلية بوغلالة,Parapharmacie,Formel,Tanger,35.7295632,-5.8350427,icons/pharmacy.png,OSM
+Tanger,Pharmacie Alharrarine صيدلية الحرارين,Parapharmacie,Formel,Tanger,35.7301164,-5.8392704,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Mesnaoui صيدلية المسناوي,Parapharmacie,Formel,Tanger,35.7348007,-5.8274459,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bhrayen صيدلية البحريين,Parapharmacie,Formel,Tanger,35.7323353,-5.8261185,icons/pharmacy.png,OSM
+Tanger,Pharmacie Complexe Al Baraka 1 صيدلية مجمع البركة,Parapharmacie,Formel,Tanger,35.731719,-5.8184442,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ramses صيدلية رمسيس,Parapharmacie,Formel,Tanger,35.7288515,-5.8180304,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mikou صيدلية ميكو,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7248815,-5.8133417,icons/pharmacy.png,OSM
+Tanger,Pharmacie Tanmia صيدلية التنمية,Parapharmacie,Formel,"Route de Tétouan, Tanger طنجة",35.7374112,-5.7657254,icons/pharmacy.png,OSM
+Tanger,Pharmacie Rahhali صيدلية الرحالي,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7401384,-5.765085,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jihane صيدلية جيهان,Parapharmacie,Formel,"Route de Tétouan, Tanger",35.7418848,-5.7754502,icons/pharmacy.png,OSM
+Tanger,Pharmacie Aïn Al Jadida صيدلية عين الجديدة,Parapharmacie,Formel,Tanger,35.7461422,-5.7754259,icons/pharmacy.png,OSM
+Tanger,Pharmacie M'Ghogha صيدلية مغوغة,Parapharmacie,Formel,"Route de Tétouan, Tanger",35.7436011,-5.7780437,icons/pharmacy.png,OSM
+Tanger,Pharmacie Najah صيدلية النجاح,Parapharmacie,Formel,Tanger,35.7476996,-5.7727257,icons/pharmacy.png,OSM
+Tanger,Pharmacie Leila صيدلية ليلى,Parapharmacie,Formel,Tanger طنجة,35.7482953,-5.7778738,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ali Atifi صيدلية علي العاطيفي,Parapharmacie,Formel,Tanger,35.7497991,-5.7750419,icons/pharmacy.png,OSM
+Tanger,Pharmacie Zone Industrielle صيدلية الحي الصناعي,Parapharmacie,Formel,"Route de Tétouan, Tanger",35.7456342,-5.7826468,icons/pharmacy.png,OSM
+Tanger,Pharmacie M'Ghogha Kbira صيدلية مغوغة الكبرى,Parapharmacie,Formel,Tanger,35.7506064,-5.7803861,icons/pharmacy.png,OSM
+Tanger,Pharmacie Taissir صيدلية التيسير,Parapharmacie,Formel,Tanger,35.7515728,-5.7870662,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sania Malabata صيدلية السانيا ملابطا,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7779244,-5.7542079,icons/pharmacy.png,OSM
+Tanger,Pharmacie Akalai صيدلية أكلاعي,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7679127,-5.7523456,icons/pharmacy.png,OSM
+Tanger,Pharmacie Oued Sania صيدلية وادي السانية,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7689272,-5.7571945,icons/pharmacy.png,OSM
+Tanger,صيدلية عيش,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.763499,-5.756338,icons/pharmacy.png,OSM
+Tanger,Pharmacie Assabr صيدلية الصبر,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7581198,-5.7605838,icons/pharmacy.png,OSM
+Tanger,صيدلية الرضى,Parapharmacie,Formel,طنجة,35.7624593,-5.7625914,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ben Ayad صيدلية بن عياد,Parapharmacie,Formel,"Rue Plage Kaa Asrass, Tanger",35.7704222,-5.7719122,icons/pharmacy.png,OSM
+Tanger,Pharmacie Perle de Méditerranée صيدلية لؤلؤة المتوسط,Parapharmacie,Formel,"Rue Plage Ain Addaib, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7673647,-5.7610958,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibouyen صيدلية إبويين,Parapharmacie,Formel,Tanger,35.771037,-5.7649389,icons/pharmacy.png,OSM
+Tanger,Pharmacie Dhar El Mers صيدلية ظهر المرس,Parapharmacie,Formel,Tanger,35.7667996,-5.7650737,icons/pharmacy.png,OSM
+Tanger,Pharmacie Meftah El Khair صيدلية مفتاح الخير,Parapharmacie,Formel,"Rue Plage Akwasse Briech, Tanger",35.7679104,-5.7733356,icons/pharmacy.png,OSM
+Tanger,صيدلية البحر الابيض المتوسط,Parapharmacie,Formel,"Rue Plage Oualidia, Tanger",35.7691537,-5.7674069,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Ghandouri صيدلية الغاندوري,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7823562,-5.7612436,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Issrae صيدلية الإسراء,Parapharmacie,Formel,Tanger,35.7588341,-5.7864931,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hay Benkirane صيدلية حي بنكيران,Parapharmacie,Formel,Tanger,35.7601988,-5.78885,icons/pharmacy.png,OSM
+Tanger,صيدلية مسجد الفتح,Parapharmacie,Formel,Tanger,35.7644754,-5.7832312,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Alia صيدلية العالية,Parapharmacie,Formel,"Rue Ibn Al Kadi زنقة ابن القاضي, Tanger",35.7636391,-5.794075,icons/pharmacy.png,OSM
+Tanger,Pharmacie Palestine صيدلية فلسطين,Parapharmacie,Formel,Tanger,35.7640867,-5.7909213,icons/pharmacy.png,OSM
+Tanger,Pharmacie Saada صيدلية السعادة,Parapharmacie,Formel,"Route de Tétouan, Tanger",35.7632332,-5.7958386,icons/pharmacy.png,OSM
+Tanger,Pharmacie Charf صيدلية شرف,Parapharmacie,Formel,"Avenue Yacoub El Mansour, Tanger",35.7664721,-5.7940716,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jardins Andalous صيدلية حدائق الأندلس,Parapharmacie,Formel,"Avenue Mohammed VI شارع محمد السادس, Tanger طنجة",35.774374,-5.7843316,icons/pharmacy.png,OSM
+Tanger,Pharmacie Santé City Center صيدلية الصحة سيتي سنتر,Parapharmacie,Formel,Tanger طنجة,35.7706519,-5.7823642,icons/pharmacy.png,OSM
+Tanger,Pharmacie de la Gare صيدلية محطة القطار,Parapharmacie,Formel,Tanger طنجة,35.7713283,-5.7858875,icons/pharmacy.png,OSM
+Tanger,Pharmacie Laaziza صيدلية العزيزة,Parapharmacie,Formel,"Rue Moulay Hicham, Tanger طنجة",35.772023,-5.7951018,icons/pharmacy.png,OSM
+Tanger,Pharmacie Aida صيدلية عايدة,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7753792,-5.7952556,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Andalous صيدلية الأندلس,Parapharmacie,Formel,"Boulevard Mohamed V شارع محمد الخامس, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7757811,-5.8015618,icons/pharmacy.png,OSM
+Tanger,Pharmacie 2000 صيدلية,Parapharmacie,Formel,Tanger طنجة,35.7689607,-5.8115506,icons/pharmacy.png,OSM
+Tanger,Pharmacie Moulay Youssef صيدلية مولاي يوسف,Parapharmacie,Formel,"Boulevard Moulay Youssef, Tanger طنجة",35.7700159,-5.8057085,icons/pharmacy.png,OSM
+Tanger,Pharmacie Phardet صيدلية فارضت,Parapharmacie,Formel,"Boulevard de Fés, Tanger طنجة",35.7705717,-5.8141986,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Amal صيدلية الأمل,Parapharmacie,Formel,"Avenue Moulay Abdelaziz, Tanger طنجة",35.7622384,-5.8194224,icons/pharmacy.png,OSM
+Tanger,Pharmacie Place du Maroc صيدلية ساحة المغرب,Parapharmacie,Formel,"Avenue Moulay Abdelaziz, Tanger",35.7657382,-5.8163376,icons/pharmacy.png,OSM
+Tanger,Avenue Youssef Ibn Tachfine شارع يوسف بن تاشفين,Parapharmacie,Formel,"Avenue Ibn Tachfine, Tanger طنجة",35.7710518,-5.8031016,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jade صيدلية جاد,Parapharmacie,Formel,"rue Ibn Ajroum, Tanger طنجة",35.772407,-5.8053327,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Farabi صيدلية الفرابي,Parapharmacie,Formel,"Avenue Omar Bnou Khattab, Tanger طنجة",35.7723097,-5.8076621,icons/pharmacy.png,OSM
+Tanger,Pharmacie La Wilaya صيدلية الولاية,Parapharmacie,Formel,"Avenue de la Marche Verte شارع المسيرة الخضراء, Tanger طنجة",35.7725945,-5.8113934,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ariha صيدلية أريحا,Parapharmacie,Formel,"Boulevard Moulay Youssef, Tanger طنجة",35.771005,-5.8113856,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jamila صيدلية جميلة,Parapharmacie,Formel,"Avenue de Fès, Tanger طنجة",35.7729531,-5.8138968,icons/pharmacy.png,OSM
+Tanger,Pharmacie Granada صيدلية غرناطة,Parapharmacie,Formel,"Rue Tehran, Tanger طنجة",35.7760393,-5.8080033,icons/pharmacy.png,OSM
+Tanger,Grande Pharmacie Zeroual صيدلية زروال الكبرى,Parapharmacie,Formel,"Avenue de Fès, Tanger طنجة",35.7760357,-5.8140097,icons/pharmacy.png,OSM
+Tanger,Pharmacie du Lycée صيدلية الليسي,Parapharmacie,Formel,"Rue Allal Ben Abdallah, Tanger طنجة",35.7781229,-5.8096733,icons/pharmacy.png,OSM
+Tanger,Grande Pharmacie Pasteur الصيدلية الكبرى باستور,Parapharmacie,Formel,"Place de France, Tanger طنجة",35.7810778,-5.8123201,icons/pharmacy.png,OSM
+Tanger,Pharmacie Centrale الصيدلية المركزية,Parapharmacie,Formel,"Boulevard Pasteur, Tanger طنجة",35.780116,-5.8100992,icons/pharmacy.png,OSM
+Tanger,Pharmacie de Paris صيدلية باريس,Parapharmacie,Formel,"Place de France, Tanger طنجة",35.78087,-5.8122742,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Rochd صيدلية بن رشد,Parapharmacie,Formel,"Rue d'Angleterre, Tanger طنجة",35.778412,-5.8191224,icons/pharmacy.png,OSM
+Tanger,Pharmacie M'sallah صيدلية المصلى,Parapharmacie,Formel,"Avenue Sidi Mohamed Ben Abdellah, Tanger طنجة",35.7743237,-5.8175644,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn khatib صيدلية ابن الخطيب,Parapharmacie,Formel,"Avenue Docteur Faraj, Tanger طنجة",35.7753514,-5.8201833,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Kindy صيدلية الكندي,Parapharmacie,Formel,"Avenue Haroun Errachid, Tanger طنجة",35.7730008,-5.8218784,icons/pharmacy.png,OSM
+Tanger,Pharmacie Val Fleuri صيدلية فال فلوري,Parapharmacie,Formel,"Boulevard Moulay Rachid شارع مولاي رشيد, Tanger طنجة",35.7769023,-5.8283848,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bel Air صيدلية بيلير,Parapharmacie,Formel,Tanger طنجة,35.774169,-5.8261136,icons/pharmacy.png,OSM
+Tanger,Pharmacie Chifae صيدلية الشفاء,Parapharmacie,Formel,"Boulevard Moulay Rachid شارع مولاي رشيد, Tanger طنجة",35.7789399,-5.825752,icons/pharmacy.png,OSM
+Tanger,Pharmacie Souk El Bakar صيدلية سوق البقر,Parapharmacie,Formel,"Avenue Sidi Amar, Tanger طنجة",35.7790739,-5.8308461,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mister Khouch صيدلية مستر خوش,Parapharmacie,Formel,"Avenue d'Anfa, Tanger طنجة",35.7738241,-5.8327767,icons/pharmacy.png,OSM
+Tanger,Pharmacie Camelia صيدلية كاميليا,Parapharmacie,Formel,"Boulevard Moulay Rachid شارع مولاي رشيد, Tanger طنجة",35.7730293,-5.8296408,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Imam Malik صيدلية إمام مالك,Parapharmacie,Formel,"Avenue Abou El Kacem Chrif Sebti, Tanger طنجة",35.7621172,-5.8222234,icons/pharmacy.png,OSM
+Tanger,Pharmacie Rabea El Adaouia صيدلية رابعة العدوية,Parapharmacie,Formel,Tanger طنجة,35.7652763,-5.824776,icons/pharmacy.png,OSM
+Tanger,Pharmacie Casabarata صيدلية كازاباراتا,Parapharmacie,Formel,"Avenue Moulay Hafid Ibn Abdelhafid, Tanger طنجة",35.767018,-5.8213004,icons/pharmacy.png,OSM
+Tanger,Pharmacie Anfa صيدلية أنفا,Parapharmacie,Formel,"Avenue Haroun Errachid, Tanger طنجة",35.7689049,-5.8171629,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Ghazali صيدلية الغزالي,Parapharmacie,Formel,"Avenue Haroun Errachid, Tanger طنجة",35.7697558,-5.8211379,icons/pharmacy.png,OSM
+Tanger,Grande Pharmacie Souani صيدلية السواني الكبرى,Parapharmacie,Formel,"Avenue d'Anfa, Tanger",35.7701548,-5.8242214,icons/pharmacy.png,OSM
+Tanger,Pharmacie Populaire الصيدلية الشعبية,Parapharmacie,Formel,Tanger طنجة,35.7682205,-5.8249103,icons/pharmacy.png,OSM
+Tanger,Grande Pharmacie Branes صيدلية برانص الكبرى,Parapharmacie,Formel,"Boulevard Faisal Ibn Abdelaziz, Tanger طنجة",35.7628519,-5.8249922,icons/pharmacy.png,OSM
+Tanger,Pharmacie Abi Abass Sebti صيدلية العباس السبتي,Parapharmacie,Formel,Tanger طنجة,35.7675312,-5.828763,icons/pharmacy.png,OSM
+Tanger,Pharmacie Inas صيدلية إيناس,Parapharmacie,Formel,"Avenue Ben Abi Zarae, Tanger طنجة",35.7599922,-5.830995,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Batouta صيدلية ابن بطوطة,Parapharmacie,Formel,"Rue Ibn Ardoune, Tanger طنجة",35.7628179,-5.8320191,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Barrajan صيدلية ابن برجان,Parapharmacie,Formel,"Rue des Cedres, Tanger طنجة",35.7577169,-5.8329304,icons/pharmacy.png,OSM
+Tanger,Pharmacie Atlas صيدلية أطلس,Parapharmacie,Formel,"Rue Ibn Ardoune, Tanger طنجة",35.7650926,-5.8279345,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sanawbar صيدلية الصنوبر,Parapharmacie,Formel,"Rue des Pins, Tanger طنجة",35.7574911,-5.8369439,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Yasmine صيدلية الياسمين,Parapharmacie,Formel,"Avenue de Genévriers, Tanger طنجة",35.7571792,-5.8404784,icons/pharmacy.png,OSM
+Tanger,Pharmacie Narjiss صيدلية نرجيس,Parapharmacie,Formel,"Avenue de Genévriers, Tanger طنجة",35.7556071,-5.8344612,icons/pharmacy.png,OSM
+Tanger,Pharmacie Salaheddine صيدلية صلاح الدين,Parapharmacie,Formel,"Rue Fkih Ben Mekki, Tanger طنجة",35.7544787,-5.8376607,icons/pharmacy.png,OSM
+Tanger,Pharmacie Fayna صيدلية فاينة,Parapharmacie,Formel,"Rue Forêt Eucalyptus, Tanger طنجة",35.7607275,-5.8396831,icons/pharmacy.png,OSM
+Tanger,Pharmacie Abbes صيدلية عباس,Parapharmacie,Formel,Tanger طنجة,35.7562288,-5.8440432,icons/pharmacy.png,OSM
+Tanger,Pharmacie Arrabie صيدلية الربيع,Parapharmacie,Formel,Tanger طنجة,35.7537398,-5.8454633,icons/pharmacy.png,OSM
+Tanger,Pharmacie Principale الصيدلية الرئيسية,Parapharmacie,Formel,Tanger طنجة,35.7539306,-5.8416408,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Masjid صيدلية المسجد,Parapharmacie,Formel,Tanger طنجة,35.7520833,-5.8368547,icons/pharmacy.png,OSM
+Tanger,Pharmacie Moncef صيدلية منصف,Parapharmacie,Formel,"Avenue des Forces Armées Royales شارع الجيش الملكي, Tanger طنجة",35.7505782,-5.8389402,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Balsam صيدلية البلسم,Parapharmacie,Formel,Tanger طنجة,35.7509305,-5.842056,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibrahim Al Khalil صيدلية إبراهيم الخليل,Parapharmacie,Formel,Tanger طنجة,35.7461654,-5.8509652,icons/pharmacy.png,OSM
+Tanger,Pharmacie 6 Novembre صيدلية 6 نونبر,Parapharmacie,Formel,Tanger طنجة,35.7453486,-5.8476183,icons/pharmacy.png,OSM
+Tanger,Pharmacie Marjane Tanger صيدلية مرجان طنجة,Parapharmacie,Formel,"Avenue des Forces Armées Royales شارع الجيش الملكي, Tanger طنجة",35.7464496,-5.8440326,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jnan Marjane صيدلية جنان مرجان,Parapharmacie,Formel,Tanger طنجة,35.7478223,-5.8459313,icons/pharmacy.png,OSM
+Tanger,Pharmacie Fleming صيدلية فلمينغ,Parapharmacie,Formel,Tanger طنجة,35.7445151,-5.8549137,icons/pharmacy.png,OSM
+Tanger,Pharmacie Chorafa صيدلية الشرفاء,Parapharmacie,Formel,"Boulevard Moulay Rachid شارع مولاي رشيد, Tanger طنجة",35.7475556,-5.8589924,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Bayrouni صيدلية البيروني,Parapharmacie,Formel,Tanger طنجة,35.7514966,-5.8479752,icons/pharmacy.png,OSM
+Tanger,Pharmacie Tanja Al Koubra صيدلية طنجة الكبرى,Parapharmacie,Formel,"Boulevard Moulay Rachid شارع مولاي رشيد, Tanger طنجة",35.7525128,-5.8522603,icons/pharmacy.png,OSM
+Tanger,Pharmacie San Francisco صيدلية سان فرانسيسكو,Parapharmacie,Formel,"Avenue Habib Bourguiba, Tanger طنجة",35.7807498,-5.8240771,icons/pharmacy.png,OSM
+Tanger,Pharmacie Aïn Hayani صيدلية عين الحياني,Parapharmacie,Formel,"Rue Imam Kastalani, Tanger",35.7828892,-5.8282247,icons/pharmacy.png,OSM
+Tanger,Pharmacie Imam Mouslim صيدلية إمام مسلم,Parapharmacie,Formel,"Rue Imam Mouslim زنقة الإمام مسلم, Tanger",35.7854093,-5.8293717,icons/pharmacy.png,OSM
+Tanger,Pharmacie Arrazi صيدلية الرازي,Parapharmacie,Formel,"Boulevard Moulay Rachid شارع مولاي رشيد, Tanger طنجة",35.7637104,-5.8378925,icons/pharmacy.png,OSM
+Tanger,Pharmacie Annajat صيدلية النجاة,Parapharmacie,Formel,"Boulevard Moulay Rachid شارع مولاي رشيد, Tanger طنجة",35.7699613,-5.831943,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sat Filage صيدلية سات فيلاج,Parapharmacie,Formel,Tanger طنجة,35.7597607,-5.8432866,icons/pharmacy.png,OSM
+Tanger,Pharmacie Tarik El Moujahidin صيدلية طريق المجاهدين,Parapharmacie,Formel,"Rue Al-Moujahidine المجاهدين, Tanger طنجة",35.7699893,-5.8437546,icons/pharmacy.png,OSM
+Tanger,Pharmacie la Raison صيدلية النهى,Parapharmacie,Formel,Tanger طنجة,35.7671804,-5.8448185,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Ihssane صيدلية الإحسان,Parapharmacie,Formel,"Rue Boutrika, Tanger",35.7577533,-5.8527663,icons/pharmacy.png,OSM
+Tanger,Pharmacie Imam Chadili صيدلية إمام الشاذلي,Parapharmacie,Formel,Tanger,35.7558529,-5.8503253,icons/pharmacy.png,OSM
+Tanger,Pharmacie les Parents صيدلية الأبوين,Parapharmacie,Formel,Tanger,35.7578878,-5.8468026,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hay Al Manar صيدلية حي المنار,Parapharmacie,Formel,Tanger,35.75959,-5.8495551,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Madina صيدلية المدينة,Parapharmacie,Formel,Tanger,35.7673499,-5.8528705,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mehdia Golf صيدلية مهدية كولف,Parapharmacie,Formel,Tanger,35.7640801,-5.8518522,icons/pharmacy.png,OSM
+Tanger,Pharmacie Soussia صيدلية سوسية,Parapharmacie,Formel,Tanger,35.7618138,-5.8535855,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Kawacim صيدلية القواسم,Parapharmacie,Formel,Tanger,35.7651065,-5.8554297,icons/pharmacy.png,OSM
+Tanger,Pharmacie Chair صيدلية الشاعر,Parapharmacie,Formel,Tanger طنجة,35.7626331,-5.8448568,icons/pharmacy.png,OSM
+Tanger,Pharmacie Masjid Al Mouhit صيدلية مسجد المحيط,Parapharmacie,Formel,Tanger,35.7621074,-5.8485761,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bouarraquia صيدلية بوعراقية,Parapharmacie,Formel,"Avenue Hassan II شارع الحسن الثاني, Tanger طنجة",35.7825789,-5.8179886,icons/pharmacy.png,OSM
+Tanger,Pharmacie Khosafat صيدلية خوصافات,Parapharmacie,Formel,"Avenue Hassan I, Tanger طنجة",35.7857958,-5.8161579,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ibn Sina صيدلية ابن سينا,Parapharmacie,Formel,"Avenue Hassan II شارع الحسن الثاني, Tanger طنجة",35.7866173,-5.820818,icons/pharmacy.png,OSM
+Tanger,Pharmacie Brooks صيدلية بروكس,Parapharmacie,Formel,"Rue de Grenade زنقة غرناطة, Tánger طنجة",35.7839198,-5.8214788,icons/pharmacy.png,OSM
+Tanger,Pharmacie Tingis صيدلية طنجيس,Parapharmacie,Formel,"Rue Imam Mouslim زنقة الإمام مسلم, Tanger طنجة",35.7855828,-5.8255958,icons/pharmacy.png,OSM
+Tanger,Pharmacie Dina صيدلية دينا,Parapharmacie,Formel,"Rue Imam Mouslim زنقة الإمام مسلم, Tanger",35.7860886,-5.833369,icons/pharmacy.png,OSM
+Tanger,Pharmacie Masjid Marchan صيدلية مسجد مرشان,Parapharmacie,Formel,"Avenue des U.S.A, Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة",35.7899845,-5.8267794,icons/pharmacy.png,OSM
+Tanger,Pharmacie Lamtafi صيدلية لمطافي,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.78827,-5.824861,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sabila Jmaa صيدلية سبيلة الجماعة,Parapharmacie,Formel,Tanger,35.7884394,-5.8293661,icons/pharmacy.png,OSM
+Tanger,Pharmacie du Golf صيدلية الكولف,Parapharmacie,Formel,Tanger,35.775918,-5.8548297,icons/pharmacy.png,OSM
+Tanger,Pharmacie Biladi صيدلية بلادي,Parapharmacie,Formel,Tanger,35.7672315,-5.8480077,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Moujahidine صيدلية المجاهدين,Parapharmacie,Formel,Tanger,35.777783,-5.836847,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Amana صيدلية الأمانة,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7340065,-5.8765255,icons/pharmacy.png,OSM
+Tanger,Pharmacie Laaouini Ziaten صيدلية لعويني زياتن,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7445149,-5.8753381,icons/pharmacy.png,OSM
+Tanger,Pharmacie Moustaghfir صيدلية مستغفر,Parapharmacie,Formel,Tanger,35.7449201,-5.8668848,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hay Al Inara صيدلية حي الإنارة,Parapharmacie,Formel,Tanger,35.7511089,-5.862102,icons/pharmacy.png,OSM
+Tanger,Pharmacie Branes Kedima صيدلية البرانص القديمة,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7451901,-5.8698033,icons/pharmacy.png,OSM
+Tanger,Pharmacie Safae صيدلية صفاء,Parapharmacie,Formel,Tanger ⵜⵉⵏ ⵉⴳⴳⵉ طنجة,35.7463176,-5.8685989,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jebari صيدلية جباري,Parapharmacie,Formel,Tanger,35.7521693,-5.8662906,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Fajr صيدلية الفجر,Parapharmacie,Formel,Tanger,35.7521548,-5.8593719,icons/pharmacy.png,OSM
+Tanger,Pharmacie Massira صيدلية المسيرة,Parapharmacie,Formel,Tanger,35.7538793,-5.8623402,icons/pharmacy.png,OSM
+Tanger,Pharmacie Omar Ibn Khattab صيدلية عمر بن الخطاب,Parapharmacie,Formel,Tanger,35.7586635,-5.8592846,icons/pharmacy.png,OSM
+Tanger,Pharmacie Riad صيدلية رياض,Parapharmacie,Formel,Tanger,35.7585043,-5.8562332,icons/pharmacy.png,OSM
+Tanger,Pharmacie Sofia صيدلية صوفيا,Parapharmacie,Formel,Tanger,35.7611902,-5.8579653,icons/pharmacy.png,OSM
+Tanger,Pharmacie Assafwa صيدلية الصفوة,Parapharmacie,Formel,Tanger,35.7658498,-5.8587418,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ataallah صيدلية عطاء الله,Parapharmacie,Formel,Tanger,35.7684604,-5.8626016,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ouahid صيدلية وحيد,Parapharmacie,Formel,Tanger,35.75654,-5.8558273,icons/pharmacy.png,OSM
+Tanger,Pharmacie Hadia صيدلية هادية,Parapharmacie,Formel,Tanger,35.7628826,-5.8607103,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mesnana صيدلية مسنانة,Parapharmacie,Formel,Tanger,35.7547239,-5.854767,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Boustane صيدلية البستان,Parapharmacie,Formel,Tanger,35.7765719,-5.8611405,icons/pharmacy.png,OSM
+Tanger,Pharmacie Boubana صيدلية بوبانة,Parapharmacie,Formel,Tanger,35.7716019,-5.8606245,icons/pharmacy.png,OSM
+Tanger,Pharmacie Arrahman صيدلية الرحمان,Parapharmacie,Formel,Tanger,35.7740954,-5.8638288,icons/pharmacy.png,OSM
+Tanger,Pharmacie Banafsaj صيدلية البنفسج,Parapharmacie,Formel,"Rue Banafsaj, Tanger",35.7875254,-5.8352893,icons/pharmacy.png,OSM
+Tanger,Pharmacie Jamaâ Mekraa صيدلية جامع مقراع,Parapharmacie,Formel,Tanger,35.7864143,-5.8433979,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Boughaz صيدلية البوغاز,Parapharmacie,Formel,"Rue du Mexique, Tanger طنجة",35.7799508,-5.81575,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Azhar صيدلية الأزهر,Parapharmacie,Formel,Tanger طنجة,35.7550766,-5.8244489,icons/pharmacy.png,OSM
+Tanger,Pharmacie Bismillah صيدلية بسم الله,Parapharmacie,Formel,"Avenue Idriss Premier, Tanger طنجة",35.7717161,-5.7993335,icons/pharmacy.png,OSM
+Tanger,Pharmacie California صيدلية كليفورنيا,Parapharmacie,Formel,"Rue Banafsaj, Tanger",35.7816672,-5.8423394,icons/pharmacy.png,OSM
+Tanger,Pharmacie El Houda صيدلية الهدى,Parapharmacie,Formel,"Rue Hassan Dakhil, Tanger طنجة",35.7711507,-5.8232056,icons/pharmacy.png,OSM
+Tanger,Pharmacie Tarik Ben Ziad صيدلية طارق بن زياد,Parapharmacie,Formel,"Boulevard Mohamed V شارع محمد الخامس, Tanger ⵟⴰⵏⵊⴰ طنجة",35.7772935,-5.8049326,icons/pharmacy.png,OSM
+Tanger,Pharmacie Imam Nafie صيدلية الإمام نافع,Parapharmacie,Formel,"Rue 12 زنقة, Tanger طنجة",35.7489299,-5.8055346,icons/pharmacy.png,OSM
+Tanger,Pharmacie les Palmiers صيدلية النخيل,Parapharmacie,Formel,"Rue Antaki, Tanger طنجة",35.780345,-5.8055711,icons/pharmacy.png,OSM
+Tanger,Pharmacie Khalil صيدلية خليل,Parapharmacie,Formel,Tanger طنجة,35.7500235,-5.8337293,icons/pharmacy.png,OSM
+Tanger,Pharmacie Lalla Chafia صيدلية لالة شافية,Parapharmacie,Formel,"Rue Goutbourg, Tanger طنجة",35.7714855,-5.8172455,icons/pharmacy.png,OSM
+Tanger,Pharmacie Mabrouki صيدلية مبروكي,Parapharmacie,Formel,"Avenue Moulay Ali Cherif, Tanger طنجة",35.7538772,-5.813321,icons/pharmacy.png,OSM
+Tanger,Pharmacie Marché de Gros Aouama صيدلية سوق الجملة,Parapharmacie,Formel,Tanger,35.749872,-5.7943847,icons/pharmacy.png,OSM
+Tanger,Pharmacie Ouahabi صيدلية الوهابي,Parapharmacie,Formel,Tanger,35.7813974,-5.8465746,icons/pharmacy.png,OSM
+Tanger,Pharmacie Souk M'Sallah صيدلية سوق المصلى,Parapharmacie,Formel,Tanger طنجة,35.7578434,-5.8120675,icons/pharmacy.png,OSM
+Tanger,Grande Pharmacie Malabata صيدلية ملاباطا الكبرى,Parapharmacie,Formel,Tanger طنجة,35.7757341,-5.7770016,icons/pharmacy.png,OSM
+Tanger,Pharmacie Al Khair صيدلية الخير,Parapharmacie,Formel,Tanger طنجة,35.7498628,-5.82063,icons/pharmacy.png,OSM
+Tanger,طوم يام,Restaurant,Formel,Rue Youssoufiya,35.7769645,-5.805336,icons/restaurant.png,OSM
+Tanger,Azur,Restaurant,Formel,Azur,35.7894634,-5.8137454,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue de Grenade زنقة غرناطة,35.7837687,-5.8207603,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Avenue Sidi Mohamed Ben Abdellah,35.7817277,-5.8206491,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Avenue Sidi Mohamed Ben Abdellah,35.7793089,-5.819952,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Avenue Sidi Amar,35.7797267,-5.8255269,icons/restaurant.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7818626,-5.8238472,icons/supermarket.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7826237,-5.8213949,icons/bakery.png,OSM
+Tanger,Café sans nom,Café,Formel,Rue Allal Ben Abdallah,35.7784243,-5.8085914,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue Ben Abou,35.7882162,-5.8122184,icons/restaurant.png,OSM
+Tanger,AFTER NIGHT,Restaurant,Formel,"Avenue Mohammed VI شارع محمد السادس, Tangier",35.7746171,-5.7855688,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7768567,-5.802682,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7750727,-5.7857862,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.77624,-5.7956931,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7896265,-5.7563388,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7716411,-5.7862982,icons/cafe.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7751827,-5.7991576,icons/supermarket.png,OSM
+Tanger,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,35.7791281,-5.808071,icons/supermarket.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue Al Moutanabbi,35.7798947,-5.8114485,icons/restaurant.png,OSM
+Tanger,La terraza de la medina,Restaurant,Formel,Rue Bab El Assa,35.7878147,-5.8120069,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7819328,-5.8120093,icons/restaurant.png,OSM
+Tanger,Les Fils du Détroit,Café,Formel,Les Fils du Détroit,35.7881665,-5.8123052,icons/cafe.png,OSM
+Tanger,Patisserie la montagne verde,Boulangerie,Formel,Patisserie la montagne verde,35.7884402,-5.8157607,icons/bakery.png,OSM
+Tanger,Pharmacie Tufarma,Parapharmacie,Formel,"boukhalf, Tanger طنجة",35.7348371,-5.8897012,icons/pharmacy.png,OSM
+Tanger,RESTAURANT CITE UNIVERSITAIRE,Restaurant,Formel,"boukhalf, Tanger طنجة",35.7360897,-5.8903672,icons/restaurant.png,OSM
+Tanger,Anisa,Café,Formel,"boukhalef, Tanger طنجة",35.7341637,-5.8862989,icons/cafe.png,OSM
+Tanger,Domahana,Restaurant,Formel,Domahana,35.7923043,-5.866446,icons/restaurant.png,OSM
+Tanger,Tarifa rmilat,Restaurant,Formel,Tarifa rmilat,35.7923001,-5.8663711,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7872822,-5.8648332,icons/restaurant.png,OSM
+Tanger,Café Oum Kolthoum,Café,Formel,Café Oum Kolthoum,35.7627338,-5.8390038,icons/cafe.png,OSM
+Tanger,Rahmouni Délice Restaurant,Restaurant,Formel,Rahmouni Délice Restaurant,35.7776649,-5.8076293,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7719012,-5.8046371,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7708931,-5.8080681,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7838794,-5.8134768,icons/cafe.png,OSM
+Tanger,Carrefour Market,Supermarché,Formel,Carrefour Market,35.7826516,-5.8196425,icons/supermarket.png,OSM
+Tanger,Mr. Tacos,Restaurant,Formel,Avenue de Fès,35.7731981,-5.8140384,icons/restaurant.png,OSM
+Tanger,Alma Kitchen & Coffee,Café,Formel,Rue Antaki,35.7776313,-5.8044625,icons/cafe.png,OSM
+Tanger,Chili’s Tangier,Restaurant,Formel,Avenue Ludwig Van Beethoven,35.77367,-5.8010564,icons/restaurant.png,OSM
+Tanger,Smash & Bun,Restaurant,Formel,Avenue Mohammed VI شارع محمد السادس,35.780381,-5.805445,icons/restaurant.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7890831,-5.8127791,icons/cafe.png,OSM
+Tanger,Hanout,Supérette / Mini-market,Formel,Hanout,35.7323268,-5.8058038,icons/convenience.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,35.732081,-5.8077376,icons/convenience.png,OSM
+Tanger,Cafes Porto Rico,Café,Formel,Cafes Porto Rico,35.7846184,-5.8114946,icons/cafe.png,OSM
+Tanger,DONNA Restaurant & Lounge,Restaurant,Formel,"Route de Malabata, Tanger",35.7743511,-5.7833148,icons/restaurant.png,OSM
+Tanger,Salon Roxy,Café,Formel,Salon Roxy,35.7780298,-5.8094904,icons/cafe.png,OSM
+Tanger,Cafè Paradis,Café,Formel,Cafè Paradis,35.7779156,-5.8066419,icons/cafe.png,OSM
+Tanger,Soju Sushi,Restaurant,Formel,Soju Sushi,35.778045,-5.8101958,icons/restaurant.png,OSM
+Tanger,Enzo's,Restaurant,Formel,Enzo's,35.7781538,-5.8099772,icons/restaurant.png,OSM
+Tanger,Roxy Food,Restaurant,Formel,Roxy Food,35.7777395,-5.8096839,icons/restaurant.png,OSM
+Tanger,صيدلية قلب طنجة,Parapharmacie,Formel,صيدلية قلب طنجة,35.7599924,-5.7518517,icons/pharmacy.png,OSM
+Tanger,Restaurant Darna,Restaurant,Formel,Restaurant Darna,35.7834918,-5.8135967,icons/restaurant.png,OSM
+Tanger,Zoco chico,Supermarché,Formel,Zoco chico,35.7857346,-5.8122888,icons/supermarket.png,OSM
+Tanger,Old medina,Supermarché,Formel,Old medina,35.7853988,-5.8110772,icons/supermarket.png,OSM
+Tanger,Café sans nom,Café,Formel,Rue Lafayette,35.7765504,-5.8096299,icons/cafe.png,OSM
+Tanger,ANZAR Morocco,Restaurant,Formel,ANZAR Morocco,35.7824131,-5.7991287,icons/restaurant.png,OSM
+Tanger,Coffee Ben Moussa,Café,Formel,Coffee Ben Moussa,35.7529616,-5.7963569,icons/cafe.png,OSM
+Tanger,Cafes Porto Rico,Café,Formel,"Rue de la plage, Tanger",35.7840213,-5.8118123,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7858659,-5.8092565,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7864649,-5.8121222,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7854963,-5.8103673,icons/restaurant.png,OSM
+Tanger,Dar Harruch,Restaurant,Formel,Rue Hadj Mohamed Torres,35.7866942,-5.8104966,icons/restaurant.png,OSM
+Tanger,Marshan Park Cafe Restaurant,Restaurant,Formel,Marshan Park Cafe Restaurant,35.7900018,-5.8207537,icons/restaurant.png,OSM
+Tanger,Café Rania,Café,Formel,Avenue de la Résistance,35.7764978,-5.8094271,icons/cafe.png,OSM
+Tanger,La Mamounia,Café,Formel,La Mamounia,35.7840136,-5.8086712,icons/cafe.png,OSM
+Tanger,Salon de thé,Café,Formel,Salon de thé,35.7865885,-5.8135945,icons/cafe.png,OSM
+Tanger,Bio Spartel,Supérette / Mini-market,Formel,Bio Spartel,35.7859081,-5.8094347,icons/convenience.png,OSM
+Tanger,Alimentation générale,Supérette / Mini-market,Formel,Alimentation générale,35.784884,-5.8086988,icons/convenience.png,OSM
+Tanger,Avenida,Café,Formel,Avenida,35.7846016,-5.8089001,icons/cafe.png,OSM
+Tanger,Diblu,Restaurant,Formel,Diblu,35.7836473,-5.808606,icons/restaurant.png,OSM
+Tanger,Boulangerie Bouarrakia,Boulangerie,Formel,Boulangerie Bouarrakia,35.7844376,-5.8188637,icons/bakery.png,OSM
+Tanger,Café Malaga,Café,Formel,Café Malaga,35.7837597,-5.8086326,icons/cafe.png,OSM
+Tanger,Alimentation générale,Supérette / Mini-market,Formel,Alimentation générale,35.7835338,-5.808584,icons/convenience.png,OSM
+Tanger,Zerda,Restaurant,Formel,Zerda,35.7830333,-5.8083773,icons/restaurant.png,OSM
+Tanger,Les Ambassadeurs,Restaurant,Formel,Les Ambassadeurs,35.7810435,-5.8098069,icons/restaurant.png,OSM
+Tanger,Alimentation générale,Supérette / Mini-market,Formel,Alimentation générale,35.7885237,-5.815766,icons/convenience.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7858371,-5.8093591,icons/bakery.png,OSM
+Tanger,Marché de produits du terroir,Épicerie,Informel,Marché de produits du terroir,35.7858176,-5.809127,icons/greengrocer.png,OSM
+Tanger,Dard'Bagh,Restaurant,Formel,Dard'Bagh,35.7855936,-5.8089456,icons/restaurant.png,OSM
+Tanger,Al Achab Medina,Restaurant,Formel,Al Achab Medina,35.7854196,-5.8090744,icons/restaurant.png,OSM
+Tanger,Restaurant Ba Sidi,Restaurant,Formel,Restaurant Ba Sidi,35.7859572,-5.8130018,icons/restaurant.png,OSM
+Tanger,California,Café,Formel,California,35.7838623,-5.8086537,icons/cafe.png,OSM
+Tanger,Terminus,Restaurant,Formel,Terminus,35.7831931,-5.8084269,icons/restaurant.png,OSM
+Tanger,Al Maimouni,Restaurant,Formel,Al Maimouni,35.7856695,-5.809022,icons/restaurant.png,OSM
+Tanger,Nahda,Restaurant,Formel,Nahda,35.7836851,-5.8085734,icons/restaurant.png,OSM
+Tanger,Oh My Chef!,Restaurant,Formel,Oh My Chef!,35.7781335,-5.8100658,icons/restaurant.png,OSM
+Tanger,La Casa,Restaurant,Formel,La Casa,35.7776961,-5.8092802,icons/restaurant.png,OSM
+Tanger,Marina Shop,Supérette / Mini-market,Formel,Marina Shop,35.7815681,-5.8071983,icons/convenience.png,OSM
+Tanger,El Pescador,Restaurant,Formel,El Pescador,35.7778314,-5.8102872,icons/restaurant.png,OSM
+Tanger,El Habib Shop,Supérette / Mini-market,Formel,El Habib Shop,35.7782933,-5.8095636,icons/convenience.png,OSM
+Tanger,Jean Maximo,Boulangerie,Formel,Jean Maximo,35.7783396,-5.8023388,icons/bakery.png,OSM
+Tanger,Also Hadika,Restaurant,Formel,Also Hadika,35.7759549,-5.8020119,icons/restaurant.png,OSM
+Tanger,Zanmai,Restaurant,Formel,Zanmai,35.7738734,-5.7969985,icons/restaurant.png,OSM
+Tanger,Caesars Palace,Restaurant,Formel,Caesars Palace,35.7759885,-5.8022529,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7763147,-5.801627,icons/restaurant.png,OSM
+Tanger,Galbi Dak,Restaurant,Formel,Galbi Dak,35.7740879,-5.8007599,icons/restaurant.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7748726,-5.7991603,icons/bakery.png,OSM
+Tanger,Dar Kitchen,Restaurant,Formel,Dar Kitchen,35.773832,-5.7970675,icons/restaurant.png,OSM
+Tanger,Alimentation générale,Supérette / Mini-market,Formel,Alimentation générale,35.7749447,-5.799315,icons/convenience.png,OSM
+Tanger,Pam Pam,Restaurant,Formel,Pam Pam,35.7777798,-5.8024552,icons/restaurant.png,OSM
+Tanger,Maro Del Mar,Restaurant,Formel,Maro Del Mar,35.7784325,-5.8023973,icons/restaurant.png,OSM
+Tanger,Burger King,Restaurant,Formel,Burger King,35.7772378,-5.802334,icons/restaurant.png,OSM
+Tanger,Fast & Good,Restaurant,Formel,Fast & Good,35.7768502,-5.8023126,icons/restaurant.png,OSM
+Tanger,Alimentation générale,Supérette / Mini-market,Formel,Alimentation générale,35.7764207,-5.8022696,icons/convenience.png,OSM
+Tanger,Goyh,Restaurant,Formel,Goyh,35.7762992,-5.8014396,icons/restaurant.png,OSM
+Tanger,Marbella Ice,Restaurant,Formel,Marbella Ice,35.7745018,-5.7996267,icons/restaurant.png,OSM
+Tanger,Vienna,Restaurant,Formel,Vienna,35.7784935,-5.8024092,icons/restaurant.png,OSM
+Tanger,Mozart Palace,Boulangerie,Formel,Mozart Palace,35.7743876,-5.7980975,icons/bakery.png,OSM
+Tanger,Restaurant cocher CT,Restaurant,Formel,Restaurant cocher CT,35.7800731,-5.8126941,icons/restaurant.png,OSM
+Tanger,Supermarché Bahr Almotawassit,Supermarché,Formel,"Lotissement Méditerranée, TANGER",35.7685604,-5.7626485,icons/supermarket.png,OSM
+Tanger,Carrefour Express,Supermarché,Formel,Tanger,35.7725227,-5.7702742,icons/supermarket.png,OSM
+Tanger,Boulangerie Pâtisserie Boston,Boulangerie,Formel,Tanger,35.7725529,-5.7706158,icons/bakery.png,OSM
+Tanger,Moun Para,Parapharmacie,Formel,Moun Para,35.7725077,-5.7704981,icons/pharmacy.png,OSM
+Tanger,Snack la linea,Restaurant,Formel,"Rue Plage Oualidia, Tanger",35.7668219,-5.7648952,icons/restaurant.png,OSM
+Tanger,My délices,Boulangerie,Formel,"Rue Plage Oualidia, Tanger",35.7692983,-5.7675516,icons/bakery.png,OSM
+Tanger,Yahya Catering,Restaurant,Formel,"Rue Plage Mahtaba, Tanger",35.7709327,-5.768693,icons/restaurant.png,OSM
+Tanger,FAMILY FOOD,Restaurant,Formel,FAMILY FOOD,35.7437575,-5.7999271,icons/restaurant.png,OSM
+Tanger,Sandwich Amanouz,Restaurant,Formel,Sandwich Amanouz,35.7864617,-5.8136969,icons/restaurant.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,35.7876628,-5.8124642,icons/convenience.png,OSM
+Tanger,صيدلية نوران,Parapharmacie,Formel,صيدلية نوران,35.760232,-5.7579693,icons/pharmacy.png,OSM
+Tanger,"3and Miloud, Bissara",Restaurant,Formel,"3and Miloud, Bissara",35.7836869,-5.8143446,icons/restaurant.png,OSM
+Tanger,Bayt Tarab - Music Cafe,Café,Formel,Bayt Tarab - Music Cafe,35.7833488,-5.8137914,icons/cafe.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7805663,-5.8054739,icons/cafe.png,OSM
+Tanger,Sandwich Cervantes,Restaurant,Formel,Sandwich Cervantes,35.7828332,-5.8101864,icons/restaurant.png,OSM
+Tanger,La Puerta Del Mar,Café,Formel,La Puerta Del Mar,35.7890813,-5.8127088,icons/cafe.png,OSM
+Tanger,Chez Mustafa,Restaurant,Formel,Chez Mustafa,35.7844087,-5.8123938,icons/restaurant.png,OSM
+Tanger,Café Cherifa,Café,Formel,Café Cherifa,35.7878626,-5.8116364,icons/cafe.png,OSM
+Tanger,صيدلية أريماس,Parapharmacie,Formel,TANGER,35.7643529,-5.7599345,icons/pharmacy.png,OSM
+Tanger,صيدلية الشجيرات,Parapharmacie,Formel,"Tanja Balia, Tanger",35.7655849,-5.7491404,icons/pharmacy.png,OSM
+Tanger,صيدلية بوتور,Parapharmacie,Formel,"Tanja Balia, Tanger",35.7636627,-5.7697656,icons/pharmacy.png,OSM
+Tanger,Tsood,Café,Formel,Tsood,35.788267,-5.8154467,icons/cafe.png,OSM
+Tanger,Pharmacie Kasbah,Parapharmacie,Formel,Pharmacie Kasbah,35.788309,-5.8153101,icons/pharmacy.png,OSM
+Tanger,CAFE ALI,Café,Formel,CAFE ALI,35.7289997,-5.7862877,icons/cafe.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,35.7655849,-5.8307092,icons/convenience.png,OSM
+Tanger,Café sans nom,Café,Formel,Café sans nom,35.7658483,-5.8308516,icons/cafe.png,OSM
+Tanger,Marjdane,Supermarché,Formel,Marjdane,35.7660844,-5.8345533,icons/supermarket.png,OSM
+Tanger,Café Restaurant Ibn Batouta,Café,Formel,Café Restaurant Ibn Batouta,35.736057,-5.8631399,icons/cafe.png,OSM
+Tanger,Fendaq Chejra,Épicerie,Informel,Rue Amerique du Sud,35.7827897,-5.8117703,icons/greengrocer.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7672459,-5.7523109,icons/greengrocer.png,OSM
+Tanger,Lechería La Marina,Café,Formel,Lechería La Marina,35.7863494,-5.8094401,icons/cafe.png,OSM
+Tanger,Dada,Restaurant,Formel,Dada,35.7865118,-5.8107452,icons/restaurant.png,OSM
+Tanger,Bab Al Bahr,Café,Formel,Bab Al Bahr,35.7863872,-5.8094349,icons/cafe.png,OSM
+Tanger,صيدلية جبل طارق,Parapharmacie,Formel,صيدلية جبل طارق,35.7796978,-5.7568098,icons/pharmacy.png,OSM
+Tanger,Parapharmacie Granada,Parapharmacie,Formel,Parapharmacie Granada,35.771766,-5.815419,icons/pharmacy.png,OSM
+Tanger,صيدلية التفاؤل طنجة البالية,Parapharmacie,Formel,صيدلية التفاؤل طنجة البالية,35.7539344,-5.7563645,icons/pharmacy.png,OSM
+Tanger,صيدلية البراق,Parapharmacie,Formel,صيدلية البراق,35.7666929,-5.7864835,icons/pharmacy.png,OSM
+Tanger,صيدلية المنهج,Parapharmacie,Formel,صيدلية المنهج,35.7565884,-5.7551073,icons/pharmacy.png,OSM
+Tanger,صيدلية اليموني,Parapharmacie,Formel,Tanger,35.7671018,-5.7696924,icons/pharmacy.png,OSM
+Tanger,Salon de thé Elysée,Café,Formel,Salon de thé Elysée,35.7811272,-5.8106429,icons/cafe.png,OSM
+Tanger,صيدلية طنجة البالية,Parapharmacie,Formel,صيدلية طنجة البالية,35.7716386,-5.7691127,icons/pharmacy.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,35.7874762,-5.8102738,icons/bakery.png,OSM
+Tanger,Hanafta,Café,Formel,Hanafta,35.7907351,-5.8185855,icons/cafe.png,OSM
+Tanger,Chicken Mbarek,Restaurant,Formel,Rue AlMansour Edahbi,35.7774666,-5.8097411,icons/restaurant.png,OSM
+Tanger,صيدلية أنفاس,Parapharmacie,Formel,"hôtel ibis, Route malabata. El Afif Tower, Tanger طنجة",35.7730348,-5.7813702,icons/pharmacy.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,طنجة,35.7832573,-5.8118097,icons/greengrocer.png,OSM
+Tanger,Marché Central De Poissons,Épicerie,Informel,Marché Central De Poissons,35.7839881,-5.8116449,icons/greengrocer.png,OSM
+Tanger,Souq al-Jumla سوق الجملة,Épicerie,Informel,Al Oqssor,35.7485878,-5.7964254,icons/greengrocer.png,OSM
+Tanger,Comedia,Restaurant,Formel,Comedia,35.7796768,-5.8072922,icons/restaurant.png,OSM
+Tanger,Cafe Terrasse Boulevard,Restaurant,Formel,Cafe Terrasse Boulevard,35.7799113,-5.8072613,icons/restaurant.png,OSM
+Tanger,Passion,Restaurant,Formel,Passion,35.7797709,-5.8074856,icons/restaurant.png,OSM
+Tanger,Souq Souani,Épicerie,Informel,Boulevard Abbi Chaib Doukali,35.7713379,-5.8244377,icons/greengrocer.png,OSM
+Tanger,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,35.7785438,-5.8138962,icons/greengrocer.png,OSM
+Tanger,Tres Caminos,Supermarché,Formel,Tres Caminos,35.773687,-5.7976655,icons/supermarket.png,OSM
+Tanger,Pizza Ibiza,Restaurant,Formel,Avenue Moulay Hafid Ibn Abdelaziz,35.7661273,-5.8256396,icons/restaurant.png,OSM
+Tanger,Baba Ahmed Mini Market,Supérette / Mini-market,Formel,Rue Ibn Battouta,35.7687533,-5.8260859,icons/convenience.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Rue Ibn Battouta,35.7700735,-5.8262265,icons/bakery.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Rue Ibn Battouta,35.7694263,-5.8262505,icons/bakery.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Rue Atlas,35.7685173,-5.8254794,icons/convenience.png,OSM
+Tanger,Cafe Magana,Restaurant,Formel,Rue Ibn Battouta,35.7690341,-5.8260078,icons/restaurant.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Avenue Lay'th Bnou Saad,35.7693666,-5.8297287,icons/restaurant.png,OSM
+Tanger,Rotana Café,Restaurant,Formel,Avenue D'Anfa,35.7704411,-5.8259524,icons/restaurant.png,OSM
+Tanger,My Délices,Boutique de confiserie,Informel,My Délices,35.7685161,-5.8171079,icons/confectionery.png,OSM
+Tanger,Cafe Al Hilal,Restaurant,Formel,Cafe Al Hilal,35.7580111,-5.7889834,icons/restaurant.png,OSM
+Tanger,La Terasse D'or,Restaurant,Formel,Avenue Al Quds,35.7400875,-5.7999827,icons/restaurant.png,OSM
+Tanger,Cafe Glory,Restaurant,Formel,Cafe Glory,35.7368277,-5.7991954,icons/restaurant.png,OSM
+Tanger,Cafe Akram,Restaurant,Formel,Cafe Akram,35.7261124,-5.811723,icons/restaurant.png,OSM
+Tanger,Creme Caramelo,Restaurant,Formel,Avenue Al Quds,35.7205869,-5.8043273,icons/restaurant.png,OSM
+Tanger,Café Al Woroud Café Salon De Thé,Restaurant,Formel,Café Al Woroud Café Salon De Thé,35.7257271,-5.8136938,icons/restaurant.png,OSM
+Tanger,Liege,Café,Formel,Rue 1,35.7262012,-5.8041944,icons/cafe.png,OSM
+Tanger,Cafe Nassim,Café,Formel,Avenue Aicha al-Moussafir,35.732867,-5.8060985,icons/cafe.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Rue 70,35.7356766,-5.8020663,icons/restaurant.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Rue 37,35.7371007,-5.8065813,icons/confectionery.png,OSM
+Tanger,Boulangerie El Patisserie Micadem,Boutique de confiserie,Informel,Boulangerie El Patisserie Micadem,35.7373227,-5.8079709,icons/confectionery.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Rue 1,35.7409009,-5.8079018,icons/bakery.png,OSM
+Tanger,Cafe El Mers,Café,Formel,Cafe El Mers,35.7351911,-5.8181638,icons/cafe.png,OSM
+Tanger,Laiteril Al Mers,Restaurant,Formel,Laiteril Al Mers,35.7404263,-5.8287541,icons/restaurant.png,OSM
+Tanger,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,35.7404848,-5.8280283,icons/convenience.png,OSM
+Tanger,Boutique de confiserie sans nom,Boutique de confiserie,Informel,Boutique de confiserie sans nom,35.7400632,-5.8262754,icons/confectionery.png,OSM
+Tanger,Café Alrabie,Café,Formel,Café Alrabie,35.7367137,-5.8221112,icons/cafe.png,OSM
+Tanger,Pharmacie Maha صيدلية مها,Parapharmacie,Formel,Tanger,35.7363161,-5.8218884,icons/pharmacy.png,OSM
+Tanger,Boulangerie sans nom,Boulangerie,Formel,Rue 37,35.737194,-5.807101,icons/bakery.png,OSM
+Tanger,Café Dina,Café,Formel,Café Dina,35.7404216,-5.8116375,icons/cafe.png,OSM
+Tanger,Chez Mario Pizzeria,Restaurant,Formel,Chez Mario Pizzeria,35.7449836,-5.8453798,icons/restaurant.png,OSM
+Tanger,McDonald's,Restaurant,Formel,Avenue des Forces Armées Royales,35.7446958,-5.844333,icons/restaurant.png,OSM
+Tanger,Moule à Gâteau,Boulangerie,Formel,Avenue de Genévriers,35.7575481,-5.837599,icons/bakery.png,OSM
+Tanger,Boulangerie Patisseríe Samadi,Boulangerie,Formel,Boulangerie Patisseríe Samadi,35.7509283,-5.8427924,icons/bakery.png,OSM
+Tanger,Paname Station,Restaurant,Formel,Paname Station,35.7493693,-5.8434043,icons/restaurant.png,OSM
+Tanger,Al Faouz Supermarché,Supermarché,Formel,Boulevard Moulay Rachid,35.7653133,-5.835702,icons/supermarket.png,OSM
+Tanger,La Perla,Restaurant,Formel,Avenue de Genévriers,35.7555374,-5.8342898,icons/restaurant.png,OSM
+Tanger,Super Marché Riad,Supermarché,Formel,Super Marché Riad,35.7411431,-5.879091,icons/supermarket.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,"boukhalf, Tanger طنجة",35.7361289,-5.8904415,icons/restaurant.png,OSM
+Tanger,Marché de Proximité Boukhalef,Épicerie,Informel,"irfane 1, boukhalf, Tanger طنجة",35.7381796,-5.8819259,icons/greengrocer.png,OSM
+Tanger,Atacadão,Supermarché,Formel,Atacadão,35.7279879,-5.8868323,icons/supermarket.png,OSM
+Tanger,Souk El Mers,Épicerie,Informel,Souk El Mers,35.7357722,-5.8195504,icons/greengrocer.png,OSM
+Tanger,Souk Mghogha,Épicerie,Informel,Souk Mghogha,35.7536261,-5.7837001,icons/greengrocer.png,OSM
+Tanger,Pharmacie Badriouene,Parapharmacie,Formel,Pharmacie Badriouene,35.7091808,-5.8782868,icons/pharmacy.png,OSM
+Tanger,pharmacie benkiran,Parapharmacie,Formel,pharmacie benkiran,35.7603695,-5.7884321,icons/pharmacy.png,OSM
+Tanger,Aroma,Restaurant,Formel,Tanger,35.7718736,-5.7684489,icons/restaurant.png,OSM
+Tanger,Souk Casabarata,Épicerie,Informel,Souk Casabarata,35.7654431,-5.82184,icons/greengrocer.png,OSM
+Tanger,Souk casabarata,Épicerie,Informel,Souk casabarata,35.7642934,-5.8213079,icons/greengrocer.png,OSM
+Tanger,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,35.7612989,-5.8408973,icons/restaurant.png,OSM

@@ -1,0 +1,17 @@
+[2026-01-03 23:08:11] [INFO] 📝 DataManager initialisé pour: Boujdour
+[2026-01-03 23:08:11] [INFO] 🔄 Début de la fusion de 14 nouvelles entrées
+[2026-01-03 23:08:11] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:08:11] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:08:11] [INFO] ============================================================
+[2026-01-03 23:08:11] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:08:11] [INFO] ============================================================
+[2026-01-03 23:08:11] [INFO]    ➕ Nouveaux ajoutés: 14
+[2026-01-03 23:08:11] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:08:11] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:08:11] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:08:11] [INFO]    📊 Total avant: 14
+[2026-01-03 23:08:11] [INFO]    📊 Total après: 14
+[2026-01-03 23:08:11] [INFO] ============================================================
+[2026-01-03 23:08:11] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:08:11] [INFO] 💾 Sauvegardé 14 entrées: data\points_vente_boujdour_complet.csv
+[2026-01-03 23:08:11] [INFO] 📜 Historique mis à jour: history\boujdour_history.json

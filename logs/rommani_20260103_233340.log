@@ -1,0 +1,17 @@
+[2026-01-03 23:33:40] [INFO] 📝 DataManager initialisé pour: Rommani
+[2026-01-03 23:33:40] [INFO] 🔄 Début de la fusion de 21 nouvelles entrées
+[2026-01-03 23:33:40] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:33:40] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:33:40] [INFO] ============================================================
+[2026-01-03 23:33:40] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:33:40] [INFO] ============================================================
+[2026-01-03 23:33:40] [INFO]    ➕ Nouveaux ajoutés: 21
+[2026-01-03 23:33:40] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:33:40] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:33:40] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:33:40] [INFO]    📊 Total avant: 21
+[2026-01-03 23:33:40] [INFO]    📊 Total après: 21
+[2026-01-03 23:33:40] [INFO] ============================================================
+[2026-01-03 23:33:40] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:33:40] [INFO] 💾 Sauvegardé 21 entrées: data\points_vente_rommani_complet.csv
+[2026-01-03 23:33:40] [INFO] 📜 Historique mis à jour: history\rommani_history.json

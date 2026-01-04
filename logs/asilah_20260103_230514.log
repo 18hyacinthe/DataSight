@@ -1,0 +1,17 @@
+[2026-01-03 23:05:14] [INFO] 📝 DataManager initialisé pour: Asilah
+[2026-01-03 23:05:14] [INFO] 🔄 Début de la fusion de 113 nouvelles entrées
+[2026-01-03 23:05:14] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:05:14] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:05:16] [INFO] ============================================================
+[2026-01-03 23:05:16] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:05:16] [INFO] ============================================================
+[2026-01-03 23:05:16] [INFO]    ➕ Nouveaux ajoutés: 98
+[2026-01-03 23:05:16] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:05:16] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:05:16] [INFO]    🗑️  Doublons internes supprimés: 15
+[2026-01-03 23:05:16] [INFO]    📊 Total avant: 113
+[2026-01-03 23:05:16] [INFO]    📊 Total après: 98
+[2026-01-03 23:05:16] [INFO] ============================================================
+[2026-01-03 23:05:16] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:05:16] [INFO] 💾 Sauvegardé 98 entrées: data\points_vente_asilah_complet.csv
+[2026-01-03 23:05:16] [INFO] 📜 Historique mis à jour: history\asilah_history.json

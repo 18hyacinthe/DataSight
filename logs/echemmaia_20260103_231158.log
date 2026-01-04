@@ -1,0 +1,17 @@
+[2026-01-03 23:11:58] [INFO] 📝 DataManager initialisé pour: Echemmaia
+[2026-01-03 23:11:58] [INFO] 🔄 Début de la fusion de 1398 nouvelles entrées
+[2026-01-03 23:11:58] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:11:58] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:13:07] [INFO] ============================================================
+[2026-01-03 23:13:07] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:13:07] [INFO] ============================================================
+[2026-01-03 23:13:07] [INFO]    ➕ Nouveaux ajoutés: 1313
+[2026-01-03 23:13:07] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:13:07] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:13:07] [INFO]    🗑️  Doublons internes supprimés: 85
+[2026-01-03 23:13:07] [INFO]    📊 Total avant: 1398
+[2026-01-03 23:13:07] [INFO]    📊 Total après: 1313
+[2026-01-03 23:13:07] [INFO] ============================================================
+[2026-01-03 23:13:07] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:13:07] [INFO] 💾 Sauvegardé 1313 entrées: data\points_vente_echemmaia_complet.csv
+[2026-01-03 23:13:07] [INFO] 📜 Historique mis à jour: history\echemmaia_history.json

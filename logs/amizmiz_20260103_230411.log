@@ -1,0 +1,17 @@
+[2026-01-03 23:04:11] [INFO] 📝 DataManager initialisé pour: Amizmiz
+[2026-01-03 23:04:11] [INFO] 🔄 Début de la fusion de 8 nouvelles entrées
+[2026-01-03 23:04:11] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:04:11] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:04:11] [INFO] ============================================================
+[2026-01-03 23:04:11] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:04:11] [INFO] ============================================================
+[2026-01-03 23:04:11] [INFO]    ➕ Nouveaux ajoutés: 8
+[2026-01-03 23:04:11] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:04:11] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:04:11] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:04:11] [INFO]    📊 Total avant: 8
+[2026-01-03 23:04:11] [INFO]    📊 Total après: 8
+[2026-01-03 23:04:11] [INFO] ============================================================
+[2026-01-03 23:04:11] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:04:11] [INFO] 💾 Sauvegardé 8 entrées: data\points_vente_amizmiz_complet.csv
+[2026-01-03 23:04:11] [INFO] 📜 Historique mis à jour: history\amizmiz_history.json

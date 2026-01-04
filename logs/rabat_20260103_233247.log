@@ -1,0 +1,17 @@
+[2026-01-03 23:32:47] [INFO] 📝 DataManager initialisé pour: Rabat
+[2026-01-03 23:32:47] [INFO] 🔄 Début de la fusion de 1183 nouvelles entrées
+[2026-01-03 23:32:47] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:32:47] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:33:26] [INFO] ============================================================
+[2026-01-03 23:33:26] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:33:26] [INFO] ============================================================
+[2026-01-03 23:33:26] [INFO]    ➕ Nouveaux ajoutés: 1116
+[2026-01-03 23:33:26] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:33:26] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:33:26] [INFO]    🗑️  Doublons internes supprimés: 67
+[2026-01-03 23:33:26] [INFO]    📊 Total avant: 1183
+[2026-01-03 23:33:26] [INFO]    📊 Total après: 1116
+[2026-01-03 23:33:26] [INFO] ============================================================
+[2026-01-03 23:33:26] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:33:26] [INFO] 💾 Sauvegardé 1116 entrées: data\points_vente_rabat_complet.csv
+[2026-01-03 23:33:26] [INFO] 📜 Historique mis à jour: history\rabat_history.json

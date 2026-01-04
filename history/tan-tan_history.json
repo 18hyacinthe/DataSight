@@ -1,0 +1,21 @@
+{
+  "zone": "Tan-Tan",
+  "created_at": "2026-01-03T23:42:59.106099",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:42:59.106109",
+      "operation": "save",
+      "stats": {
+        "added": 53,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 4,
+        "total_before": 57,
+        "total_after": 53,
+        "operation": "initial_import"
+      },
+      "log_file": "tan-tan_20260103_234258.log",
+      "backup_file": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[2026-01-03 23:14:46] [INFO] 📝 DataManager initialisé pour: Figuig
+[2026-01-03 23:14:46] [INFO] 🔄 Début de la fusion de 11 nouvelles entrées
+[2026-01-03 23:14:46] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:14:46] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:14:46] [INFO] ============================================================
+[2026-01-03 23:14:46] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:14:46] [INFO] ============================================================
+[2026-01-03 23:14:46] [INFO]    ➕ Nouveaux ajoutés: 11
+[2026-01-03 23:14:46] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:14:46] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:14:46] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:14:46] [INFO]    📊 Total avant: 11
+[2026-01-03 23:14:46] [INFO]    📊 Total après: 11
+[2026-01-03 23:14:46] [INFO] ============================================================
+[2026-01-03 23:14:46] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:14:46] [INFO] 💾 Sauvegardé 11 entrées: data\points_vente_figuig_complet.csv
+[2026-01-03 23:14:46] [INFO] 📜 Historique mis à jour: history\figuig_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:21:53] [INFO] 📝 DataManager initialisé pour: Goulmima
+[2026-01-03 23:21:53] [INFO] 🔄 Début de la fusion de 14 nouvelles entrées
+[2026-01-03 23:21:53] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:21:53] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:21:53] [INFO] ============================================================
+[2026-01-03 23:21:53] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:21:53] [INFO] ============================================================
+[2026-01-03 23:21:53] [INFO]    ➕ Nouveaux ajoutés: 13
+[2026-01-03 23:21:53] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:21:53] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:21:53] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:21:53] [INFO]    📊 Total avant: 14
+[2026-01-03 23:21:53] [INFO]    📊 Total après: 13
+[2026-01-03 23:21:53] [INFO] ============================================================
+[2026-01-03 23:21:53] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:21:53] [INFO] 💾 Sauvegardé 13 entrées: data\points_vente_goulmima_complet.csv
+[2026-01-03 23:21:53] [INFO] 📜 Historique mis à jour: history\goulmima_history.json

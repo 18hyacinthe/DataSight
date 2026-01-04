@@ -1,0 +1,21 @@
+{
+  "zone": "Sidi Kacem",
+  "created_at": "2026-01-03T23:39:05.469347",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:39:05.469375",
+      "operation": "save",
+      "stats": {
+        "added": 79,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 80,
+        "total_after": 79,
+        "operation": "initial_import"
+      },
+      "log_file": "sidi_kacem_20260103_233901.log",
+      "backup_file": null
+    }
+  ]
+}

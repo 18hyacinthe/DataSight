@@ -1,0 +1,17 @@
+[2026-01-03 23:29:02] [INFO] 📝 DataManager initialisé pour: Martil
+[2026-01-03 23:29:02] [INFO] 🔄 Début de la fusion de 28 nouvelles entrées
+[2026-01-03 23:29:02] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:29:02] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:29:02] [INFO] ============================================================
+[2026-01-03 23:29:02] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:29:02] [INFO] ============================================================
+[2026-01-03 23:29:02] [INFO]    ➕ Nouveaux ajoutés: 28
+[2026-01-03 23:29:02] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:29:02] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:29:02] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:29:02] [INFO]    📊 Total avant: 28
+[2026-01-03 23:29:02] [INFO]    📊 Total après: 28
+[2026-01-03 23:29:02] [INFO] ============================================================
+[2026-01-03 23:29:02] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:29:02] [INFO] 💾 Sauvegardé 28 entrées: data\points_vente_martil_complet.csv
+[2026-01-03 23:29:02] [INFO] 📜 Historique mis à jour: history\martil_history.json

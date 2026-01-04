@@ -1,0 +1,21 @@
+{
+  "zone": "Berrechid",
+  "created_at": "2026-01-03T23:07:06.077013",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:07:06.077023",
+      "operation": "save",
+      "stats": {
+        "added": 115,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 5,
+        "total_before": 120,
+        "total_after": 115,
+        "operation": "initial_import"
+      },
+      "log_file": "berrechid_20260103_230703.log",
+      "backup_file": null
+    }
+  ]
+}

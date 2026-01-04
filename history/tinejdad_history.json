@@ -1,0 +1,21 @@
+{
+  "zone": "Tinejdad",
+  "created_at": "2026-01-03T23:45:26.981640",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:45:26.981664",
+      "operation": "save",
+      "stats": {
+        "added": 3,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 3,
+        "total_after": 3,
+        "operation": "initial_import"
+      },
+      "log_file": "tinejdad_20260103_234526.log",
+      "backup_file": null
+    }
+  ]
+}

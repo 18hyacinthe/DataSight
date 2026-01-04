@@ -1,0 +1,21 @@
+{
+  "zone": "Tarfaya",
+  "created_at": "2026-01-03T23:43:46.996712",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:43:46.996722",
+      "operation": "save",
+      "stats": {
+        "added": 18,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 18,
+        "total_after": 18,
+        "operation": "initial_import"
+      },
+      "log_file": "tarfaya_20260103_234346.log",
+      "backup_file": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[2026-01-03 23:06:10] [INFO] 📝 DataManager initialisé pour: Azemmour
+[2026-01-03 23:06:10] [INFO] 🔄 Début de la fusion de 50 nouvelles entrées
+[2026-01-03 23:06:10] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:06:10] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:06:10] [INFO] ============================================================
+[2026-01-03 23:06:10] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:06:10] [INFO] ============================================================
+[2026-01-03 23:06:10] [INFO]    ➕ Nouveaux ajoutés: 41
+[2026-01-03 23:06:10] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:06:10] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:06:10] [INFO]    🗑️  Doublons internes supprimés: 9
+[2026-01-03 23:06:10] [INFO]    📊 Total avant: 50
+[2026-01-03 23:06:10] [INFO]    📊 Total après: 41
+[2026-01-03 23:06:10] [INFO] ============================================================
+[2026-01-03 23:06:10] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:06:10] [INFO] 💾 Sauvegardé 41 entrées: data\points_vente_azemmour_complet.csv
+[2026-01-03 23:06:10] [INFO] 📜 Historique mis à jour: history\azemmour_history.json

@@ -1,0 +1,21 @@
+{
+  "zone": "Agourai",
+  "created_at": "2026-01-03T23:00:46.458464",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:00:46.458477",
+      "operation": "save",
+      "stats": {
+        "added": 7,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 7,
+        "total_after": 7,
+        "operation": "initial_import"
+      },
+      "log_file": "agourai_20260103_230046.log",
+      "backup_file": null
+    }
+  ]
+}

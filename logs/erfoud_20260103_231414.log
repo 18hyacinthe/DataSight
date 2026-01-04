@@ -1,0 +1,17 @@
+[2026-01-03 23:14:14] [INFO] 📝 DataManager initialisé pour: Erfoud
+[2026-01-03 23:14:14] [INFO] 🔄 Début de la fusion de 14 nouvelles entrées
+[2026-01-03 23:14:14] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:14:14] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:14:14] [INFO] ============================================================
+[2026-01-03 23:14:14] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:14:14] [INFO] ============================================================
+[2026-01-03 23:14:14] [INFO]    ➕ Nouveaux ajoutés: 14
+[2026-01-03 23:14:14] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:14:14] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:14:14] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:14:14] [INFO]    📊 Total avant: 14
+[2026-01-03 23:14:14] [INFO]    📊 Total après: 14
+[2026-01-03 23:14:14] [INFO] ============================================================
+[2026-01-03 23:14:14] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:14:14] [INFO] 💾 Sauvegardé 14 entrées: data\points_vente_erfoud_complet.csv
+[2026-01-03 23:14:14] [INFO] 📜 Historique mis à jour: history\erfoud_history.json

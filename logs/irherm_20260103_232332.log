@@ -1,0 +1,17 @@
+[2026-01-03 23:23:32] [INFO] 📝 DataManager initialisé pour: Irherm
+[2026-01-03 23:23:32] [INFO] 🔄 Début de la fusion de 1 nouvelles entrées
+[2026-01-03 23:23:32] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:23:32] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:23:32] [INFO] ============================================================
+[2026-01-03 23:23:32] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:23:32] [INFO] ============================================================
+[2026-01-03 23:23:32] [INFO]    ➕ Nouveaux ajoutés: 1
+[2026-01-03 23:23:32] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:23:32] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:23:32] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:23:32] [INFO]    📊 Total avant: 1
+[2026-01-03 23:23:32] [INFO]    📊 Total après: 1
+[2026-01-03 23:23:32] [INFO] ============================================================
+[2026-01-03 23:23:32] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:23:32] [INFO] 💾 Sauvegardé 1 entrées: data\points_vente_irherm_complet.csv
+[2026-01-03 23:23:32] [INFO] 📜 Historique mis à jour: history\irherm_history.json

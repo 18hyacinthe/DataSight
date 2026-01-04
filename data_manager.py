@@ -319,21 +319,23 @@ def get_all_zones_history():
 
 def get_global_stats():
     """Statistiques globales de toutes les zones"""
-    all_histories = get_all_zones_history()
+    # Compter directement les fichiers CSV pour avoir les vraies valeurs
+    csv_files = list(DATA_DIR.glob('points_vente_*_complet.csv'))
     
-    total_zones = len(all_histories)
+    total_zones = len(csv_files)
     total_points = 0
-    total_updates = 0
     
-    for history in all_histories:
-        zone_name = history['zone']
-        csv_file = DATA_DIR / f"points_vente_{zone_name.lower().replace(' ', '_')}_complet.csv"
-        
-        if csv_file.exists():
+    # Compter les points dans tous les CSV
+    for csv_file in csv_files:
+        try:
             df = pd.read_csv(csv_file)
             total_points += len(df)
-        
-        total_updates += len(history.get('updates', []))
+        except Exception as e:
+            print(f"Erreur lecture {csv_file.name}: {e}")
+    
+    # Compter les mises à jour depuis les historiques
+    all_histories = get_all_zones_history()
+    total_updates = sum(len(history.get('updates', [])) for history in all_histories)
     
     return {
         'total_zones': total_zones,

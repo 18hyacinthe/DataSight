@@ -1,0 +1,17 @@
+[2026-01-03 23:32:37] [INFO] 📝 DataManager initialisé pour: Oum El Guerdane
+[2026-01-03 23:32:37] [INFO] 🔄 Début de la fusion de 85 nouvelles entrées
+[2026-01-03 23:32:37] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:32:37] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:32:38] [INFO] ============================================================
+[2026-01-03 23:32:38] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:32:38] [INFO] ============================================================
+[2026-01-03 23:32:38] [INFO]    ➕ Nouveaux ajoutés: 84
+[2026-01-03 23:32:38] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:32:38] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:32:38] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:32:38] [INFO]    📊 Total avant: 85
+[2026-01-03 23:32:38] [INFO]    📊 Total après: 84
+[2026-01-03 23:32:38] [INFO] ============================================================
+[2026-01-03 23:32:38] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:32:38] [INFO] 💾 Sauvegardé 84 entrées: data\points_vente_oum_el_guerdane_complet.csv
+[2026-01-03 23:32:38] [INFO] 📜 Historique mis à jour: history\oum_el_guerdane_history.json

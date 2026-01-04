@@ -1,0 +1,21 @@
+{
+  "zone": "Dcheira El Jihadia",
+  "created_at": "2026-01-03T23:11:29.342077",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:11:29.342094",
+      "operation": "save",
+      "stats": {
+        "added": 198,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 199,
+        "total_after": 198,
+        "operation": "initial_import"
+      },
+      "log_file": "dcheira_el_jihadia_20260103_231120.log",
+      "backup_file": null
+    }
+  ]
+}

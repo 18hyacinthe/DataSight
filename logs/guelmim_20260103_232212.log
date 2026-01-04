@@ -1,0 +1,17 @@
+[2026-01-03 23:22:12] [INFO] 📝 DataManager initialisé pour: Guelmim
+[2026-01-03 23:22:12] [INFO] 🔄 Début de la fusion de 42 nouvelles entrées
+[2026-01-03 23:22:12] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:22:12] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:22:12] [INFO] ============================================================
+[2026-01-03 23:22:12] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:22:12] [INFO] ============================================================
+[2026-01-03 23:22:12] [INFO]    ➕ Nouveaux ajoutés: 40
+[2026-01-03 23:22:12] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:22:12] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:22:12] [INFO]    🗑️  Doublons internes supprimés: 2
+[2026-01-03 23:22:12] [INFO]    📊 Total avant: 42
+[2026-01-03 23:22:12] [INFO]    📊 Total après: 40
+[2026-01-03 23:22:12] [INFO] ============================================================
+[2026-01-03 23:22:12] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:22:12] [INFO] 💾 Sauvegardé 40 entrées: data\points_vente_guelmim_complet.csv
+[2026-01-03 23:22:12] [INFO] 📜 Historique mis à jour: history\guelmim_history.json

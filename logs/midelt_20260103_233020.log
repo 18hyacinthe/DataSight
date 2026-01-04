@@ -1,0 +1,17 @@
+[2026-01-03 23:30:20] [INFO] 📝 DataManager initialisé pour: Midelt
+[2026-01-03 23:30:20] [INFO] 🔄 Début de la fusion de 48 nouvelles entrées
+[2026-01-03 23:30:20] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:30:20] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:30:20] [INFO] ============================================================
+[2026-01-03 23:30:20] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:30:20] [INFO] ============================================================
+[2026-01-03 23:30:20] [INFO]    ➕ Nouveaux ajoutés: 47
+[2026-01-03 23:30:20] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:30:20] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:30:20] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:30:20] [INFO]    📊 Total avant: 48
+[2026-01-03 23:30:20] [INFO]    📊 Total après: 47
+[2026-01-03 23:30:20] [INFO] ============================================================
+[2026-01-03 23:30:20] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:30:20] [INFO] 💾 Sauvegardé 47 entrées: data\points_vente_midelt_complet.csv
+[2026-01-03 23:30:20] [INFO] 📜 Historique mis à jour: history\midelt_history.json

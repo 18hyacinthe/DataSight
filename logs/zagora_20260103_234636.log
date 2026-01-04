@@ -1,0 +1,17 @@
+[2026-01-03 23:46:36] [INFO] 📝 DataManager initialisé pour: Zagora
+[2026-01-03 23:46:36] [INFO] 🔄 Début de la fusion de 44 nouvelles entrées
+[2026-01-03 23:46:36] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:46:36] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:46:37] [INFO] ============================================================
+[2026-01-03 23:46:37] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:46:37] [INFO] ============================================================
+[2026-01-03 23:46:37] [INFO]    ➕ Nouveaux ajoutés: 43
+[2026-01-03 23:46:37] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:46:37] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:46:37] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:46:37] [INFO]    📊 Total avant: 44
+[2026-01-03 23:46:37] [INFO]    📊 Total après: 43
+[2026-01-03 23:46:37] [INFO] ============================================================
+[2026-01-03 23:46:37] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:46:37] [INFO] 💾 Sauvegardé 43 entrées: data\points_vente_zagora_complet.csv
+[2026-01-03 23:46:37] [INFO] 📜 Historique mis à jour: history\zagora_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:42:38] [INFO] 📝 DataManager initialisé pour: Tamallalt
+[2026-01-03 23:42:38] [INFO] 🔄 Début de la fusion de 56 nouvelles entrées
+[2026-01-03 23:42:38] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:42:38] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:42:39] [INFO] ============================================================
+[2026-01-03 23:42:39] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:42:39] [INFO] ============================================================
+[2026-01-03 23:42:39] [INFO]    ➕ Nouveaux ajoutés: 51
+[2026-01-03 23:42:39] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:42:39] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:42:39] [INFO]    🗑️  Doublons internes supprimés: 5
+[2026-01-03 23:42:39] [INFO]    📊 Total avant: 56
+[2026-01-03 23:42:39] [INFO]    📊 Total après: 51
+[2026-01-03 23:42:39] [INFO] ============================================================
+[2026-01-03 23:42:39] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:42:39] [INFO] 💾 Sauvegardé 51 entrées: data\points_vente_tamallalt_complet.csv
+[2026-01-03 23:42:39] [INFO] 📜 Historique mis à jour: history\tamallalt_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:33:30] [INFO] 📝 DataManager initialisé pour: Ribate El Kheir
+[2026-01-03 23:33:30] [INFO] 🔄 Début de la fusion de 47 nouvelles entrées
+[2026-01-03 23:33:30] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:33:30] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:33:31] [INFO] ============================================================
+[2026-01-03 23:33:31] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:33:31] [INFO] ============================================================
+[2026-01-03 23:33:31] [INFO]    ➕ Nouveaux ajoutés: 47
+[2026-01-03 23:33:31] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:33:31] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:33:31] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:33:31] [INFO]    📊 Total avant: 47
+[2026-01-03 23:33:31] [INFO]    📊 Total après: 47
+[2026-01-03 23:33:31] [INFO] ============================================================
+[2026-01-03 23:33:31] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:33:31] [INFO] 💾 Sauvegardé 47 entrées: data\points_vente_ribate_el_kheir_complet.csv
+[2026-01-03 23:33:31] [INFO] 📜 Historique mis à jour: history\ribate_el_kheir_history.json

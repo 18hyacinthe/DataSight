@@ -1,0 +1,17 @@
+[2026-01-03 23:35:33] [INFO] 📝 DataManager initialisé pour: Sidi Bouabdellah
+[2026-01-03 23:35:33] [INFO] 🔄 Début de la fusion de 929 nouvelles entrées
+[2026-01-03 23:35:33] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:35:33] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:38:29] [INFO] ============================================================
+[2026-01-03 23:38:29] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:38:29] [INFO] ============================================================
+[2026-01-03 23:38:29] [INFO]    ➕ Nouveaux ajoutés: 891
+[2026-01-03 23:38:29] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:38:29] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:38:29] [INFO]    🗑️  Doublons internes supprimés: 38
+[2026-01-03 23:38:29] [INFO]    📊 Total avant: 929
+[2026-01-03 23:38:29] [INFO]    📊 Total après: 891
+[2026-01-03 23:38:29] [INFO] ============================================================
+[2026-01-03 23:38:29] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:38:30] [INFO] 💾 Sauvegardé 891 entrées: data\points_vente_sidi_bouabdellah_complet.csv
+[2026-01-03 23:38:30] [INFO] 📜 Historique mis à jour: history\sidi_bouabdellah_history.json

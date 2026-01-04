@@ -1,0 +1,21 @@
+{
+  "zone": "Larache",
+  "created_at": "2026-01-03T23:26:45.399508",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:26:45.399518",
+      "operation": "save",
+      "stats": {
+        "added": 84,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 8,
+        "total_before": 92,
+        "total_after": 84,
+        "operation": "initial_import"
+      },
+      "log_file": "larache_20260103_232643.log",
+      "backup_file": null
+    }
+  ]
+}

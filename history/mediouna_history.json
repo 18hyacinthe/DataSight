@@ -1,0 +1,21 @@
+{
+  "zone": "Mediouna",
+  "created_at": "2026-01-03T23:29:29.716347",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:29:29.716356",
+      "operation": "save",
+      "stats": {
+        "added": 11,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 11,
+        "total_after": 11,
+        "operation": "initial_import"
+      },
+      "log_file": "mediouna_20260103_232929.log",
+      "backup_file": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "zone": "Fquih Ben Salah",
+  "created_at": "2026-01-03T23:15:00.656333",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:15:00.656350",
+      "operation": "save",
+      "stats": {
+        "added": 49,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 49,
+        "total_after": 49,
+        "operation": "initial_import"
+      },
+      "log_file": "fquih_ben_salah_20260103_231459.log",
+      "backup_file": null
+    }
+  ]
+}

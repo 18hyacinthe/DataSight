@@ -1,0 +1,21 @@
+{
+  "zone": "Amizmiz",
+  "created_at": "2026-01-03T23:04:11.115512",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:04:11.115522",
+      "operation": "save",
+      "stats": {
+        "added": 8,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 8,
+        "total_after": 8,
+        "operation": "initial_import"
+      },
+      "log_file": "amizmiz_20260103_230411.log",
+      "backup_file": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "zone": "Tétouan",
+  "created_at": "2026-01-03T23:46:22.440681",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:46:22.440692",
+      "operation": "save",
+      "stats": {
+        "added": 295,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 17,
+        "total_before": 312,
+        "total_after": 295,
+        "operation": "initial_import"
+      },
+      "log_file": "tétouan_20260103_234604.log",
+      "backup_file": null
+    }
+  ]
+}

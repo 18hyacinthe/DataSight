@@ -1,0 +1,17 @@
+[2026-01-03 23:14:55] [INFO] 📝 DataManager initialisé pour: Foum Zguid
+[2026-01-03 23:14:55] [INFO] 🔄 Début de la fusion de 11 nouvelles entrées
+[2026-01-03 23:14:55] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:14:55] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:14:55] [INFO] ============================================================
+[2026-01-03 23:14:55] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:14:55] [INFO] ============================================================
+[2026-01-03 23:14:55] [INFO]    ➕ Nouveaux ajoutés: 11
+[2026-01-03 23:14:55] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:14:55] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:14:55] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:14:55] [INFO]    📊 Total avant: 11
+[2026-01-03 23:14:55] [INFO]    📊 Total après: 11
+[2026-01-03 23:14:55] [INFO] ============================================================
+[2026-01-03 23:14:55] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:14:55] [INFO] 💾 Sauvegardé 11 entrées: data\points_vente_foum_zguid_complet.csv
+[2026-01-03 23:14:55] [INFO] 📜 Historique mis à jour: history\foum_zguid_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:33:44] [INFO] 📝 DataManager initialisé pour: Safi
+[2026-01-03 23:33:44] [INFO] 🔄 Début de la fusion de 228 nouvelles entrées
+[2026-01-03 23:33:44] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:33:44] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:33:52] [INFO] ============================================================
+[2026-01-03 23:33:52] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:33:52] [INFO] ============================================================
+[2026-01-03 23:33:52] [INFO]    ➕ Nouveaux ajoutés: 219
+[2026-01-03 23:33:52] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:33:52] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:33:52] [INFO]    🗑️  Doublons internes supprimés: 9
+[2026-01-03 23:33:52] [INFO]    📊 Total avant: 228
+[2026-01-03 23:33:52] [INFO]    📊 Total après: 219
+[2026-01-03 23:33:52] [INFO] ============================================================
+[2026-01-03 23:33:52] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:33:52] [INFO] 💾 Sauvegardé 219 entrées: data\points_vente_safi_complet.csv
+[2026-01-03 23:33:52] [INFO] 📜 Historique mis à jour: history\safi_history.json

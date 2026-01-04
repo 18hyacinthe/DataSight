@@ -1,0 +1,17 @@
+[2026-01-03 23:24:30] [INFO] 📝 DataManager initialisé pour: Kelaat Sraghna
+[2026-01-03 23:24:30] [INFO] 🔄 Début de la fusion de 41 nouvelles entrées
+[2026-01-03 23:24:30] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:24:30] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:24:30] [INFO] ============================================================
+[2026-01-03 23:24:30] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:24:30] [INFO] ============================================================
+[2026-01-03 23:24:30] [INFO]    ➕ Nouveaux ajoutés: 41
+[2026-01-03 23:24:30] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:24:30] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:24:30] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:24:30] [INFO]    📊 Total avant: 41
+[2026-01-03 23:24:30] [INFO]    📊 Total après: 41
+[2026-01-03 23:24:30] [INFO] ============================================================
+[2026-01-03 23:24:30] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:24:30] [INFO] 💾 Sauvegardé 41 entrées: data\points_vente_kelaat_sraghna_complet.csv
+[2026-01-03 23:24:30] [INFO] 📜 Historique mis à jour: history\kelaat_sraghna_history.json

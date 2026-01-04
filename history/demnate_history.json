@@ -1,0 +1,21 @@
+{
+  "zone": "Demnate",
+  "created_at": "2026-01-03T23:11:39.934699",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:11:39.934706",
+      "operation": "save",
+      "stats": {
+        "added": 2,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 2,
+        "total_after": 2,
+        "operation": "initial_import"
+      },
+      "log_file": "demnate_20260103_231139.log",
+      "backup_file": null
+    }
+  ]
+}

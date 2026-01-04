@@ -1,0 +1,17 @@
+[2026-01-03 23:38:41] [INFO] 📝 DataManager initialisé pour: Sidi Ifni
+[2026-01-03 23:38:41] [INFO] 🔄 Début de la fusion de 45 nouvelles entrées
+[2026-01-03 23:38:41] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:38:41] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:38:42] [INFO] ============================================================
+[2026-01-03 23:38:42] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:38:42] [INFO] ============================================================
+[2026-01-03 23:38:42] [INFO]    ➕ Nouveaux ajoutés: 43
+[2026-01-03 23:38:42] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:38:42] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:38:42] [INFO]    🗑️  Doublons internes supprimés: 2
+[2026-01-03 23:38:42] [INFO]    📊 Total avant: 45
+[2026-01-03 23:38:42] [INFO]    📊 Total après: 43
+[2026-01-03 23:38:42] [INFO] ============================================================
+[2026-01-03 23:38:42] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:38:42] [INFO] 💾 Sauvegardé 43 entrées: data\points_vente_sidi_ifni_complet.csv
+[2026-01-03 23:38:42] [INFO] 📜 Historique mis à jour: history\sidi_ifni_history.json

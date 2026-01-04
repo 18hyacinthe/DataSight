@@ -1,0 +1,17 @@
+[2026-01-03 23:07:28] [INFO] 📝 DataManager initialisé pour: Bni Chiker
+[2026-01-03 23:07:28] [INFO] 🔄 Début de la fusion de 1 nouvelles entrées
+[2026-01-03 23:07:28] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:07:28] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:07:28] [INFO] ============================================================
+[2026-01-03 23:07:28] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:07:28] [INFO] ============================================================
+[2026-01-03 23:07:28] [INFO]    ➕ Nouveaux ajoutés: 1
+[2026-01-03 23:07:28] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:07:28] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:07:28] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:07:28] [INFO]    📊 Total avant: 1
+[2026-01-03 23:07:28] [INFO]    📊 Total après: 1
+[2026-01-03 23:07:28] [INFO] ============================================================
+[2026-01-03 23:07:28] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:07:28] [INFO] 💾 Sauvegardé 1 entrées: data\points_vente_bni_chiker_complet.csv
+[2026-01-03 23:07:28] [INFO] 📜 Historique mis à jour: history\bni_chiker_history.json

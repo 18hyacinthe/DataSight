@@ -1,0 +1,21 @@
+{
+  "zone": "Khouribga",
+  "created_at": "2026-01-03T23:24:47.490409",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:24:47.490417",
+      "operation": "save",
+      "stats": {
+        "added": 92,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 92,
+        "total_after": 92,
+        "operation": "initial_import"
+      },
+      "log_file": "khouribga_20260103_232445.log",
+      "backup_file": null
+    }
+  ]
+}

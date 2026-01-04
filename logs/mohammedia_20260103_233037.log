@@ -1,0 +1,17 @@
+[2026-01-03 23:30:37] [INFO] 📝 DataManager initialisé pour: Mohammedia
+[2026-01-03 23:30:37] [INFO] 🔄 Début de la fusion de 204 nouvelles entrées
+[2026-01-03 23:30:37] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:30:37] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:30:44] [INFO] ============================================================
+[2026-01-03 23:30:44] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:30:44] [INFO] ============================================================
+[2026-01-03 23:30:44] [INFO]    ➕ Nouveaux ajoutés: 198
+[2026-01-03 23:30:44] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:30:44] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:30:44] [INFO]    🗑️  Doublons internes supprimés: 6
+[2026-01-03 23:30:44] [INFO]    📊 Total avant: 204
+[2026-01-03 23:30:44] [INFO]    📊 Total après: 198
+[2026-01-03 23:30:44] [INFO] ============================================================
+[2026-01-03 23:30:44] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:30:44] [INFO] 💾 Sauvegardé 198 entrées: data\points_vente_mohammedia_complet.csv
+[2026-01-03 23:30:44] [INFO] 📜 Historique mis à jour: history\mohammedia_history.json

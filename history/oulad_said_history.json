@@ -1,0 +1,21 @@
+{
+  "zone": "Oulad Said",
+  "created_at": "2026-01-03T23:32:28.737631",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:32:28.737642",
+      "operation": "save",
+      "stats": {
+        "added": 2,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 2,
+        "total_after": 2,
+        "operation": "initial_import"
+      },
+      "log_file": "oulad_said_20260103_233228.log",
+      "backup_file": null
+    }
+  ]
+}

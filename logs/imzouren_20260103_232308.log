@@ -1,0 +1,17 @@
+[2026-01-03 23:23:08] [INFO] 📝 DataManager initialisé pour: Imzouren
+[2026-01-03 23:23:08] [INFO] 🔄 Début de la fusion de 4 nouvelles entrées
+[2026-01-03 23:23:08] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:23:08] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:23:08] [INFO] ============================================================
+[2026-01-03 23:23:08] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:23:08] [INFO] ============================================================
+[2026-01-03 23:23:08] [INFO]    ➕ Nouveaux ajoutés: 4
+[2026-01-03 23:23:08] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:23:08] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:23:08] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:23:08] [INFO]    📊 Total avant: 4
+[2026-01-03 23:23:08] [INFO]    📊 Total après: 4
+[2026-01-03 23:23:08] [INFO] ============================================================
+[2026-01-03 23:23:08] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:23:08] [INFO] 💾 Sauvegardé 4 entrées: data\points_vente_imzouren_complet.csv
+[2026-01-03 23:23:08] [INFO] 📜 Historique mis à jour: history\imzouren_history.json

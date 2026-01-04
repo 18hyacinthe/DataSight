@@ -1,0 +1,17 @@
+[2026-01-03 23:15:07] [INFO] 📝 DataManager initialisé pour: Fès
+[2026-01-03 23:15:07] [INFO] 🔄 Début de la fusion de 3416 nouvelles entrées
+[2026-01-03 23:15:07] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:15:07] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:21:42] [INFO] ============================================================
+[2026-01-03 23:21:42] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:21:42] [INFO] ============================================================
+[2026-01-03 23:21:42] [INFO]    ➕ Nouveaux ajoutés: 3270
+[2026-01-03 23:21:42] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:21:42] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:21:42] [INFO]    🗑️  Doublons internes supprimés: 146
+[2026-01-03 23:21:42] [INFO]    📊 Total avant: 3416
+[2026-01-03 23:21:42] [INFO]    📊 Total après: 3270
+[2026-01-03 23:21:42] [INFO] ============================================================
+[2026-01-03 23:21:42] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:21:42] [INFO] 💾 Sauvegardé 3270 entrées: data\points_vente_fès_complet.csv
+[2026-01-03 23:21:42] [INFO] 📜 Historique mis à jour: history\fès_history.json

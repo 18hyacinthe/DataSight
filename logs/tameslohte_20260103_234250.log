@@ -1,0 +1,17 @@
+[2026-01-03 23:42:50] [INFO] 📝 DataManager initialisé pour: Tameslohte
+[2026-01-03 23:42:50] [INFO] 🔄 Début de la fusion de 25 nouvelles entrées
+[2026-01-03 23:42:50] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:42:50] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:42:50] [INFO] ============================================================
+[2026-01-03 23:42:50] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:42:50] [INFO] ============================================================
+[2026-01-03 23:42:50] [INFO]    ➕ Nouveaux ajoutés: 23
+[2026-01-03 23:42:50] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:42:50] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:42:50] [INFO]    🗑️  Doublons internes supprimés: 2
+[2026-01-03 23:42:50] [INFO]    📊 Total avant: 25
+[2026-01-03 23:42:50] [INFO]    📊 Total après: 23
+[2026-01-03 23:42:50] [INFO] ============================================================
+[2026-01-03 23:42:50] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:42:50] [INFO] 💾 Sauvegardé 23 entrées: data\points_vente_tameslohte_complet.csv
+[2026-01-03 23:42:50] [INFO] 📜 Historique mis à jour: history\tameslohte_history.json

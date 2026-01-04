@@ -1,0 +1,21 @@
+{
+  "zone": "Asilah",
+  "created_at": "2026-01-03T23:05:16.174124",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:05:16.174139",
+      "operation": "save",
+      "stats": {
+        "added": 98,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 15,
+        "total_before": 113,
+        "total_after": 98,
+        "operation": "initial_import"
+      },
+      "log_file": "asilah_20260103_230514.log",
+      "backup_file": null
+    }
+  ]
+}

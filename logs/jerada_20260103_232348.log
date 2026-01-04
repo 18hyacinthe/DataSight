@@ -1,0 +1,17 @@
+[2026-01-03 23:23:48] [INFO] 📝 DataManager initialisé pour: Jerada
+[2026-01-03 23:23:48] [INFO] 🔄 Début de la fusion de 8 nouvelles entrées
+[2026-01-03 23:23:48] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:23:48] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:23:48] [INFO] ============================================================
+[2026-01-03 23:23:48] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:23:48] [INFO] ============================================================
+[2026-01-03 23:23:48] [INFO]    ➕ Nouveaux ajoutés: 8
+[2026-01-03 23:23:48] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:23:48] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:23:48] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:23:48] [INFO]    📊 Total avant: 8
+[2026-01-03 23:23:48] [INFO]    📊 Total après: 8
+[2026-01-03 23:23:48] [INFO] ============================================================
+[2026-01-03 23:23:48] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:23:48] [INFO] 💾 Sauvegardé 8 entrées: data\points_vente_jerada_complet.csv
+[2026-01-03 23:23:48] [INFO] 📜 Historique mis à jour: history\jerada_history.json

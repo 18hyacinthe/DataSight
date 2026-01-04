@@ -1,0 +1,17 @@
+[2026-01-03 23:06:15] [INFO] 📝 DataManager initialisé pour: Azilal
+[2026-01-03 23:06:15] [INFO] 🔄 Début de la fusion de 31 nouvelles entrées
+[2026-01-03 23:06:15] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:06:15] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:06:15] [INFO] ============================================================
+[2026-01-03 23:06:15] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:06:15] [INFO] ============================================================
+[2026-01-03 23:06:15] [INFO]    ➕ Nouveaux ajoutés: 31
+[2026-01-03 23:06:15] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:06:15] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:06:15] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:06:15] [INFO]    📊 Total avant: 31
+[2026-01-03 23:06:15] [INFO]    📊 Total après: 31
+[2026-01-03 23:06:15] [INFO] ============================================================
+[2026-01-03 23:06:15] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:06:15] [INFO] 💾 Sauvegardé 31 entrées: data\points_vente_azilal_complet.csv
+[2026-01-03 23:06:15] [INFO] 📜 Historique mis à jour: history\azilal_history.json

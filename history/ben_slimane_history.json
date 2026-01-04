@@ -1,0 +1,21 @@
+{
+  "zone": "Ben Slimane",
+  "created_at": "2026-01-03T23:06:49.139843",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:06:49.139855",
+      "operation": "save",
+      "stats": {
+        "added": 32,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 32,
+        "total_after": 32,
+        "operation": "initial_import"
+      },
+      "log_file": "ben_slimane_20260103_230648.log",
+      "backup_file": null
+    }
+  ]
+}

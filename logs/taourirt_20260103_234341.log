@@ -1,0 +1,17 @@
+[2026-01-03 23:43:41] [INFO] 📝 DataManager initialisé pour: Taourirt
+[2026-01-03 23:43:41] [INFO] 🔄 Début de la fusion de 77 nouvelles entrées
+[2026-01-03 23:43:41] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:43:41] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:43:42] [INFO] ============================================================
+[2026-01-03 23:43:42] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:43:42] [INFO] ============================================================
+[2026-01-03 23:43:42] [INFO]    ➕ Nouveaux ajoutés: 59
+[2026-01-03 23:43:42] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:43:42] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:43:42] [INFO]    🗑️  Doublons internes supprimés: 18
+[2026-01-03 23:43:42] [INFO]    📊 Total avant: 77
+[2026-01-03 23:43:42] [INFO]    📊 Total après: 59
+[2026-01-03 23:43:42] [INFO] ============================================================
+[2026-01-03 23:43:42] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:43:42] [INFO] 💾 Sauvegardé 59 entrées: data\points_vente_taourirt_complet.csv
+[2026-01-03 23:43:42] [INFO] 📜 Historique mis à jour: history\taourirt_history.json

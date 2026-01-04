@@ -1,0 +1,21 @@
+{
+  "zone": "Al Hoceïma",
+  "created_at": "2026-01-03T23:03:25.395200",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:03:25.395208",
+      "operation": "save",
+      "stats": {
+        "added": 34,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 35,
+        "total_after": 34,
+        "operation": "initial_import"
+      },
+      "log_file": "al_hoceïma_20260103_230324.log",
+      "backup_file": null
+    }
+  ]
+}

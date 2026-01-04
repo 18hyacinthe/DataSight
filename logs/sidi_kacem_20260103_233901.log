@@ -1,0 +1,17 @@
+[2026-01-03 23:39:01] [INFO] 📝 DataManager initialisé pour: Sidi Kacem
+[2026-01-03 23:39:01] [INFO] 🔄 Début de la fusion de 80 nouvelles entrées
+[2026-01-03 23:39:01] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:39:01] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:39:05] [INFO] ============================================================
+[2026-01-03 23:39:05] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:39:05] [INFO] ============================================================
+[2026-01-03 23:39:05] [INFO]    ➕ Nouveaux ajoutés: 79
+[2026-01-03 23:39:05] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:39:05] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:39:05] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:39:05] [INFO]    📊 Total avant: 80
+[2026-01-03 23:39:05] [INFO]    📊 Total après: 79
+[2026-01-03 23:39:05] [INFO] ============================================================
+[2026-01-03 23:39:05] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:39:05] [INFO] 💾 Sauvegardé 79 entrées: data\points_vente_sidi_kacem_complet.csv
+[2026-01-03 23:39:05] [INFO] 📜 Historique mis à jour: history\sidi_kacem_history.json

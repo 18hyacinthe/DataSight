@@ -1,0 +1,17 @@
+[2026-01-03 23:45:22] [INFO] 📝 DataManager initialisé pour: Timahdite
+[2026-01-03 23:45:22] [INFO] 🔄 Début de la fusion de 3 nouvelles entrées
+[2026-01-03 23:45:22] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:45:22] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:45:22] [INFO] ============================================================
+[2026-01-03 23:45:22] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:45:22] [INFO] ============================================================
+[2026-01-03 23:45:22] [INFO]    ➕ Nouveaux ajoutés: 3
+[2026-01-03 23:45:22] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:45:22] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:45:22] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:45:22] [INFO]    📊 Total avant: 3
+[2026-01-03 23:45:22] [INFO]    📊 Total après: 3
+[2026-01-03 23:45:22] [INFO] ============================================================
+[2026-01-03 23:45:22] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:45:22] [INFO] 💾 Sauvegardé 3 entrées: data\points_vente_timahdite_complet.csv
+[2026-01-03 23:45:22] [INFO] 📜 Historique mis à jour: history\timahdite_history.json

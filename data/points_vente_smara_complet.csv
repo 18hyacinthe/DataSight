@@ -1,0 +1,8 @@
+﻿Zone,Nom,Catégorie,Statut,Adresse,Latitude,Longitude,Image,Source
+Smara,Pharmacie Smara صيدلية السمارة,Parapharmacie,Formel,"Avenue Mohamed V شارع الحسن الثاني, Smara السمارة",26.7408247,-11.6754109,icons/pharmacy.png,OSM
+Smara,Pharmacie Faiz صيدلية الفايز,Parapharmacie,Formel,"Avenue Moualy Abdelaziz, Smara السمارة",26.7403876,-11.6741184,icons/pharmacy.png,OSM
+Smara,مخبزة الساقية الحمراء,Boulangerie,Formel,السمارة,26.7367737,-11.6754095,icons/bakery.png,OSM
+Smara,Big Burger,Restaurant,Formel,Big Burger,26.741672,-11.670574,icons/restaurant.png,OSM
+Smara,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,26.741316,-11.6742617,icons/restaurant.png,OSM
+Smara,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,26.7412859,-11.6757259,icons/bakery.png,OSM
+Smara,السوق الصغير بحي الطنطان,Épicerie,Informel,السمارة,26.7367882,-11.6751783,icons/greengrocer.png,OSM

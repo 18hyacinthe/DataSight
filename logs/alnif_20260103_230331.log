@@ -1,0 +1,17 @@
+[2026-01-03 23:03:31] [INFO] 📝 DataManager initialisé pour: Alnif
+[2026-01-03 23:03:31] [INFO] 🔄 Début de la fusion de 12 nouvelles entrées
+[2026-01-03 23:03:31] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:03:31] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:03:31] [INFO] ============================================================
+[2026-01-03 23:03:31] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:03:31] [INFO] ============================================================
+[2026-01-03 23:03:31] [INFO]    ➕ Nouveaux ajoutés: 12
+[2026-01-03 23:03:31] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:03:31] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:03:31] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:03:31] [INFO]    📊 Total avant: 12
+[2026-01-03 23:03:31] [INFO]    📊 Total après: 12
+[2026-01-03 23:03:31] [INFO] ============================================================
+[2026-01-03 23:03:31] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:03:31] [INFO] 💾 Sauvegardé 12 entrées: data\points_vente_alnif_complet.csv
+[2026-01-03 23:03:31] [INFO] 📜 Historique mis à jour: history\alnif_history.json

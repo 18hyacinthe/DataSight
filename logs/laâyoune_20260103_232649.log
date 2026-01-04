@@ -1,0 +1,17 @@
+[2026-01-03 23:26:49] [INFO] 📝 DataManager initialisé pour: Laâyoune
+[2026-01-03 23:26:49] [INFO] 🔄 Début de la fusion de 149 nouvelles entrées
+[2026-01-03 23:26:49] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:26:49] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:26:55] [INFO] ============================================================
+[2026-01-03 23:26:55] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:26:55] [INFO] ============================================================
+[2026-01-03 23:26:55] [INFO]    ➕ Nouveaux ajoutés: 145
+[2026-01-03 23:26:55] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:26:55] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:26:55] [INFO]    🗑️  Doublons internes supprimés: 4
+[2026-01-03 23:26:55] [INFO]    📊 Total avant: 149
+[2026-01-03 23:26:55] [INFO]    📊 Total après: 145
+[2026-01-03 23:26:55] [INFO] ============================================================
+[2026-01-03 23:26:55] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:26:55] [INFO] 💾 Sauvegardé 145 entrées: data\points_vente_laâyoune_complet.csv
+[2026-01-03 23:26:55] [INFO] 📜 Historique mis à jour: history\laâyoune_history.json

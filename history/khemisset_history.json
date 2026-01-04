@@ -1,0 +1,21 @@
+{
+  "zone": "Khemisset",
+  "created_at": "2026-01-03T23:24:41.144349",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:24:41.144360",
+      "operation": "save",
+      "stats": {
+        "added": 69,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 2,
+        "total_before": 71,
+        "total_after": 69,
+        "operation": "initial_import"
+      },
+      "log_file": "khemisset_20260103_232440.log",
+      "backup_file": null
+    }
+  ]
+}

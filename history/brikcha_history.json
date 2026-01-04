@@ -1,0 +1,21 @@
+{
+  "zone": "Brikcha",
+  "created_at": "2026-01-03T23:08:54.024209",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:08:54.024217",
+      "operation": "save",
+      "stats": {
+        "added": 3,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 3,
+        "total_after": 3,
+        "operation": "initial_import"
+      },
+      "log_file": "brikcha_20260103_230854.log",
+      "backup_file": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[2026-01-03 23:47:31] [INFO] 📝 DataManager initialisé pour: Zoumi
+[2026-01-03 23:47:31] [INFO] 🔄 Début de la fusion de 2 nouvelles entrées
+[2026-01-03 23:47:31] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:47:31] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:47:31] [INFO] ============================================================
+[2026-01-03 23:47:31] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:47:31] [INFO] ============================================================
+[2026-01-03 23:47:31] [INFO]    ➕ Nouveaux ajoutés: 2
+[2026-01-03 23:47:31] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:47:31] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:47:31] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:47:31] [INFO]    📊 Total avant: 2
+[2026-01-03 23:47:31] [INFO]    📊 Total après: 2
+[2026-01-03 23:47:31] [INFO] ============================================================
+[2026-01-03 23:47:31] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:47:31] [INFO] 💾 Sauvegardé 2 entrées: data\points_vente_zoumi_complet.csv
+[2026-01-03 23:47:31] [INFO] 📜 Historique mis à jour: history\zoumi_history.json

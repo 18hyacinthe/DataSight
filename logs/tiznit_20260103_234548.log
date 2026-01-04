@@ -1,0 +1,17 @@
+[2026-01-03 23:45:48] [INFO] 📝 DataManager initialisé pour: Tiznit
+[2026-01-03 23:45:48] [INFO] 🔄 Début de la fusion de 59 nouvelles entrées
+[2026-01-03 23:45:48] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:45:48] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:45:49] [INFO] ============================================================
+[2026-01-03 23:45:49] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:45:49] [INFO] ============================================================
+[2026-01-03 23:45:49] [INFO]    ➕ Nouveaux ajoutés: 59
+[2026-01-03 23:45:49] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:45:49] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:45:49] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:45:49] [INFO]    📊 Total avant: 59
+[2026-01-03 23:45:49] [INFO]    📊 Total après: 59
+[2026-01-03 23:45:49] [INFO] ============================================================
+[2026-01-03 23:45:49] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:45:49] [INFO] 💾 Sauvegardé 59 entrées: data\points_vente_tiznit_complet.csv
+[2026-01-03 23:45:49] [INFO] 📜 Historique mis à jour: history\tiznit_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:38:35] [INFO] 📝 DataManager initialisé pour: Sidi Bouknadel
+[2026-01-03 23:38:35] [INFO] 🔄 Début de la fusion de 8 nouvelles entrées
+[2026-01-03 23:38:35] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:38:35] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:38:35] [INFO] ============================================================
+[2026-01-03 23:38:35] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:38:35] [INFO] ============================================================
+[2026-01-03 23:38:35] [INFO]    ➕ Nouveaux ajoutés: 8
+[2026-01-03 23:38:35] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:38:35] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:38:35] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:38:35] [INFO]    📊 Total avant: 8
+[2026-01-03 23:38:35] [INFO]    📊 Total après: 8
+[2026-01-03 23:38:35] [INFO] ============================================================
+[2026-01-03 23:38:35] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:38:35] [INFO] 💾 Sauvegardé 8 entrées: data\points_vente_sidi_bouknadel_complet.csv
+[2026-01-03 23:38:35] [INFO] 📜 Historique mis à jour: history\sidi_bouknadel_history.json

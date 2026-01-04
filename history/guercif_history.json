@@ -1,0 +1,21 @@
+{
+  "zone": "Guercif",
+  "created_at": "2026-01-03T23:22:19.443866",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:22:19.443875",
+      "operation": "save",
+      "stats": {
+        "added": 50,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 50,
+        "total_after": 50,
+        "operation": "initial_import"
+      },
+      "log_file": "guercif_20260103_232219.log",
+      "backup_file": null
+    }
+  ]
+}

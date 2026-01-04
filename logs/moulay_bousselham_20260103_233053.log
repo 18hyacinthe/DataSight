@@ -1,0 +1,17 @@
+[2026-01-03 23:30:53] [INFO] 📝 DataManager initialisé pour: Moulay Bousselham
+[2026-01-03 23:30:53] [INFO] 🔄 Début de la fusion de 31 nouvelles entrées
+[2026-01-03 23:30:53] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:30:53] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:30:53] [INFO] ============================================================
+[2026-01-03 23:30:53] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:30:53] [INFO] ============================================================
+[2026-01-03 23:30:53] [INFO]    ➕ Nouveaux ajoutés: 30
+[2026-01-03 23:30:53] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:30:53] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:30:53] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:30:53] [INFO]    📊 Total avant: 31
+[2026-01-03 23:30:53] [INFO]    📊 Total après: 30
+[2026-01-03 23:30:53] [INFO] ============================================================
+[2026-01-03 23:30:53] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:30:53] [INFO] 💾 Sauvegardé 30 entrées: data\points_vente_moulay_bousselham_complet.csv
+[2026-01-03 23:30:53] [INFO] 📜 Historique mis à jour: history\moulay_bousselham_history.json

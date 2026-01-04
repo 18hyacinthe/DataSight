@@ -1,0 +1,17 @@
+[2026-01-03 23:06:58] [INFO] 📝 DataManager initialisé pour: Berkane
+[2026-01-03 23:06:58] [INFO] 🔄 Début de la fusion de 55 nouvelles entrées
+[2026-01-03 23:06:58] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:06:58] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:06:58] [INFO] ============================================================
+[2026-01-03 23:06:58] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:06:58] [INFO] ============================================================
+[2026-01-03 23:06:58] [INFO]    ➕ Nouveaux ajoutés: 54
+[2026-01-03 23:06:58] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:06:58] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:06:58] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:06:58] [INFO]    📊 Total avant: 55
+[2026-01-03 23:06:58] [INFO]    📊 Total après: 54
+[2026-01-03 23:06:58] [INFO] ============================================================
+[2026-01-03 23:06:58] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:06:58] [INFO] 💾 Sauvegardé 54 entrées: data\points_vente_berkane_complet.csv
+[2026-01-03 23:06:58] [INFO] 📜 Historique mis à jour: history\berkane_history.json

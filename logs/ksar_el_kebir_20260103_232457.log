@@ -1,0 +1,17 @@
+[2026-01-03 23:24:57] [INFO] 📝 DataManager initialisé pour: Ksar El Kebir
+[2026-01-03 23:24:57] [INFO] 🔄 Début de la fusion de 25 nouvelles entrées
+[2026-01-03 23:24:57] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:24:57] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:24:57] [INFO] ============================================================
+[2026-01-03 23:24:57] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:24:57] [INFO] ============================================================
+[2026-01-03 23:24:57] [INFO]    ➕ Nouveaux ajoutés: 25
+[2026-01-03 23:24:57] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:24:57] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:24:57] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:24:57] [INFO]    📊 Total avant: 25
+[2026-01-03 23:24:57] [INFO]    📊 Total après: 25
+[2026-01-03 23:24:57] [INFO] ============================================================
+[2026-01-03 23:24:57] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:24:57] [INFO] 💾 Sauvegardé 25 entrées: data\points_vente_ksar_el_kebir_complet.csv
+[2026-01-03 23:24:57] [INFO] 📜 Historique mis à jour: history\ksar_el_kebir_history.json

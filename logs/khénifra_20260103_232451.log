@@ -1,0 +1,17 @@
+[2026-01-03 23:24:51] [INFO] 📝 DataManager initialisé pour: Khénifra
+[2026-01-03 23:24:51] [INFO] 🔄 Début de la fusion de 49 nouvelles entrées
+[2026-01-03 23:24:51] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:24:51] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:24:52] [INFO] ============================================================
+[2026-01-03 23:24:52] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:24:52] [INFO] ============================================================
+[2026-01-03 23:24:52] [INFO]    ➕ Nouveaux ajoutés: 49
+[2026-01-03 23:24:52] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:24:52] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:24:52] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:24:52] [INFO]    📊 Total avant: 49
+[2026-01-03 23:24:52] [INFO]    📊 Total après: 49
+[2026-01-03 23:24:52] [INFO] ============================================================
+[2026-01-03 23:24:52] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:24:52] [INFO] 💾 Sauvegardé 49 entrées: data\points_vente_khénifra_complet.csv
+[2026-01-03 23:24:52] [INFO] 📜 Historique mis à jour: history\khénifra_history.json

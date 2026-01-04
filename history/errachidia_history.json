@@ -1,0 +1,21 @@
+{
+  "zone": "Errachidia",
+  "created_at": "2026-01-03T23:14:19.017400",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:14:19.017406",
+      "operation": "save",
+      "stats": {
+        "added": 59,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 60,
+        "total_after": 59,
+        "operation": "initial_import"
+      },
+      "log_file": "errachidia_20260103_231418.log",
+      "backup_file": null
+    }
+  ]
+}

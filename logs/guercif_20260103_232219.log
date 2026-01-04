@@ -1,0 +1,17 @@
+[2026-01-03 23:22:19] [INFO] 📝 DataManager initialisé pour: Guercif
+[2026-01-03 23:22:19] [INFO] 🔄 Début de la fusion de 50 nouvelles entrées
+[2026-01-03 23:22:19] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:22:19] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:22:19] [INFO] ============================================================
+[2026-01-03 23:22:19] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:22:19] [INFO] ============================================================
+[2026-01-03 23:22:19] [INFO]    ➕ Nouveaux ajoutés: 50
+[2026-01-03 23:22:19] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:22:19] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:22:19] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:22:19] [INFO]    📊 Total avant: 50
+[2026-01-03 23:22:19] [INFO]    📊 Total après: 50
+[2026-01-03 23:22:19] [INFO] ============================================================
+[2026-01-03 23:22:19] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:22:19] [INFO] 💾 Sauvegardé 50 entrées: data\points_vente_guercif_complet.csv
+[2026-01-03 23:22:19] [INFO] 📜 Historique mis à jour: history\guercif_history.json

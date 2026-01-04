@@ -1,0 +1,21 @@
+{
+  "zone": "Souk Sebt Oulad Nemma",
+  "created_at": "2026-01-03T23:41:56.483618",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:41:56.483628",
+      "operation": "save",
+      "stats": {
+        "added": 4,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 4,
+        "total_after": 4,
+        "operation": "initial_import"
+      },
+      "log_file": "souk_sebt_oulad_nemma_20260103_234156.log",
+      "backup_file": null
+    }
+  ]
+}

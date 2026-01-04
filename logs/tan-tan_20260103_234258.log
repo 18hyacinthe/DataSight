@@ -1,0 +1,17 @@
+[2026-01-03 23:42:58] [INFO] 📝 DataManager initialisé pour: Tan-Tan
+[2026-01-03 23:42:58] [INFO] 🔄 Début de la fusion de 57 nouvelles entrées
+[2026-01-03 23:42:58] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:42:58] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:42:59] [INFO] ============================================================
+[2026-01-03 23:42:59] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:42:59] [INFO] ============================================================
+[2026-01-03 23:42:59] [INFO]    ➕ Nouveaux ajoutés: 53
+[2026-01-03 23:42:59] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:42:59] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:42:59] [INFO]    🗑️  Doublons internes supprimés: 4
+[2026-01-03 23:42:59] [INFO]    📊 Total avant: 57
+[2026-01-03 23:42:59] [INFO]    📊 Total après: 53
+[2026-01-03 23:42:59] [INFO] ============================================================
+[2026-01-03 23:42:59] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:42:59] [INFO] 💾 Sauvegardé 53 entrées: data\points_vente_tan-tan_complet.csv
+[2026-01-03 23:42:59] [INFO] 📜 Historique mis à jour: history\tan-tan_history.json

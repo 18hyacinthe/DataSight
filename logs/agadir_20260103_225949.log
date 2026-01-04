@@ -1,0 +1,17 @@
+[2026-01-03 22:59:49] [INFO] 📝 DataManager initialisé pour: Agadir
+[2026-01-03 22:59:49] [INFO] 🔄 Début de la fusion de 577 nouvelles entrées
+[2026-01-03 22:59:49] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 22:59:49] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:00:10] [INFO] ============================================================
+[2026-01-03 23:00:10] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:00:10] [INFO] ============================================================
+[2026-01-03 23:00:10] [INFO]    ➕ Nouveaux ajoutés: 551
+[2026-01-03 23:00:10] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:00:10] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:00:10] [INFO]    🗑️  Doublons internes supprimés: 26
+[2026-01-03 23:00:10] [INFO]    📊 Total avant: 577
+[2026-01-03 23:00:10] [INFO]    📊 Total après: 551
+[2026-01-03 23:00:10] [INFO] ============================================================
+[2026-01-03 23:00:10] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:00:10] [INFO] 💾 Sauvegardé 551 entrées: data\points_vente_agadir_complet.csv
+[2026-01-03 23:00:10] [INFO] 📜 Historique mis à jour: history\agadir_history.json

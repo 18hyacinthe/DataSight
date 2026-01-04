@@ -1,0 +1,17 @@
+[2026-01-03 23:24:34] [INFO] 📝 DataManager initialisé pour: Kerrouchen
+[2026-01-03 23:24:34] [INFO] 🔄 Début de la fusion de 1 nouvelles entrées
+[2026-01-03 23:24:34] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:24:34] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:24:34] [INFO] ============================================================
+[2026-01-03 23:24:34] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:24:34] [INFO] ============================================================
+[2026-01-03 23:24:34] [INFO]    ➕ Nouveaux ajoutés: 1
+[2026-01-03 23:24:34] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:24:34] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:24:34] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:24:34] [INFO]    📊 Total avant: 1
+[2026-01-03 23:24:34] [INFO]    📊 Total après: 1
+[2026-01-03 23:24:34] [INFO] ============================================================
+[2026-01-03 23:24:34] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:24:34] [INFO] 💾 Sauvegardé 1 entrées: data\points_vente_kerrouchen_complet.csv
+[2026-01-03 23:24:34] [INFO] 📜 Historique mis à jour: history\kerrouchen_history.json

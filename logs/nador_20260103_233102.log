@@ -1,0 +1,17 @@
+[2026-01-03 23:31:02] [INFO] 📝 DataManager initialisé pour: Nador
+[2026-01-03 23:31:02] [INFO] 🔄 Début de la fusion de 151 nouvelles entrées
+[2026-01-03 23:31:02] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:31:02] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:31:06] [INFO] ============================================================
+[2026-01-03 23:31:06] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:31:06] [INFO] ============================================================
+[2026-01-03 23:31:06] [INFO]    ➕ Nouveaux ajoutés: 148
+[2026-01-03 23:31:06] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:31:06] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:31:06] [INFO]    🗑️  Doublons internes supprimés: 3
+[2026-01-03 23:31:06] [INFO]    📊 Total avant: 151
+[2026-01-03 23:31:06] [INFO]    📊 Total après: 148
+[2026-01-03 23:31:06] [INFO] ============================================================
+[2026-01-03 23:31:06] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:31:06] [INFO] 💾 Sauvegardé 148 entrées: data\points_vente_nador_complet.csv
+[2026-01-03 23:31:06] [INFO] 📜 Historique mis à jour: history\nador_history.json

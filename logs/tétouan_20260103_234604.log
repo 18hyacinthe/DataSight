@@ -1,0 +1,17 @@
+[2026-01-03 23:46:04] [INFO] 📝 DataManager initialisé pour: Tétouan
+[2026-01-03 23:46:04] [INFO] 🔄 Début de la fusion de 312 nouvelles entrées
+[2026-01-03 23:46:04] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:46:04] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:46:22] [INFO] ============================================================
+[2026-01-03 23:46:22] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:46:22] [INFO] ============================================================
+[2026-01-03 23:46:22] [INFO]    ➕ Nouveaux ajoutés: 295
+[2026-01-03 23:46:22] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:46:22] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:46:22] [INFO]    🗑️  Doublons internes supprimés: 17
+[2026-01-03 23:46:22] [INFO]    📊 Total avant: 312
+[2026-01-03 23:46:22] [INFO]    📊 Total après: 295
+[2026-01-03 23:46:22] [INFO] ============================================================
+[2026-01-03 23:46:22] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:46:22] [INFO] 💾 Sauvegardé 295 entrées: data\points_vente_tétouan_complet.csv
+[2026-01-03 23:46:22] [INFO] 📜 Historique mis à jour: history\tétouan_history.json

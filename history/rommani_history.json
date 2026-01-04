@@ -1,0 +1,21 @@
+{
+  "zone": "Rommani",
+  "created_at": "2026-01-03T23:33:40.157254",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:33:40.157264",
+      "operation": "save",
+      "stats": {
+        "added": 21,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 21,
+        "total_after": 21,
+        "operation": "initial_import"
+      },
+      "log_file": "rommani_20260103_233340.log",
+      "backup_file": null
+    }
+  ]
+}

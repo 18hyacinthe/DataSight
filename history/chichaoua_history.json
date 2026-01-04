@@ -1,0 +1,21 @@
+{
+  "zone": "Chichaoua",
+  "created_at": "2026-01-03T23:10:56.260478",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:10:56.260487",
+      "operation": "save",
+      "stats": {
+        "added": 16,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 16,
+        "total_after": 16,
+        "operation": "initial_import"
+      },
+      "log_file": "chichaoua_20260103_231056.log",
+      "backup_file": null
+    }
+  ]
+}

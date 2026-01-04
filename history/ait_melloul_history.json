@@ -1,0 +1,21 @@
+{
+  "zone": "Ait Melloul",
+  "created_at": "2026-01-03T23:02:50.123106",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:02:50.123120",
+      "operation": "save",
+      "stats": {
+        "added": 167,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 168,
+        "total_after": 167,
+        "operation": "initial_import"
+      },
+      "log_file": "ait_melloul_20260103_230239.log",
+      "backup_file": null
+    }
+  ]
+}

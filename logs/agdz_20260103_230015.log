@@ -1,0 +1,17 @@
+[2026-01-03 23:00:15] [INFO] 📝 DataManager initialisé pour: Agdz
+[2026-01-03 23:00:15] [INFO] 🔄 Début de la fusion de 26 nouvelles entrées
+[2026-01-03 23:00:15] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:00:15] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:00:15] [INFO] ============================================================
+[2026-01-03 23:00:15] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:00:15] [INFO] ============================================================
+[2026-01-03 23:00:15] [INFO]    ➕ Nouveaux ajoutés: 26
+[2026-01-03 23:00:15] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:00:15] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:00:15] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:00:15] [INFO]    📊 Total avant: 26
+[2026-01-03 23:00:15] [INFO]    📊 Total après: 26
+[2026-01-03 23:00:15] [INFO] ============================================================
+[2026-01-03 23:00:15] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:00:15] [INFO] 💾 Sauvegardé 26 entrées: data\points_vente_agdz_complet.csv
+[2026-01-03 23:00:15] [INFO] 📜 Historique mis à jour: history\agdz_history.json

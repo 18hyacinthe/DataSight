@@ -1,0 +1,21 @@
+{
+  "zone": "Goulmima",
+  "created_at": "2026-01-03T23:21:53.179709",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:21:53.179718",
+      "operation": "save",
+      "stats": {
+        "added": 13,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 14,
+        "total_after": 13,
+        "operation": "initial_import"
+      },
+      "log_file": "goulmima_20260103_232153.log",
+      "backup_file": null
+    }
+  ]
+}

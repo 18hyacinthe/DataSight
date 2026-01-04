@@ -1,0 +1,21 @@
+{
+  "zone": "Skhirat",
+  "created_at": "2026-01-03T23:41:25.658799",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:41:25.658827",
+      "operation": "save",
+      "stats": {
+        "added": 84,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 3,
+        "total_before": 87,
+        "total_after": 84,
+        "operation": "initial_import"
+      },
+      "log_file": "skhirat_20260103_234120.log",
+      "backup_file": null
+    }
+  ]
+}

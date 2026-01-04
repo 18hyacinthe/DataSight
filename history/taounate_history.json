@@ -1,0 +1,21 @@
+{
+  "zone": "Taounate",
+  "created_at": "2026-01-03T23:43:36.373034",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:43:36.373059",
+      "operation": "save",
+      "stats": {
+        "added": 10,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 10,
+        "total_after": 10,
+        "operation": "initial_import"
+      },
+      "log_file": "taounate_20260103_234336.log",
+      "backup_file": null
+    }
+  ]
+}

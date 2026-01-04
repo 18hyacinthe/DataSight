@@ -1,0 +1,21 @@
+{
+  "zone": "Ifrane Atlas Saghir",
+  "created_at": "2026-01-03T23:22:36.312551",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:22:36.312563",
+      "operation": "save",
+      "stats": {
+        "added": 1,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 1,
+        "total_after": 1,
+        "operation": "initial_import"
+      },
+      "log_file": "ifrane_atlas_saghir_20260103_232236.log",
+      "backup_file": null
+    }
+  ]
+}

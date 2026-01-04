@@ -1,0 +1,21 @@
+{
+  "zone": "Ghmate",
+  "created_at": "2026-01-03T23:21:47.930307",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:21:47.930318",
+      "operation": "save",
+      "stats": {
+        "added": 29,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 29,
+        "total_after": 29,
+        "operation": "initial_import"
+      },
+      "log_file": "ghmate_20260103_232147.log",
+      "backup_file": null
+    }
+  ]
+}

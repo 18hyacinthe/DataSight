@@ -1,0 +1,17 @@
+[2026-01-03 23:24:09] [INFO] 📝 DataManager initialisé pour: Karia (Casa)
+[2026-01-03 23:24:09] [INFO] 🔄 Début de la fusion de 72 nouvelles entrées
+[2026-01-03 23:24:09] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:24:09] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:24:10] [INFO] ============================================================
+[2026-01-03 23:24:10] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:24:10] [INFO] ============================================================
+[2026-01-03 23:24:10] [INFO]    ➕ Nouveaux ajoutés: 72
+[2026-01-03 23:24:10] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:24:10] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:24:10] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:24:10] [INFO]    📊 Total avant: 72
+[2026-01-03 23:24:10] [INFO]    📊 Total après: 72
+[2026-01-03 23:24:10] [INFO] ============================================================
+[2026-01-03 23:24:10] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:24:10] [INFO] 💾 Sauvegardé 72 entrées: data\points_vente_karia_(casa)_complet.csv
+[2026-01-03 23:24:10] [INFO] 📜 Historique mis à jour: history\karia_(casa)_history.json

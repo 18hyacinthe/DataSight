@@ -1,0 +1,21 @@
+{
+  "zone": "Echemmaia",
+  "created_at": "2026-01-03T23:13:07.827770",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:13:07.827795",
+      "operation": "save",
+      "stats": {
+        "added": 1313,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 85,
+        "total_before": 1398,
+        "total_after": 1313,
+        "operation": "initial_import"
+      },
+      "log_file": "echemmaia_20260103_231158.log",
+      "backup_file": null
+    }
+  ]
+}

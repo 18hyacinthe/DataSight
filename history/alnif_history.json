@@ -1,0 +1,21 @@
+{
+  "zone": "Alnif",
+  "created_at": "2026-01-03T23:03:31.230273",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:03:31.230279",
+      "operation": "save",
+      "stats": {
+        "added": 12,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 12,
+        "total_after": 12,
+        "operation": "initial_import"
+      },
+      "log_file": "alnif_20260103_230331.log",
+      "backup_file": null
+    }
+  ]
+}

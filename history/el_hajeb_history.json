@@ -1,0 +1,21 @@
+{
+  "zone": "El Hajeb",
+  "created_at": "2026-01-03T23:13:27.178996",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:13:27.179006",
+      "operation": "save",
+      "stats": {
+        "added": 33,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 33,
+        "total_after": 33,
+        "operation": "initial_import"
+      },
+      "log_file": "el_hajeb_20260103_231326.log",
+      "backup_file": null
+    }
+  ]
+}

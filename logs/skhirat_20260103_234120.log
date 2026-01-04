@@ -1,0 +1,17 @@
+[2026-01-03 23:41:20] [INFO] 📝 DataManager initialisé pour: Skhirat
+[2026-01-03 23:41:20] [INFO] 🔄 Début de la fusion de 87 nouvelles entrées
+[2026-01-03 23:41:20] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:41:20] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:41:25] [INFO] ============================================================
+[2026-01-03 23:41:25] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:41:25] [INFO] ============================================================
+[2026-01-03 23:41:25] [INFO]    ➕ Nouveaux ajoutés: 84
+[2026-01-03 23:41:25] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:41:25] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:41:25] [INFO]    🗑️  Doublons internes supprimés: 3
+[2026-01-03 23:41:25] [INFO]    📊 Total avant: 87
+[2026-01-03 23:41:25] [INFO]    📊 Total après: 84
+[2026-01-03 23:41:25] [INFO] ============================================================
+[2026-01-03 23:41:25] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:41:25] [INFO] 💾 Sauvegardé 84 entrées: data\points_vente_skhirat_complet.csv
+[2026-01-03 23:41:25] [INFO] 📜 Historique mis à jour: history\skhirat_history.json

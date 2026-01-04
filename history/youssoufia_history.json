@@ -1,0 +1,21 @@
+{
+  "zone": "Youssoufia",
+  "created_at": "2026-01-03T23:46:27.286450",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:46:27.286459",
+      "operation": "save",
+      "stats": {
+        "added": 23,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 23,
+        "total_after": 23,
+        "operation": "initial_import"
+      },
+      "log_file": "youssoufia_20260103_234627.log",
+      "backup_file": null
+    }
+  ]
+}

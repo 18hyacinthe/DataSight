@@ -1,0 +1,21 @@
+{
+  "zone": "Targuist",
+  "created_at": "2026-01-03T23:43:52.453136",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:43:52.453145",
+      "operation": "save",
+      "stats": {
+        "added": 4,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 4,
+        "total_after": 4,
+        "operation": "initial_import"
+      },
+      "log_file": "targuist_20260103_234352.log",
+      "backup_file": null
+    }
+  ]
+}

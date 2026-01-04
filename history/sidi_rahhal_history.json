@@ -1,0 +1,21 @@
+{
+  "zone": "Sidi Rahhal",
+  "created_at": "2026-01-03T23:40:39.614764",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:40:39.614797",
+      "operation": "save",
+      "stats": {
+        "added": 4,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 4,
+        "total_after": 4,
+        "operation": "initial_import"
+      },
+      "log_file": "sidi_rahhal_20260103_234039.log",
+      "backup_file": null
+    }
+  ]
+}

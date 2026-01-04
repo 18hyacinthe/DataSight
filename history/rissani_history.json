@@ -1,0 +1,21 @@
+{
+  "zone": "Rissani",
+  "created_at": "2026-01-03T23:33:35.738738",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:33:35.738747",
+      "operation": "save",
+      "stats": {
+        "added": 15,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 15,
+        "total_after": 15,
+        "operation": "initial_import"
+      },
+      "log_file": "rissani_20260103_233335.log",
+      "backup_file": null
+    }
+  ]
+}

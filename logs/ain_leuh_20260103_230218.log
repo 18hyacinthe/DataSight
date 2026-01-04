@@ -1,0 +1,17 @@
+[2026-01-03 23:02:18] [INFO] 📝 DataManager initialisé pour: Ain Leuh
+[2026-01-03 23:02:18] [INFO] 🔄 Début de la fusion de 1 nouvelles entrées
+[2026-01-03 23:02:18] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:02:18] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:02:18] [INFO] ============================================================
+[2026-01-03 23:02:18] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:02:18] [INFO] ============================================================
+[2026-01-03 23:02:18] [INFO]    ➕ Nouveaux ajoutés: 1
+[2026-01-03 23:02:18] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:02:18] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:02:18] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:02:18] [INFO]    📊 Total avant: 1
+[2026-01-03 23:02:18] [INFO]    📊 Total après: 1
+[2026-01-03 23:02:18] [INFO] ============================================================
+[2026-01-03 23:02:18] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:02:18] [INFO] 💾 Sauvegardé 1 entrées: data\points_vente_ain_leuh_complet.csv
+[2026-01-03 23:02:18] [INFO] 📜 Historique mis à jour: history\ain_leuh_history.json

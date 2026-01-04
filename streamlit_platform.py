@@ -6,6 +6,16 @@ import yaml
 from yaml.loader import SafeLoader
 import time
 
+# Safe import des zones; fallback si indisponible
+try:
+    from morocco_zones_config import REGIONS, CITIES, REGION_CITIES, SCRAPING_CONFIG, get_cities_by_region, get_all_zones
+except Exception:
+    REGIONS, CITIES, REGION_CITIES, SCRAPING_CONFIG = {}, {}, {}, {}
+    def get_cities_by_region(_):
+        return []
+    def get_all_zones():
+        return []
+
 # --- Configuration de la page ---
 st.set_page_config(
     page_title="DataSight - Plateforme Intelligente",
@@ -157,7 +167,6 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # --- Fonction de chargement des données ---
-@st.cache_data
 def get_available_data_files():
     """Liste tous les fichiers CSV disponibles dans le dossier data/"""
     from pathlib import Path
@@ -173,16 +182,15 @@ def get_available_data_files():
     for file in csv_files:
         zone_name = file.stem.replace("points_vente_", "").replace("_complet", "")
         # Capitaliser et remplacer les tirets par espaces pour l'affichage
-        display_name = zone_name.replace("-", " ").title()
+        display_name = zone_name.replace("-", " ").replace("_", " ").title()
         file_info.append({
-            'file': file,
+            'file': str(file),  # Convertir Path en string pour éviter les erreurs
             'zone_name': zone_name,
             'display_name': display_name
         })
     
     return file_info
 
-@st.cache_data
 def load_selected_data(selected_option):
     """Charge les données selon la sélection: une zone spécifique ou toutes les zones"""
     from pathlib import Path
@@ -232,7 +240,6 @@ def load_selected_data(selected_option):
         empty_df = pd.DataFrame(columns=['Nom', 'Catégorie', 'Latitude', 'Longitude', 'Zone', 'Statut'])
         return empty_df, "Erreur"
 
-@st.cache_data
 def load_data():
     """Fonction de compatibilité - charge les données par défaut (toutes les zones)"""
     return load_selected_data("🌍 Toutes les zones")
@@ -268,12 +275,16 @@ def setup_auth():
     return authenticator
 
 # --- Composants UI ---
-def metric_card(title, value, delta=None, prefix=""):
+def metric_card(title, value, delta=None, prefix="", subtitle=""):
+    subtitle_html = f'<div style="color: #64748b; font-size: 0.75rem; margin-top: 4px;">{subtitle}</div>' if subtitle else ''
+    delta_html = f'<div style="color: #10b981; font-size: 0.875rem; margin-top: 4px;">↑ {delta} cette semaine</div>' if delta else ''
+    
     st.markdown(f"""
     <div class="metric-container">
         <div class="metric-label">{title}</div>
         <div class="metric-value">{prefix}{value}</div>
-        {f'<div style="color: #10b981; font-size: 0.875rem; margin-top: 4px;">↑ {delta} cette semaine</div>' if delta else ''}
+        {subtitle_html}
+        {delta_html}
     </div>
     """, unsafe_allow_html=True)
 
@@ -303,6 +314,11 @@ def main():
             )
             st.write(f"Bienvenue, *{st.session_state['name']}*")
             
+            # Bouton pour vider le cache
+            if st.button("🔄 Actualiser les données", help="Vider le cache et recharger les données"):
+                st.cache_data.clear()
+                st.rerun()
+            
             st.markdown("---")
             menu = st.radio("Navigation", ["Dashboard", "Explorateur de Données", "Carte Interactive", "💬 Assistant IA", "🧪 Labo - Scraping"], label_visibility="collapsed")
             
@@ -311,14 +327,31 @@ def main():
             
             # Filtres uniquement si des données existent
             if not df.empty and 'Zone' in df.columns:
-                zones_list = ["Toutes"] + sorted(df['Zone'].dropna().unique().tolist())
-                selected_zone = st.selectbox("Zone", zones_list)
-                
+                # Mapper zone -> région pour activer le filtre région
+                zone_region_map = {city.lower(): region for region, cities in REGION_CITIES.items() for city in cities} if REGION_CITIES else {}
+                zone_region_map.update({name.lower(): data.get('region') for name, data in CITIES.items()})
+                # Enrichir à partir du df pour les zones non connues du catalogue
+                df['Region'] = df['Zone'].astype(str).str.lower().map(zone_region_map)
+
+                region_options = ["Toutes"] + sorted(REGIONS.keys())
+                selected_region = st.selectbox("Région", region_options)
+
+                # Liste des villes filtrée par région sélectionnée
+                if selected_region != "Toutes":
+                    region_cities = set(get_cities_by_region(selected_region)) if REGION_CITIES else set()
+                    cities_in_data = set(df[df['Region'] == selected_region]['Zone'].dropna().unique().tolist())
+                    city_options = ["Toutes"] + sorted(region_cities.union(cities_in_data))
+                else:
+                    city_options = ["Toutes"] + sorted(df['Zone'].dropna().unique().tolist())
+
+                selected_city = st.selectbox("Ville", city_options)
+
                 categories_list = sorted(df['Catégorie'].unique().tolist()) if 'Catégorie' in df.columns else []
                 selected_cat = st.multiselect("Catégories", categories_list, default=[])
             else:
                 st.info("🔍 Aucune donnée disponible. Lancez un scraping dans '🧪 Labo - Scraping'")
-                selected_zone = "Toutes"
+                selected_region = "Toutes"
+                selected_city = "Toutes"
                 selected_cat = []
             
             st.markdown("---")
@@ -327,8 +360,15 @@ def main():
         # Filtrage
         filtered_df = df.copy()
         if not df.empty:
-            if selected_zone != "Toutes" and 'Zone' in filtered_df.columns:
-                filtered_df = filtered_df[filtered_df['Zone'] == selected_zone]
+            if 'Region' not in filtered_df.columns and 'Zone' in filtered_df.columns:
+                zone_region_map = {city.lower(): region for region, cities in REGION_CITIES.items() for city in cities}
+                zone_region_map.update({name.lower(): data.get('region') for name, data in CITIES.items()})
+                filtered_df['Region'] = filtered_df['Zone'].astype(str).str.lower().map(zone_region_map)
+
+            if 'Region' in filtered_df.columns and 'selected_region' in locals() and selected_region != "Toutes":
+                filtered_df = filtered_df[filtered_df['Region'] == selected_region]
+            if selected_city != "Toutes" and 'Zone' in filtered_df.columns:
+                filtered_df = filtered_df[filtered_df['Zone'] == selected_city]
             if selected_cat and 'Catégorie' in filtered_df.columns:
                 filtered_df = filtered_df[filtered_df['Catégorie'].isin(selected_cat)]
 
@@ -337,34 +377,31 @@ def main():
             st.title("📊 Dashboard Commercial")
             st.markdown("Vue d'ensemble de l'activité et de la distribution des points de vente.")
             
-            # Sélecteur de zone/fichier pour le Dashboard
+            # Charger TOUTES les données globales
             available_files = get_available_data_files()
             
             if available_files:
-                file_options = ["🌍 Toutes les zones"] + [f['display_name'] for f in available_files]
-                
-                col_selector1, col_selector2 = st.columns([2, 3])
-                with col_selector1:
-                    selected_data_source = st.selectbox(
-                        "📍 Sélectionner la zone à analyser",
-                        file_options,
-                        index=0,
-                        help="Choisissez une zone spécifique (ville ou région) ou affichez toutes les données agrégées"
-                    )
-                
-                with col_selector2:
-                    st.info(f"📊 **{len(available_files)} zone(s) disponible(s)** - Scraping via le Labo")
-                
-                st.markdown("---")
-                
-                # Charger les données selon la sélection
-                dashboard_df, dashboard_city = load_selected_data(selected_data_source)
+                # Charger toutes les données (pas de sélecteur)
+                dashboard_df, dashboard_city = load_selected_data("🌍 Toutes les zones")
                 
                 # Appliquer les filtres globaux (sidebar)
                 dashboard_filtered = dashboard_df.copy()
                 if not dashboard_df.empty:
-                    if selected_zone != "Toutes" and 'Zone' in dashboard_filtered.columns:
-                        dashboard_filtered = dashboard_filtered[dashboard_filtered['Zone'] == selected_zone]
+                    # Ajouter la colonne Region si elle n'existe pas
+                    if 'Region' not in dashboard_filtered.columns and 'Zone' in dashboard_filtered.columns:
+                        zone_region_map = {city.lower(): region for region, cities in REGION_CITIES.items() for city in cities}
+                        zone_region_map.update({name.lower(): data.get('region') for name, data in CITIES.items()})
+                        dashboard_filtered['Region'] = dashboard_filtered['Zone'].astype(str).str.lower().map(zone_region_map)
+                    
+                    # Appliquer filtre de région
+                    if selected_region != "Toutes" and 'Region' in dashboard_filtered.columns:
+                        dashboard_filtered = dashboard_filtered[dashboard_filtered['Region'] == selected_region]
+                    
+                    # Appliquer filtre de ville
+                    if selected_city != "Toutes" and 'Zone' in dashboard_filtered.columns:
+                        dashboard_filtered = dashboard_filtered[dashboard_filtered['Zone'] == selected_city]
+                    
+                    # Appliquer filtre de catégories
                     if selected_cat and 'Catégorie' in dashboard_filtered.columns:
                         dashboard_filtered = dashboard_filtered[dashboard_filtered['Catégorie'].isin(selected_cat)]
                 
@@ -375,22 +412,42 @@ def main():
                 filtered_df = pd.DataFrame(columns=['Nom', 'Catégorie', 'Latitude', 'Longitude', 'Zone', 'Statut'])
                 city = "Aucune donnée"
             
-            if not filtered_df.empty:
-                # Metrics Row
+            if filtered_df.empty:
+                st.warning("Aucune donnée disponible pour ces filtres. Changez la région, la ville ou les catégories pour afficher un résultat.")
+            else:
+                # Obtenir les vraies statistiques globales de TOUS les fichiers
+                try:
+                    from data_manager import get_global_stats
+                    global_stats = get_global_stats()
+                    total_zones_global = global_stats['total_zones']
+                    total_points_global = global_stats['total_points']
+                except:
+                    total_zones_global = len(available_files) if available_files else 0
+                    total_points_global = len(df)
+                filtered_points = len(filtered_df)
+                filtered_zones = filtered_df['Zone'].nunique() if 'Zone' in filtered_df.columns else 0
+                filtered_categories = filtered_df['Catégorie'].nunique() if 'Catégorie' in filtered_df.columns else 0
+                filtered_formel = len(filtered_df[filtered_df['Statut']=='Formel']) if 'Statut' in filtered_df.columns else 0
+                pct = (filtered_formel/filtered_points*100) if filtered_points>0 else 0
+
+                global_categories = dashboard_df['Catégorie'].nunique() if 'Catégorie' in dashboard_df.columns else 0
+                global_formel = len(dashboard_df[dashboard_df['Statut']=='Formel']) if 'Statut' in dashboard_df.columns else 0
+                global_pct = (global_formel/len(dashboard_df)*100) if not dashboard_df.empty else 0
+
+                st.markdown("### Résumé de la sélection")
                 col1, col2, col3, col4 = st.columns(4)
                 with col1:
-                    metric_card("Points de Vente Total", f"{len(filtered_df):,}")
+                    metric_card("Points filtrés", f"{filtered_points:,}", subtitle=f"{selected_region} / {selected_city}")
                 with col2:
-                    formel = len(filtered_df[filtered_df['Statut']=='Formel']) if 'Statut' in filtered_df.columns else 0
-                    pct = (formel/len(filtered_df)*100) if len(filtered_df)>0 else 0
-                    metric_card("Taux de Formalité", f"{pct:.1f}%")
+                    metric_card("Taux de Formalité", f"{pct:.1f}%", subtitle="Sélection actuelle")
                 with col3:
-                    metric_card("Zones Couvertes", filtered_df['Zone'].nunique() if 'Zone' in filtered_df.columns else 0)
+                    metric_card("Zones visibles", f"{filtered_zones}", subtitle="Toutes les zones du filtre")
                 with col4:
-                    metric_card("Catégories", filtered_df['Catégorie'].nunique() if 'Catégorie' in filtered_df.columns else 0)
+                    metric_card("Catégories", filtered_categories, subtitle="dans la sélection")
 
                 st.markdown("---")
-                st.markdown("### 📈 Analyse Détaillée")
+                st.markdown(f"### 📈 Analyse Détaillée — {selected_region} / {selected_city}")
+                st.caption(f"Les graphiques ci-dessus reflètent les {filtered_points:,} points filtrés dans cette sélection.")
                 
                 # Charts Row 1
                 c1, c2 = st.columns([2, 1])
@@ -556,11 +613,21 @@ def main():
                 else:
                     display_df = filtered_df
                 
-                # Statistiques rapides
-                col_stat1, col_stat2, col_stat3 = st.columns(3)
+                # Statistiques rapides avec vraies valeurs
+                try:
+                    from data_manager import get_global_stats
+                    global_stats = get_global_stats()
+                    total_global = global_stats['total_points']
+                except:
+                    total_global = len(df)
+                
+                col_stat1, col_stat2, col_stat3, col_stat4 = st.columns(4)
                 col_stat1.metric("📊 Entrées affichées", f"{len(display_df):,}")
-                col_stat2.metric("📂 Total base", f"{len(df):,}")
-                col_stat3.metric("🔍 Filtré", f"{len(filtered_df):,}")
+                col_stat2.metric("📂 Zone sélectionnée", f"{len(filtered_df):,}")
+                col_stat3.metric("🌍 Total global", f"{total_global:,}")
+                coverage = (len(filtered_df) / total_global * 100) if total_global > 0 else 0
+                col_stat4.metric("🎯 Couverture", f"{coverage:.1f}%")
+
                 
                 st.markdown("---")
                 
@@ -989,7 +1056,6 @@ Réponds de manière claire, précise et professionnelle. Utilise des émojis po
             import sys
             sys.path.append('.')
             
-            from morocco_zones_config import get_all_zones, REGIONS, CITIES
             from scraping_orchestrator import ScrapingOrchestrator
             from data_manager import get_global_stats, get_all_zones_history
             
@@ -1010,6 +1076,7 @@ Réponds de manière claire, précise et professionnelle. Utilise des émojis po
                 )
                 
                 selected_zones = []
+                all_city_options = sorted(set(list(CITIES.keys()) + [c for lst in REGION_CITIES.values() for c in lst]))
                 
                 if scraping_mode == "Sélection personnalisée":
                     col1, col2 = st.columns(2)
@@ -1025,9 +1092,12 @@ Réponds de manière claire, précise et professionnelle. Utilise des émojis po
                     
                     with col2:
                         st.markdown("**🏙️ Villes**")
+                        filtered_city_options = all_city_options
+                        if selected_regions:
+                            filtered_city_options = sorted({c for r in selected_regions for c in REGION_CITIES.get(r, [])} or all_city_options)
                         selected_cities = st.multiselect(
                             "Sélectionner les villes",
-                            options=list(CITIES.keys()),
+                            options=filtered_city_options,
                             label_visibility="collapsed"
                         )
                         selected_zones.extend([f"Ville: {c}" for c in selected_cities])
@@ -1037,7 +1107,7 @@ Réponds de manière claire, précise et professionnelle. Utilise des émojis po
                     st.info(f"✅ {len(selected_zones)} régions sélectionnées")
                 
                 elif scraping_mode == "Toutes les villes":
-                    selected_zones = [f"Ville: {c}" for c in CITIES.keys()]
+                    selected_zones = [f"Ville: {c}" for c in all_city_options]
                     st.info(f"✅ {len(selected_zones)} villes sélectionnées")
                 
                 elif scraping_mode == "Tout le Maroc":
@@ -1267,7 +1337,6 @@ Réponds de manière claire, précise et professionnelle. Utilise des émojis po
                 st.markdown("---")
                 st.markdown("### 🔧 Paramètres de scraping")
                 
-                from morocco_zones_config import SCRAPING_CONFIG
                 st.json(SCRAPING_CONFIG)
                 
                 st.markdown("---")

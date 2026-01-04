@@ -1,0 +1,17 @@
+[2026-01-03 23:45:44] [INFO] 📝 DataManager initialisé pour: Tit Mellil
+[2026-01-03 23:45:44] [INFO] 🔄 Début de la fusion de 27 nouvelles entrées
+[2026-01-03 23:45:44] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:45:44] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:45:44] [INFO] ============================================================
+[2026-01-03 23:45:44] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:45:44] [INFO] ============================================================
+[2026-01-03 23:45:44] [INFO]    ➕ Nouveaux ajoutés: 27
+[2026-01-03 23:45:44] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:45:44] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:45:44] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:45:44] [INFO]    📊 Total avant: 27
+[2026-01-03 23:45:44] [INFO]    📊 Total après: 27
+[2026-01-03 23:45:44] [INFO] ============================================================
+[2026-01-03 23:45:44] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:45:44] [INFO] 💾 Sauvegardé 27 entrées: data\points_vente_tit_mellil_complet.csv
+[2026-01-03 23:45:44] [INFO] 📜 Historique mis à jour: history\tit_mellil_history.json

@@ -1,0 +1,21 @@
+{
+  "zone": "Imouzzer Kandar",
+  "created_at": "2026-01-03T23:22:55.063256",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:22:55.063267",
+      "operation": "save",
+      "stats": {
+        "added": 15,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 16,
+        "total_after": 15,
+        "operation": "initial_import"
+      },
+      "log_file": "imouzzer_kandar_20260103_232255.log",
+      "backup_file": null
+    }
+  ]
+}

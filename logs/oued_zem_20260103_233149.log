@@ -1,0 +1,17 @@
+[2026-01-03 23:31:49] [INFO] 📝 DataManager initialisé pour: Oued Zem
+[2026-01-03 23:31:49] [INFO] 🔄 Début de la fusion de 29 nouvelles entrées
+[2026-01-03 23:31:49] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:31:49] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:31:49] [INFO] ============================================================
+[2026-01-03 23:31:49] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:31:49] [INFO] ============================================================
+[2026-01-03 23:31:49] [INFO]    ➕ Nouveaux ajoutés: 29
+[2026-01-03 23:31:49] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:31:49] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:31:49] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:31:49] [INFO]    📊 Total avant: 29
+[2026-01-03 23:31:49] [INFO]    📊 Total après: 29
+[2026-01-03 23:31:49] [INFO] ============================================================
+[2026-01-03 23:31:49] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:31:49] [INFO] 💾 Sauvegardé 29 entrées: data\points_vente_oued_zem_complet.csv
+[2026-01-03 23:31:49] [INFO] 📜 Historique mis à jour: history\oued_zem_history.json

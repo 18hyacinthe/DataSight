@@ -1,0 +1,17 @@
+[2026-01-03 23:25:02] [INFO] 📝 DataManager initialisé pour: Kénitra
+[2026-01-03 23:25:02] [INFO] 🔄 Début de la fusion de 426 nouvelles entrées
+[2026-01-03 23:25:02] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:25:02] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:25:43] [INFO] ============================================================
+[2026-01-03 23:25:43] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:25:43] [INFO] ============================================================
+[2026-01-03 23:25:43] [INFO]    ➕ Nouveaux ajoutés: 422
+[2026-01-03 23:25:43] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:25:43] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:25:43] [INFO]    🗑️  Doublons internes supprimés: 4
+[2026-01-03 23:25:43] [INFO]    📊 Total avant: 426
+[2026-01-03 23:25:43] [INFO]    📊 Total après: 422
+[2026-01-03 23:25:43] [INFO] ============================================================
+[2026-01-03 23:25:43] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:25:43] [INFO] 💾 Sauvegardé 422 entrées: data\points_vente_kénitra_complet.csv
+[2026-01-03 23:25:43] [INFO] 📜 Historique mis à jour: history\kénitra_history.json

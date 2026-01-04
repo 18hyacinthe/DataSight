@@ -1,0 +1,17 @@
+[2026-01-03 23:33:35] [INFO] 📝 DataManager initialisé pour: Rissani
+[2026-01-03 23:33:35] [INFO] 🔄 Début de la fusion de 15 nouvelles entrées
+[2026-01-03 23:33:35] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:33:35] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:33:35] [INFO] ============================================================
+[2026-01-03 23:33:35] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:33:35] [INFO] ============================================================
+[2026-01-03 23:33:35] [INFO]    ➕ Nouveaux ajoutés: 15
+[2026-01-03 23:33:35] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:33:35] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:33:35] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:33:35] [INFO]    📊 Total avant: 15
+[2026-01-03 23:33:35] [INFO]    📊 Total après: 15
+[2026-01-03 23:33:35] [INFO] ============================================================
+[2026-01-03 23:33:35] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:33:35] [INFO] 💾 Sauvegardé 15 entrées: data\points_vente_rissani_complet.csv
+[2026-01-03 23:33:35] [INFO] 📜 Historique mis à jour: history\rissani_history.json

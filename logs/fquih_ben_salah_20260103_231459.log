@@ -1,0 +1,17 @@
+[2026-01-03 23:14:59] [INFO] 📝 DataManager initialisé pour: Fquih Ben Salah
+[2026-01-03 23:14:59] [INFO] 🔄 Début de la fusion de 49 nouvelles entrées
+[2026-01-03 23:14:59] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:14:59] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:15:00] [INFO] ============================================================
+[2026-01-03 23:15:00] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:15:00] [INFO] ============================================================
+[2026-01-03 23:15:00] [INFO]    ➕ Nouveaux ajoutés: 49
+[2026-01-03 23:15:00] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:15:00] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:15:00] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:15:00] [INFO]    📊 Total avant: 49
+[2026-01-03 23:15:00] [INFO]    📊 Total après: 49
+[2026-01-03 23:15:00] [INFO] ============================================================
+[2026-01-03 23:15:00] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:15:00] [INFO] 💾 Sauvegardé 49 entrées: data\points_vente_fquih_ben_salah_complet.csv
+[2026-01-03 23:15:00] [INFO] 📜 Historique mis à jour: history\fquih_ben_salah_history.json

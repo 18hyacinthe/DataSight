@@ -1,0 +1,17 @@
+[2026-01-03 23:42:43] [INFO] 📝 DataManager initialisé pour: Tamanar
+[2026-01-03 23:42:43] [INFO] 🔄 Début de la fusion de 1 nouvelles entrées
+[2026-01-03 23:42:43] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:42:43] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:42:43] [INFO] ============================================================
+[2026-01-03 23:42:43] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:42:43] [INFO] ============================================================
+[2026-01-03 23:42:43] [INFO]    ➕ Nouveaux ajoutés: 1
+[2026-01-03 23:42:43] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:42:43] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:42:43] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:42:43] [INFO]    📊 Total avant: 1
+[2026-01-03 23:42:43] [INFO]    📊 Total après: 1
+[2026-01-03 23:42:43] [INFO] ============================================================
+[2026-01-03 23:42:43] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:42:43] [INFO] 💾 Sauvegardé 1 entrées: data\points_vente_tamanar_complet.csv
+[2026-01-03 23:42:43] [INFO] 📜 Historique mis à jour: history\tamanar_history.json

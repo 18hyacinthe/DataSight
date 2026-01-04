@@ -1,0 +1,21 @@
+{
+  "zone": "Bouarfa",
+  "created_at": "2026-01-03T23:07:40.341373",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:07:40.341387",
+      "operation": "save",
+      "stats": {
+        "added": 13,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 13,
+        "total_after": 13,
+        "operation": "initial_import"
+      },
+      "log_file": "bouarfa_20260103_230740.log",
+      "backup_file": null
+    }
+  ]
+}

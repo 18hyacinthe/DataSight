@@ -1,0 +1,21 @@
+{
+  "zone": "Dar El Kebdani",
+  "created_at": "2026-01-03T23:11:14.760074",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:11:14.760081",
+      "operation": "save",
+      "stats": {
+        "added": 36,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 36,
+        "total_after": 36,
+        "operation": "initial_import"
+      },
+      "log_file": "dar_el_kebdani_20260103_231114.log",
+      "backup_file": null
+    }
+  ]
+}

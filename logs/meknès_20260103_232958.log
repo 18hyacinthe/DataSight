@@ -1,0 +1,17 @@
+[2026-01-03 23:29:58] [INFO] 📝 DataManager initialisé pour: Meknès
+[2026-01-03 23:29:58] [INFO] 🔄 Début de la fusion de 554 nouvelles entrées
+[2026-01-03 23:29:58] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:29:58] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:30:07] [INFO] ============================================================
+[2026-01-03 23:30:07] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:30:07] [INFO] ============================================================
+[2026-01-03 23:30:07] [INFO]    ➕ Nouveaux ajoutés: 549
+[2026-01-03 23:30:07] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:30:07] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:30:07] [INFO]    🗑️  Doublons internes supprimés: 5
+[2026-01-03 23:30:07] [INFO]    📊 Total avant: 554
+[2026-01-03 23:30:07] [INFO]    📊 Total après: 549
+[2026-01-03 23:30:07] [INFO] ============================================================
+[2026-01-03 23:30:07] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:30:07] [INFO] 💾 Sauvegardé 549 entrées: data\points_vente_meknès_complet.csv
+[2026-01-03 23:30:07] [INFO] 📜 Historique mis à jour: history\meknès_history.json

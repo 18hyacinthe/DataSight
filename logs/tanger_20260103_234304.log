@@ -1,0 +1,17 @@
+[2026-01-03 23:43:04] [INFO] 📝 DataManager initialisé pour: Tanger
+[2026-01-03 23:43:04] [INFO] 🔄 Début de la fusion de 880 nouvelles entrées
+[2026-01-03 23:43:04] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:43:04] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:43:31] [INFO] ============================================================
+[2026-01-03 23:43:31] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:43:31] [INFO] ============================================================
+[2026-01-03 23:43:31] [INFO]    ➕ Nouveaux ajoutés: 862
+[2026-01-03 23:43:31] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:43:31] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:43:31] [INFO]    🗑️  Doublons internes supprimés: 18
+[2026-01-03 23:43:31] [INFO]    📊 Total avant: 880
+[2026-01-03 23:43:31] [INFO]    📊 Total après: 862
+[2026-01-03 23:43:31] [INFO] ============================================================
+[2026-01-03 23:43:31] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:43:31] [INFO] 💾 Sauvegardé 862 entrées: data\points_vente_tanger_complet.csv
+[2026-01-03 23:43:31] [INFO] 📜 Historique mis à jour: history\tanger_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:41:42] [INFO] 📝 DataManager initialisé pour: Smara
+[2026-01-03 23:41:42] [INFO] 🔄 Début de la fusion de 7 nouvelles entrées
+[2026-01-03 23:41:42] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:41:42] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:41:42] [INFO] ============================================================
+[2026-01-03 23:41:42] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:41:42] [INFO] ============================================================
+[2026-01-03 23:41:42] [INFO]    ➕ Nouveaux ajoutés: 7
+[2026-01-03 23:41:42] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:41:42] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:41:42] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:41:42] [INFO]    📊 Total avant: 7
+[2026-01-03 23:41:42] [INFO]    📊 Total après: 7
+[2026-01-03 23:41:42] [INFO] ============================================================
+[2026-01-03 23:41:42] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:41:42] [INFO] 💾 Sauvegardé 7 entrées: data\points_vente_smara_complet.csv
+[2026-01-03 23:41:42] [INFO] 📜 Historique mis à jour: history\smara_history.json

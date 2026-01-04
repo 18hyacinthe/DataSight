@@ -1,0 +1,17 @@
+[2026-01-03 23:24:20] [INFO] 📝 DataManager initialisé pour: Kasba Tadla
+[2026-01-03 23:24:20] [INFO] 🔄 Début de la fusion de 32 nouvelles entrées
+[2026-01-03 23:24:20] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:24:20] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:24:20] [INFO] ============================================================
+[2026-01-03 23:24:20] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:24:20] [INFO] ============================================================
+[2026-01-03 23:24:20] [INFO]    ➕ Nouveaux ajoutés: 32
+[2026-01-03 23:24:20] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:24:20] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:24:20] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:24:20] [INFO]    📊 Total avant: 32
+[2026-01-03 23:24:20] [INFO]    📊 Total après: 32
+[2026-01-03 23:24:20] [INFO] ============================================================
+[2026-01-03 23:24:20] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:24:20] [INFO] 💾 Sauvegardé 32 entrées: data\points_vente_kasba_tadla_complet.csv
+[2026-01-03 23:24:20] [INFO] 📜 Historique mis à jour: history\kasba_tadla_history.json

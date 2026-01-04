@@ -1,0 +1,17 @@
+[2026-01-03 23:27:12] [INFO] 📝 DataManager initialisé pour: M'diq
+[2026-01-03 23:27:12] [INFO] 🔄 Début de la fusion de 26 nouvelles entrées
+[2026-01-03 23:27:12] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:27:12] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:27:13] [INFO] ============================================================
+[2026-01-03 23:27:13] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:27:13] [INFO] ============================================================
+[2026-01-03 23:27:13] [INFO]    ➕ Nouveaux ajoutés: 26
+[2026-01-03 23:27:13] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:27:13] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:27:13] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:27:13] [INFO]    📊 Total avant: 26
+[2026-01-03 23:27:13] [INFO]    📊 Total après: 26
+[2026-01-03 23:27:13] [INFO] ============================================================
+[2026-01-03 23:27:13] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:27:13] [INFO] 💾 Sauvegardé 26 entrées: data\points_vente_m'diq_complet.csv
+[2026-01-03 23:27:13] [INFO] 📜 Historique mis à jour: history\m'diq_history.json

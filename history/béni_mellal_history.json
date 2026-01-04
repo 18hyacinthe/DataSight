@@ -1,0 +1,21 @@
+{
+  "zone": "Béni Mellal",
+  "created_at": "2026-01-03T23:09:10.140563",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:09:10.140571",
+      "operation": "save",
+      "stats": {
+        "added": 172,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 173,
+        "total_after": 172,
+        "operation": "initial_import"
+      },
+      "log_file": "béni_mellal_20260103_230903.log",
+      "backup_file": null
+    }
+  ]
+}

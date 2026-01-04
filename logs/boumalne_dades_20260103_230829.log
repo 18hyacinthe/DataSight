@@ -1,0 +1,17 @@
+[2026-01-03 23:08:29] [INFO] 📝 DataManager initialisé pour: Boumalne Dades
+[2026-01-03 23:08:29] [INFO] 🔄 Début de la fusion de 17 nouvelles entrées
+[2026-01-03 23:08:29] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:08:29] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:08:29] [INFO] ============================================================
+[2026-01-03 23:08:29] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:08:29] [INFO] ============================================================
+[2026-01-03 23:08:29] [INFO]    ➕ Nouveaux ajoutés: 17
+[2026-01-03 23:08:29] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:08:29] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:08:29] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:08:29] [INFO]    📊 Total avant: 17
+[2026-01-03 23:08:29] [INFO]    📊 Total après: 17
+[2026-01-03 23:08:29] [INFO] ============================================================
+[2026-01-03 23:08:29] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:08:29] [INFO] 💾 Sauvegardé 17 entrées: data\points_vente_boumalne_dades_complet.csv
+[2026-01-03 23:08:29] [INFO] 📜 Historique mis à jour: history\boumalne_dades_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:29:29] [INFO] 📝 DataManager initialisé pour: Mediouna
+[2026-01-03 23:29:29] [INFO] 🔄 Début de la fusion de 11 nouvelles entrées
+[2026-01-03 23:29:29] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:29:29] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:29:29] [INFO] ============================================================
+[2026-01-03 23:29:29] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:29:29] [INFO] ============================================================
+[2026-01-03 23:29:29] [INFO]    ➕ Nouveaux ajoutés: 11
+[2026-01-03 23:29:29] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:29:29] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:29:29] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:29:29] [INFO]    📊 Total avant: 11
+[2026-01-03 23:29:29] [INFO]    📊 Total après: 11
+[2026-01-03 23:29:29] [INFO] ============================================================
+[2026-01-03 23:29:29] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:29:29] [INFO] 💾 Sauvegardé 11 entrées: data\points_vente_mediouna_complet.csv
+[2026-01-03 23:29:29] [INFO] 📜 Historique mis à jour: history\mediouna_history.json

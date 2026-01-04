@@ -1,0 +1,21 @@
+{
+  "zone": "Martil",
+  "created_at": "2026-01-03T23:29:02.807604",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:29:02.807612",
+      "operation": "save",
+      "stats": {
+        "added": 28,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 28,
+        "total_after": 28,
+        "operation": "initial_import"
+      },
+      "log_file": "martil_20260103_232902.log",
+      "backup_file": null
+    }
+  ]
+}

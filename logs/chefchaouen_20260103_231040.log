@@ -1,0 +1,17 @@
+[2026-01-03 23:10:40] [INFO] 📝 DataManager initialisé pour: Chefchaouen
+[2026-01-03 23:10:40] [INFO] 🔄 Début de la fusion de 269 nouvelles entrées
+[2026-01-03 23:10:40] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:10:40] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:10:51] [INFO] ============================================================
+[2026-01-03 23:10:51] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:10:51] [INFO] ============================================================
+[2026-01-03 23:10:51] [INFO]    ➕ Nouveaux ajoutés: 246
+[2026-01-03 23:10:51] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:10:51] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:10:51] [INFO]    🗑️  Doublons internes supprimés: 23
+[2026-01-03 23:10:51] [INFO]    📊 Total avant: 269
+[2026-01-03 23:10:51] [INFO]    📊 Total après: 246
+[2026-01-03 23:10:51] [INFO] ============================================================
+[2026-01-03 23:10:51] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:10:51] [INFO] 💾 Sauvegardé 246 entrées: data\points_vente_chefchaouen_complet.csv
+[2026-01-03 23:10:51] [INFO] 📜 Historique mis à jour: history\chefchaouen_history.json

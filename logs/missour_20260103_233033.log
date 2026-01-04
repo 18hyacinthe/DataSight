@@ -1,0 +1,17 @@
+[2026-01-03 23:30:33] [INFO] 📝 DataManager initialisé pour: Missour
+[2026-01-03 23:30:33] [INFO] 🔄 Début de la fusion de 3 nouvelles entrées
+[2026-01-03 23:30:33] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:30:33] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:30:33] [INFO] ============================================================
+[2026-01-03 23:30:33] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:30:33] [INFO] ============================================================
+[2026-01-03 23:30:33] [INFO]    ➕ Nouveaux ajoutés: 3
+[2026-01-03 23:30:33] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:30:33] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:30:33] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:30:33] [INFO]    📊 Total avant: 3
+[2026-01-03 23:30:33] [INFO]    📊 Total après: 3
+[2026-01-03 23:30:33] [INFO] ============================================================
+[2026-01-03 23:30:33] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:30:33] [INFO] 💾 Sauvegardé 3 entrées: data\points_vente_missour_complet.csv
+[2026-01-03 23:30:33] [INFO] 📜 Historique mis à jour: history\missour_history.json

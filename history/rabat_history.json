@@ -1,0 +1,21 @@
+{
+  "zone": "Rabat",
+  "created_at": "2026-01-03T23:33:26.856121",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:33:26.856128",
+      "operation": "save",
+      "stats": {
+        "added": 1116,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 67,
+        "total_before": 1183,
+        "total_after": 1116,
+        "operation": "initial_import"
+      },
+      "log_file": "rabat_20260103_233247.log",
+      "backup_file": null
+    }
+  ]
+}

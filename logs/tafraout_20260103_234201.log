@@ -1,0 +1,17 @@
+[2026-01-03 23:42:01] [INFO] 📝 DataManager initialisé pour: Tafraout
+[2026-01-03 23:42:01] [INFO] 🔄 Début de la fusion de 42 nouvelles entrées
+[2026-01-03 23:42:01] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:42:01] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:42:01] [INFO] ============================================================
+[2026-01-03 23:42:01] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:42:01] [INFO] ============================================================
+[2026-01-03 23:42:01] [INFO]    ➕ Nouveaux ajoutés: 37
+[2026-01-03 23:42:01] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:42:01] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:42:01] [INFO]    🗑️  Doublons internes supprimés: 5
+[2026-01-03 23:42:01] [INFO]    📊 Total avant: 42
+[2026-01-03 23:42:01] [INFO]    📊 Total après: 37
+[2026-01-03 23:42:01] [INFO] ============================================================
+[2026-01-03 23:42:01] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:42:01] [INFO] 💾 Sauvegardé 37 entrées: data\points_vente_tafraout_complet.csv
+[2026-01-03 23:42:01] [INFO] 📜 Historique mis à jour: history\tafraout_history.json

@@ -1,0 +1,17 @@
+[2026-01-03 23:04:26] [INFO] 📝 DataManager initialisé pour: Aourir
+[2026-01-03 23:04:26] [INFO] 🔄 Début de la fusion de 8 nouvelles entrées
+[2026-01-03 23:04:26] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:04:26] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:04:26] [INFO] ============================================================
+[2026-01-03 23:04:26] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:04:26] [INFO] ============================================================
+[2026-01-03 23:04:26] [INFO]    ➕ Nouveaux ajoutés: 8
+[2026-01-03 23:04:26] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:04:26] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:04:26] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:04:26] [INFO]    📊 Total avant: 8
+[2026-01-03 23:04:26] [INFO]    📊 Total après: 8
+[2026-01-03 23:04:26] [INFO] ============================================================
+[2026-01-03 23:04:26] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:04:26] [INFO] 💾 Sauvegardé 8 entrées: data\points_vente_aourir_complet.csv
+[2026-01-03 23:04:26] [INFO] 📜 Historique mis à jour: history\aourir_history.json

@@ -1,0 +1,21 @@
+{
+  "zone": "Ait Ourir",
+  "created_at": "2026-01-03T23:02:54.522224",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:02:54.522235",
+      "operation": "save",
+      "stats": {
+        "added": 15,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 15,
+        "total_after": 15,
+        "operation": "initial_import"
+      },
+      "log_file": "ait_ourir_20260103_230254.log",
+      "backup_file": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[2026-01-03 23:30:16] [INFO] 📝 DataManager initialisé pour: Midar
+[2026-01-03 23:30:16] [INFO] 🔄 Début de la fusion de 5 nouvelles entrées
+[2026-01-03 23:30:16] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:30:16] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:30:16] [INFO] ============================================================
+[2026-01-03 23:30:16] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:30:16] [INFO] ============================================================
+[2026-01-03 23:30:16] [INFO]    ➕ Nouveaux ajoutés: 5
+[2026-01-03 23:30:16] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:30:16] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:30:16] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:30:16] [INFO]    📊 Total avant: 5
+[2026-01-03 23:30:16] [INFO]    📊 Total après: 5
+[2026-01-03 23:30:16] [INFO] ============================================================
+[2026-01-03 23:30:16] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:30:16] [INFO] 💾 Sauvegardé 5 entrées: data\points_vente_midar_complet.csv
+[2026-01-03 23:30:16] [INFO] 📜 Historique mis à jour: history\midar_history.json

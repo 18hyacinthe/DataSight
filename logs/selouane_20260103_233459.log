@@ -1,0 +1,17 @@
+[2026-01-03 23:34:59] [INFO] 📝 DataManager initialisé pour: Selouane
+[2026-01-03 23:34:59] [INFO] 🔄 Début de la fusion de 105 nouvelles entrées
+[2026-01-03 23:34:59] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:34:59] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:35:01] [INFO] ============================================================
+[2026-01-03 23:35:01] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:35:01] [INFO] ============================================================
+[2026-01-03 23:35:01] [INFO]    ➕ Nouveaux ajoutés: 102
+[2026-01-03 23:35:01] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:35:01] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:35:01] [INFO]    🗑️  Doublons internes supprimés: 3
+[2026-01-03 23:35:01] [INFO]    📊 Total avant: 105
+[2026-01-03 23:35:01] [INFO]    📊 Total après: 102
+[2026-01-03 23:35:01] [INFO] ============================================================
+[2026-01-03 23:35:01] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:35:01] [INFO] 💾 Sauvegardé 102 entrées: data\points_vente_selouane_complet.csv
+[2026-01-03 23:35:01] [INFO] 📜 Historique mis à jour: history\selouane_history.json

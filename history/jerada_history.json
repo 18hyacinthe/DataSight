@@ -1,0 +1,21 @@
+{
+  "zone": "Jerada",
+  "created_at": "2026-01-03T23:23:48.807915",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:23:48.807923",
+      "operation": "save",
+      "stats": {
+        "added": 8,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 8,
+        "total_after": 8,
+        "operation": "initial_import"
+      },
+      "log_file": "jerada_20260103_232348.log",
+      "backup_file": null
+    }
+  ]
+}

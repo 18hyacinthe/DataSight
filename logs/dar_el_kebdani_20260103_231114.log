@@ -1,0 +1,17 @@
+[2026-01-03 23:11:14] [INFO] 📝 DataManager initialisé pour: Dar El Kebdani
+[2026-01-03 23:11:14] [INFO] 🔄 Début de la fusion de 36 nouvelles entrées
+[2026-01-03 23:11:14] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:11:14] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:11:14] [INFO] ============================================================
+[2026-01-03 23:11:14] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:11:14] [INFO] ============================================================
+[2026-01-03 23:11:14] [INFO]    ➕ Nouveaux ajoutés: 36
+[2026-01-03 23:11:14] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:11:14] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:11:14] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:11:14] [INFO]    📊 Total avant: 36
+[2026-01-03 23:11:14] [INFO]    📊 Total après: 36
+[2026-01-03 23:11:14] [INFO] ============================================================
+[2026-01-03 23:11:14] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:11:14] [INFO] 💾 Sauvegardé 36 entrées: data\points_vente_dar_el_kebdani_complet.csv
+[2026-01-03 23:11:14] [INFO] 📜 Historique mis à jour: history\dar_el_kebdani_history.json

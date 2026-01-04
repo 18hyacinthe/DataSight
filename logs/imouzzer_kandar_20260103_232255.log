@@ -1,0 +1,17 @@
+[2026-01-03 23:22:55] [INFO] 📝 DataManager initialisé pour: Imouzzer Kandar
+[2026-01-03 23:22:55] [INFO] 🔄 Début de la fusion de 16 nouvelles entrées
+[2026-01-03 23:22:55] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:22:55] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:22:55] [INFO] ============================================================
+[2026-01-03 23:22:55] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:22:55] [INFO] ============================================================
+[2026-01-03 23:22:55] [INFO]    ➕ Nouveaux ajoutés: 15
+[2026-01-03 23:22:55] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:22:55] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:22:55] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:22:55] [INFO]    📊 Total avant: 16
+[2026-01-03 23:22:55] [INFO]    📊 Total après: 15
+[2026-01-03 23:22:55] [INFO] ============================================================
+[2026-01-03 23:22:55] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:22:55] [INFO] 💾 Sauvegardé 15 entrées: data\points_vente_imouzzer_kandar_complet.csv
+[2026-01-03 23:22:55] [INFO] 📜 Historique mis à jour: history\imouzzer_kandar_history.json

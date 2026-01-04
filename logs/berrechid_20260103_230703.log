@@ -1,0 +1,17 @@
+[2026-01-03 23:07:03] [INFO] 📝 DataManager initialisé pour: Berrechid
+[2026-01-03 23:07:03] [INFO] 🔄 Début de la fusion de 120 nouvelles entrées
+[2026-01-03 23:07:03] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:07:03] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:07:06] [INFO] ============================================================
+[2026-01-03 23:07:06] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:07:06] [INFO] ============================================================
+[2026-01-03 23:07:06] [INFO]    ➕ Nouveaux ajoutés: 115
+[2026-01-03 23:07:06] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:07:06] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:07:06] [INFO]    🗑️  Doublons internes supprimés: 5
+[2026-01-03 23:07:06] [INFO]    📊 Total avant: 120
+[2026-01-03 23:07:06] [INFO]    📊 Total après: 115
+[2026-01-03 23:07:06] [INFO] ============================================================
+[2026-01-03 23:07:06] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:07:06] [INFO] 💾 Sauvegardé 115 entrées: data\points_vente_berrechid_complet.csv
+[2026-01-03 23:07:06] [INFO] 📜 Historique mis à jour: history\berrechid_history.json

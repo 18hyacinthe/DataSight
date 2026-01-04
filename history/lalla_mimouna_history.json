@@ -1,0 +1,21 @@
+{
+  "zone": "Lalla Mimouna",
+  "created_at": "2026-01-03T23:26:14.262550",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:26:14.262559",
+      "operation": "save",
+      "stats": {
+        "added": 1,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 1,
+        "total_after": 1,
+        "operation": "initial_import"
+      },
+      "log_file": "lalla_mimouna_20260103_232614.log",
+      "backup_file": null
+    }
+  ]
+}

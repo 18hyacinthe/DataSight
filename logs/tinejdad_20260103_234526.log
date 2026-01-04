@@ -1,0 +1,17 @@
+[2026-01-03 23:45:26] [INFO] 📝 DataManager initialisé pour: Tinejdad
+[2026-01-03 23:45:26] [INFO] 🔄 Début de la fusion de 3 nouvelles entrées
+[2026-01-03 23:45:26] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:45:26] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:45:26] [INFO] ============================================================
+[2026-01-03 23:45:26] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:45:26] [INFO] ============================================================
+[2026-01-03 23:45:26] [INFO]    ➕ Nouveaux ajoutés: 3
+[2026-01-03 23:45:26] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:45:26] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:45:26] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:45:26] [INFO]    📊 Total avant: 3
+[2026-01-03 23:45:26] [INFO]    📊 Total après: 3
+[2026-01-03 23:45:26] [INFO] ============================================================
+[2026-01-03 23:45:26] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:45:26] [INFO] 💾 Sauvegardé 3 entrées: data\points_vente_tinejdad_complet.csv
+[2026-01-03 23:45:26] [INFO] 📜 Historique mis à jour: history\tinejdad_history.json

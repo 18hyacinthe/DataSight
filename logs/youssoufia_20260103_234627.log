@@ -1,0 +1,17 @@
+[2026-01-03 23:46:27] [INFO] 📝 DataManager initialisé pour: Youssoufia
+[2026-01-03 23:46:27] [INFO] 🔄 Début de la fusion de 23 nouvelles entrées
+[2026-01-03 23:46:27] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:46:27] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:46:27] [INFO] ============================================================
+[2026-01-03 23:46:27] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:46:27] [INFO] ============================================================
+[2026-01-03 23:46:27] [INFO]    ➕ Nouveaux ajoutés: 23
+[2026-01-03 23:46:27] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:46:27] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:46:27] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:46:27] [INFO]    📊 Total avant: 23
+[2026-01-03 23:46:27] [INFO]    📊 Total après: 23
+[2026-01-03 23:46:27] [INFO] ============================================================
+[2026-01-03 23:46:27] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:46:27] [INFO] 💾 Sauvegardé 23 entrées: data\points_vente_youssoufia_complet.csv
+[2026-01-03 23:46:27] [INFO] 📜 Historique mis à jour: history\youssoufia_history.json

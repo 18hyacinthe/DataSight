@@ -1,0 +1,21 @@
+{
+  "zone": "El Borouj",
+  "created_at": "2026-01-03T23:13:16.875727",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:13:16.875736",
+      "operation": "save",
+      "stats": {
+        "added": 21,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 21,
+        "total_after": 21,
+        "operation": "initial_import"
+      },
+      "log_file": "el_borouj_20260103_231316.log",
+      "backup_file": null
+    }
+  ]
+}

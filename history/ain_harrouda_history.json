@@ -1,0 +1,21 @@
+{
+  "zone": "Ain Harrouda",
+  "created_at": "2026-01-03T23:02:14.697319",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:02:14.697336",
+      "operation": "save",
+      "stats": {
+        "added": 134,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 5,
+        "total_before": 139,
+        "total_after": 134,
+        "operation": "initial_import"
+      },
+      "log_file": "ain_harrouda_20260103_230210.log",
+      "backup_file": null
+    }
+  ]
+}

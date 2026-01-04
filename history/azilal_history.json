@@ -1,0 +1,21 @@
+{
+  "zone": "Azilal",
+  "created_at": "2026-01-03T23:06:15.440947",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:06:15.440957",
+      "operation": "save",
+      "stats": {
+        "added": 31,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 31,
+        "total_after": 31,
+        "operation": "initial_import"
+      },
+      "log_file": "azilal_20260103_230615.log",
+      "backup_file": null
+    }
+  ]
+}

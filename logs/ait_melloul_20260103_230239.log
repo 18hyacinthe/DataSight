@@ -1,0 +1,17 @@
+[2026-01-03 23:02:39] [INFO] 📝 DataManager initialisé pour: Ait Melloul
+[2026-01-03 23:02:39] [INFO] 🔄 Début de la fusion de 168 nouvelles entrées
+[2026-01-03 23:02:39] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:02:39] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:02:50] [INFO] ============================================================
+[2026-01-03 23:02:50] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:02:50] [INFO] ============================================================
+[2026-01-03 23:02:50] [INFO]    ➕ Nouveaux ajoutés: 167
+[2026-01-03 23:02:50] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:02:50] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:02:50] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:02:50] [INFO]    📊 Total avant: 168
+[2026-01-03 23:02:50] [INFO]    📊 Total après: 167
+[2026-01-03 23:02:50] [INFO] ============================================================
+[2026-01-03 23:02:50] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:02:50] [INFO] 💾 Sauvegardé 167 entrées: data\points_vente_ait_melloul_complet.csv
+[2026-01-03 23:02:50] [INFO] 📜 Historique mis à jour: history\ait_melloul_history.json

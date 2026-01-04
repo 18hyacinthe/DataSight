@@ -1,0 +1,17 @@
+[2026-01-03 23:14:22] [INFO] 📝 DataManager initialisé pour: Essaouira
+[2026-01-03 23:14:22] [INFO] 🔄 Début de la fusion de 375 nouvelles entrées
+[2026-01-03 23:14:22] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:14:22] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:14:42] [INFO] ============================================================
+[2026-01-03 23:14:42] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:14:42] [INFO] ============================================================
+[2026-01-03 23:14:42] [INFO]    ➕ Nouveaux ajoutés: 306
+[2026-01-03 23:14:42] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:14:42] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:14:42] [INFO]    🗑️  Doublons internes supprimés: 69
+[2026-01-03 23:14:42] [INFO]    📊 Total avant: 375
+[2026-01-03 23:14:42] [INFO]    📊 Total après: 306
+[2026-01-03 23:14:42] [INFO] ============================================================
+[2026-01-03 23:14:42] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:14:42] [INFO] 💾 Sauvegardé 306 entrées: data\points_vente_essaouira_complet.csv
+[2026-01-03 23:14:42] [INFO] 📜 Historique mis à jour: history\essaouira_history.json

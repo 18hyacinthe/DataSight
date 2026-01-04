@@ -1,0 +1,17 @@
+[2026-01-03 23:43:46] [INFO] 📝 DataManager initialisé pour: Tarfaya
+[2026-01-03 23:43:46] [INFO] 🔄 Début de la fusion de 18 nouvelles entrées
+[2026-01-03 23:43:46] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:43:46] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:43:46] [INFO] ============================================================
+[2026-01-03 23:43:46] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:43:46] [INFO] ============================================================
+[2026-01-03 23:43:46] [INFO]    ➕ Nouveaux ajoutés: 18
+[2026-01-03 23:43:46] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:43:46] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:43:46] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:43:46] [INFO]    📊 Total avant: 18
+[2026-01-03 23:43:46] [INFO]    📊 Total après: 18
+[2026-01-03 23:43:46] [INFO] ============================================================
+[2026-01-03 23:43:46] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:43:46] [INFO] 💾 Sauvegardé 18 entrées: data\points_vente_tarfaya_complet.csv
+[2026-01-03 23:43:47] [INFO] 📜 Historique mis à jour: history\tarfaya_history.json

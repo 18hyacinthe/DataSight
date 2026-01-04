@@ -1,0 +1,17 @@
+[2026-01-03 23:21:47] [INFO] 📝 DataManager initialisé pour: Ghmate
+[2026-01-03 23:21:47] [INFO] 🔄 Début de la fusion de 29 nouvelles entrées
+[2026-01-03 23:21:47] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:21:47] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:21:47] [INFO] ============================================================
+[2026-01-03 23:21:47] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:21:47] [INFO] ============================================================
+[2026-01-03 23:21:47] [INFO]    ➕ Nouveaux ajoutés: 29
+[2026-01-03 23:21:47] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:21:47] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:21:47] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:21:47] [INFO]    📊 Total avant: 29
+[2026-01-03 23:21:47] [INFO]    📊 Total après: 29
+[2026-01-03 23:21:47] [INFO] ============================================================
+[2026-01-03 23:21:47] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:21:47] [INFO] 💾 Sauvegardé 29 entrées: data\points_vente_ghmate_complet.csv
+[2026-01-03 23:21:47] [INFO] 📜 Historique mis à jour: history\ghmate_history.json

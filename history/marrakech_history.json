@@ -1,0 +1,21 @@
+{
+  "zone": "Marrakech",
+  "created_at": "2026-01-03T23:28:55.113258",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:28:55.113265",
+      "operation": "save",
+      "stats": {
+        "added": 1418,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 92,
+        "total_before": 1510,
+        "total_after": 1418,
+        "operation": "initial_import"
+      },
+      "log_file": "marrakech_20260103_232801.log",
+      "backup_file": null
+    }
+  ]
+}

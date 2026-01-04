@@ -1,0 +1,17 @@
+[2026-01-03 23:06:44] [INFO] 📝 DataManager initialisé pour: Ben Guerir
+[2026-01-03 23:06:44] [INFO] 🔄 Début de la fusion de 51 nouvelles entrées
+[2026-01-03 23:06:44] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:06:44] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:06:45] [INFO] ============================================================
+[2026-01-03 23:06:45] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:06:45] [INFO] ============================================================
+[2026-01-03 23:06:45] [INFO]    ➕ Nouveaux ajoutés: 50
+[2026-01-03 23:06:45] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:06:45] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:06:45] [INFO]    🗑️  Doublons internes supprimés: 1
+[2026-01-03 23:06:45] [INFO]    📊 Total avant: 51
+[2026-01-03 23:06:45] [INFO]    📊 Total après: 50
+[2026-01-03 23:06:45] [INFO] ============================================================
+[2026-01-03 23:06:45] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:06:45] [INFO] 💾 Sauvegardé 50 entrées: data\points_vente_ben_guerir_complet.csv
+[2026-01-03 23:06:45] [INFO] 📜 Historique mis à jour: history\ben_guerir_history.json

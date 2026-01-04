@@ -1,0 +1,21 @@
+{
+  "zone": "Ribate El Kheir",
+  "created_at": "2026-01-03T23:33:31.228897",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:33:31.228906",
+      "operation": "save",
+      "stats": {
+        "added": 47,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 47,
+        "total_after": 47,
+        "operation": "initial_import"
+      },
+      "log_file": "ribate_el_kheir_20260103_233330.log",
+      "backup_file": null
+    }
+  ]
+}

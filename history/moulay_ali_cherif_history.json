@@ -1,0 +1,21 @@
+{
+  "zone": "Moulay Ali Cherif",
+  "created_at": "2026-01-03T23:30:49.033310",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:30:49.033321",
+      "operation": "save",
+      "stats": {
+        "added": 13,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 13,
+        "total_after": 13,
+        "operation": "initial_import"
+      },
+      "log_file": "moulay_ali_cherif_20260103_233048.log",
+      "backup_file": null
+    }
+  ]
+}

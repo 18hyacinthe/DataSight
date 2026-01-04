@@ -1,0 +1,17 @@
+[2026-01-03 23:45:13] [INFO] 📝 DataManager initialisé pour: Tiflet
+[2026-01-03 23:45:13] [INFO] 🔄 Début de la fusion de 36 nouvelles entrées
+[2026-01-03 23:45:13] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:45:13] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:45:13] [INFO] ============================================================
+[2026-01-03 23:45:13] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:45:13] [INFO] ============================================================
+[2026-01-03 23:45:13] [INFO]    ➕ Nouveaux ajoutés: 36
+[2026-01-03 23:45:13] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:45:13] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:45:13] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:45:13] [INFO]    📊 Total avant: 36
+[2026-01-03 23:45:13] [INFO]    📊 Total après: 36
+[2026-01-03 23:45:13] [INFO] ============================================================
+[2026-01-03 23:45:13] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:45:13] [INFO] 💾 Sauvegardé 36 entrées: data\points_vente_tiflet_complet.csv
+[2026-01-03 23:45:13] [INFO] 📜 Historique mis à jour: history\tiflet_history.json

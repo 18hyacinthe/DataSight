@@ -1,0 +1,21 @@
+{
+  "zone": "Ouarzazate",
+  "created_at": "2026-01-03T23:31:27.133513",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:31:27.133521",
+      "operation": "save",
+      "stats": {
+        "added": 129,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 4,
+        "total_before": 133,
+        "total_after": 129,
+        "operation": "initial_import"
+      },
+      "log_file": "ouarzazate_20260103_233124.log",
+      "backup_file": null
+    }
+  ]
+}

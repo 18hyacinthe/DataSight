@@ -1,0 +1,17 @@
+[2026-01-03 23:11:04] [INFO] 📝 DataManager initialisé pour: Dakhla
+[2026-01-03 23:11:04] [INFO] 🔄 Début de la fusion de 149 nouvelles entrées
+[2026-01-03 23:11:04] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:11:04] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:11:07] [INFO] ============================================================
+[2026-01-03 23:11:07] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:11:07] [INFO] ============================================================
+[2026-01-03 23:11:07] [INFO]    ➕ Nouveaux ajoutés: 140
+[2026-01-03 23:11:07] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:11:07] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:11:07] [INFO]    🗑️  Doublons internes supprimés: 9
+[2026-01-03 23:11:07] [INFO]    📊 Total avant: 149
+[2026-01-03 23:11:07] [INFO]    📊 Total après: 140
+[2026-01-03 23:11:07] [INFO] ============================================================
+[2026-01-03 23:11:07] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:11:07] [INFO] 💾 Sauvegardé 140 entrées: data\points_vente_dakhla_complet.csv
+[2026-01-03 23:11:07] [INFO] 📜 Historique mis à jour: history\dakhla_history.json

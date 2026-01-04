@@ -1,0 +1,17 @@
+[2026-01-03 23:03:03] [INFO] 📝 DataManager initialisé pour: Ajdir (Fès)
+[2026-01-03 23:03:03] [INFO] 🔄 Début de la fusion de 7 nouvelles entrées
+[2026-01-03 23:03:03] [INFO] ℹ️  Aucune donnée existante
+[2026-01-03 23:03:03] [INFO] 📝 Première importation pour cette zone
+[2026-01-03 23:03:03] [INFO] ============================================================
+[2026-01-03 23:03:03] [INFO] 📊 STATISTIQUES DE FUSION
+[2026-01-03 23:03:03] [INFO] ============================================================
+[2026-01-03 23:03:03] [INFO]    ➕ Nouveaux ajoutés: 7
+[2026-01-03 23:03:03] [INFO]    ✏️  Mis à jour: 0
+[2026-01-03 23:03:03] [INFO]    ⏭️  Ignorés (doublons): 0
+[2026-01-03 23:03:03] [INFO]    🗑️  Doublons internes supprimés: 0
+[2026-01-03 23:03:03] [INFO]    📊 Total avant: 7
+[2026-01-03 23:03:03] [INFO]    📊 Total après: 7
+[2026-01-03 23:03:03] [INFO] ============================================================
+[2026-01-03 23:03:03] [INFO] ℹ️  Pas de fichier existant à sauvegarder
+[2026-01-03 23:03:03] [INFO] 💾 Sauvegardé 7 entrées: data\points_vente_ajdir_(fès)_complet.csv
+[2026-01-03 23:03:03] [INFO] 📜 Historique mis à jour: history\ajdir_(fès)_history.json

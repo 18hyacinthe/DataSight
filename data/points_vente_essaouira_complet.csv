@@ -1,0 +1,307 @@
+﻿Zone,Nom,Catégorie,Statut,Adresse,Latitude,Longitude,Image,Source
+Essaouira,La Petite Perle,Restaurant,Formel,La Petite Perle,31.5124742,-9.7711049,icons/restaurant.png,OSM
+Essaouira,Chez Ben Mostafa,Restaurant,Formel,Chez Ben Mostafa,31.5123454,-9.7719927,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5108633,-9.7723079,icons/restaurant.png,OSM
+Essaouira,Superette Fath,Supermarché,Formel,Superette Fath,31.5031204,-9.7588506,icons/supermarket.png,OSM
+Essaouira,Borj,Parapharmacie,Formel,Borj,31.5029762,-9.7592422,icons/pharmacy.png,OSM
+Essaouira,tobaco,Supérette / Mini-market,Formel,tobaco,31.5072848,-9.7609827,icons/convenience.png,OSM
+Essaouira,La Maison Gourmande,Café,Formel,"lot Borj, Essaouira الصويرة",31.5038705,-9.7582363,icons/cafe.png,OSM
+Essaouira,tobacco,Supérette / Mini-market,Formel,tobacco,31.5016329,-9.7581213,icons/convenience.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5018357,-9.757094,icons/cafe.png,OSM
+Essaouira,Pharmacie Plage صيدلية الشاطئ,Parapharmacie,Formel,Essaouira,31.5054776,-9.76265,icons/pharmacy.png,OSM
+Essaouira,Parapharmacie sans nom,Parapharmacie,Formel,Parapharmacie sans nom,31.5015333,-9.7583785,icons/pharmacy.png,OSM
+Essaouira,Syfax billiards-espresso,Café,Formel,Syfax billiards-espresso,31.5022674,-9.756568,icons/cafe.png,OSM
+Essaouira,legumes,Épicerie,Informel,legumes,31.5019805,-9.7539219,icons/greengrocer.png,OSM
+Essaouira,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,31.5020433,-9.7542829,icons/bakery.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5019473,-9.7540501,icons/convenience.png,OSM
+Essaouira,Kelaa Mgouna,Restaurant,Formel,Kelaa Mgouna,31.5033698,-9.7576946,icons/restaurant.png,OSM
+Essaouira,Les 3 Palmier,Restaurant,Formel,Les 3 Palmier,31.5038451,-9.7585363,icons/restaurant.png,OSM
+Essaouira,Chez bader,Restaurant,Formel,Chez bader,31.5016679,-9.7571799,icons/restaurant.png,OSM
+Essaouira,petite,Restaurant,Formel,petite,31.5023926,-9.7561477,icons/restaurant.png,OSM
+Essaouira,jus/fruit/crepe,Restaurant,Formel,jus/fruit/crepe,31.5020439,-9.7569526,icons/restaurant.png,OSM
+Essaouira,Pharmacie La Mosquée صيدلية المسجد,Parapharmacie,Formel,Essaouira,31.5019629,-9.7571233,icons/pharmacy.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5011843,-9.753472,icons/convenience.png,OSM
+Essaouira,billiard,Café,Formel,billiard,31.5015676,-9.7571233,icons/cafe.png,OSM
+Essaouira,sandwich,Restaurant,Formel,sandwich,31.5052587,-9.7635678,icons/restaurant.png,OSM
+Essaouira,Parapharmacie sans nom,Parapharmacie,Formel,Parapharmacie sans nom,31.5112817,-9.7601672,icons/pharmacy.png,OSM
+Essaouira,Laiterie,Restaurant,Formel,Laiterie,31.5028551,-9.7576006,icons/restaurant.png,OSM
+Essaouira,Chickenroaster,Restaurant,Formel,Chickenroaster,31.5053185,-9.7630662,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5054671,-9.7627868,icons/restaurant.png,OSM
+Essaouira,La Crevette,Restaurant,Formel,La Crevette,31.5051398,-9.763324,icons/restaurant.png,OSM
+Essaouira,Pizza Al Forno,Restaurant,Formel,Pizza Al Forno,31.5053201,-9.762913,icons/restaurant.png,OSM
+Essaouira,Ch`Rif cofe resturant popolar,Café,Formel,Ch`Rif cofe resturant popolar,31.5035114,-9.7621699,icons/cafe.png,OSM
+Essaouira,Châlet de la Plage,Restaurant,Formel,Châlet de la Plage,31.5102867,-9.7699301,icons/restaurant.png,OSM
+Essaouira,tobacco,Supérette / Mini-market,Formel,tobacco,31.5117672,-9.7696251,icons/convenience.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5143322,-9.7634103,icons/restaurant.png,OSM
+Essaouira,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,31.5144168,-9.7632387,icons/greengrocer.png,OSM
+Essaouira,Baashir,Café,Formel,Baashir,31.5117191,-9.7715687,icons/cafe.png,OSM
+Essaouira,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,31.5123475,-9.7659373,icons/bakery.png,OSM
+Essaouira,Chez les Frères عند الإخوة,Restaurant,Formel,الصويرة,31.5146033,-9.771573,icons/restaurant.png,OSM
+Essaouira,La Triskalla,Restaurant,Formel,"Rue Touahen, Essaouira",31.5148342,-9.7715166,icons/restaurant.png,OSM
+Essaouira,darb koutour درب كوتور,Restaurant,Formel,darb koutour درب كوتور,31.513544,-9.7715116,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.513544,-9.768107,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.514417,-9.7673973,icons/restaurant.png,OSM
+Essaouira,Café Océan,Café,Formel,Café Océan,31.5055386,-9.7636202,icons/cafe.png,OSM
+Essaouira,Le Murex,Café,Formel,Le Murex,31.5057712,-9.7636128,icons/cafe.png,OSM
+Essaouira,Les Dunes de la Plage,Restaurant,Formel,Les Dunes de la Plage,31.5053913,-9.7635796,icons/restaurant.png,OSM
+Essaouira,Beach & Friends,Restaurant,Formel,Beach & Friends,31.4972843,-9.7630701,icons/restaurant.png,OSM
+Essaouira,La Petite Algue,Restaurant,Formel,La Petite Algue,31.5040519,-9.7633714,icons/restaurant.png,OSM
+Essaouira,Pharmacie Lalla Amina صيدلية للا أمينة,Parapharmacie,Formel,Essaouira ⵚⵚⵡⵉⵕⴰ الصويرة,31.5134242,-9.761614,icons/pharmacy.png,OSM
+Essaouira,Parapharmacie sans nom,Parapharmacie,Formel,Parapharmacie sans nom,31.5073363,-9.7610029,icons/pharmacy.png,OSM
+Essaouira,Al Khaima الخيمة,Restaurant,Formel,Al Khaima الخيمة,31.5139352,-9.7707996,icons/restaurant.png,OSM
+Essaouira,Mermoz,Restaurant,Formel,Mermoz,31.5138323,-9.7707916,icons/restaurant.png,OSM
+Essaouira,Pharmacie Hamad صيدلية حمد,Parapharmacie,Formel,Essaouira,31.5122164,-9.7709752,icons/pharmacy.png,OSM
+Essaouira,Pharmacie La Kasbah صيدلية القصبة,Parapharmacie,Formel,Essaouira الصويرة,31.5129836,-9.7710801,icons/pharmacy.png,OSM
+Essaouira,Dar Jeeling,Restaurant,Formel,Dar Jeeling,31.513846,-9.7710085,icons/restaurant.png,OSM
+Essaouira,Chez Kherfa,Restaurant,Formel,Avenue Laallouj,31.513764,-9.7710943,icons/restaurant.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.478809,-9.7654831,icons/convenience.png,OSM
+Essaouira,Jimi Hendrix,Restaurant,Formel,Jimi Hendrix,31.480621,-9.7658852,icons/restaurant.png,OSM
+Essaouira,Hanout Cucua Cula,Supérette / Mini-market,Formel,Hanout Cucua Cula,31.5003448,-9.7563849,icons/convenience.png,OSM
+Essaouira,عند يوسف,Restaurant,Formel,عند يوسف,31.5139997,-9.7705657,icons/restaurant.png,OSM
+Essaouira,Pharmacie Al Yamama صيدلية اليمامة,Parapharmacie,Formel,Essaouira الصويرة,31.5199895,-9.7512349,icons/pharmacy.png,OSM
+Essaouira,Il Mare إلماري,Restaurant,Formel,"Rue Yaman زنقة يمان, الصويرة",31.5149334,-9.7719452,icons/restaurant.png,OSM
+Essaouira,La Rencontre,Restaurant,Formel,La Rencontre,31.5145289,-9.7719935,icons/restaurant.png,OSM
+Essaouira,Laachour,Restaurant,Formel,Laachour,31.5118498,-9.7723587,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5149341,-9.7675981,icons/restaurant.png,OSM
+Essaouira,Opera,Restaurant,Formel,Opera,31.5126265,-9.7718468,icons/restaurant.png,OSM
+Essaouira,Pasta Baladin Bab Skala,Restaurant,Formel,Pasta Baladin Bab Skala,31.5146012,-9.772116,icons/restaurant.png,OSM
+Essaouira,M'Riste Jouhar,Restaurant,Formel,M'Riste Jouhar,31.5138639,-9.7717895,icons/restaurant.png,OSM
+Essaouira,La Licorne,Restaurant,Formel,La Licorne,31.5133409,-9.7724803,icons/restaurant.png,OSM
+Essaouira,Le Sirocco,Restaurant,Formel,"Rue Ibn Choud, Essaouira",31.5134623,-9.7720267,icons/restaurant.png,OSM
+Essaouira,Dar Tata,Restaurant,Formel,Dar Tata,31.514439,-9.7676614,icons/restaurant.png,OSM
+Essaouira,Sicilia,Restaurant,Formel,Sicilia,31.5128748,-9.771672,icons/restaurant.png,OSM
+Essaouira,Les Alizes,Restaurant,Formel,Les Alizes,31.513317,-9.7724777,icons/restaurant.png,OSM
+Essaouira,Chez Aladin le Berbere,Restaurant,Formel,Chez Aladin le Berbere,31.5137421,-9.7708766,icons/restaurant.png,OSM
+Essaouira,Le Patio,Restaurant,Formel,Le Patio,31.5130285,-9.7712263,icons/restaurant.png,OSM
+Essaouira,Café de France,Café,Formel,Café de France,31.5126976,-9.7718136,icons/cafe.png,OSM
+Essaouira,Zahra's Grill Restaurant,Restaurant,Formel,"Amira Lalla Meriem, Essaouira الصويرة",31.4991129,-9.7617069,icons/restaurant.png,OSM
+Essaouira,Restaurant Le Glacier,Restaurant,Formel,Restaurant Le Glacier,31.5135109,-9.7707979,icons/restaurant.png,OSM
+Essaouira,L'Océan Vagabond,Restaurant,Formel,L'Océan Vagabond,31.4965536,-9.7633744,icons/restaurant.png,OSM
+Essaouira,The Loft,Restaurant,Formel,The Loft,31.512435,-9.7712232,icons/restaurant.png,OSM
+Essaouira,Café La cloche,Café,Formel,Café La cloche,31.5090692,-9.7562407,icons/cafe.png,OSM
+Essaouira,L'Amiral,Restaurant,Formel,L'Amiral,31.504411,-9.7588066,icons/restaurant.png,OSM
+Essaouira,Mega Loft,Café,Formel,Mega Loft,31.5145561,-9.772059,icons/cafe.png,OSM
+Essaouira,Café Berbere,Café,Formel,Café Berbere,31.5135522,-9.7717723,icons/cafe.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5119234,-9.7556905,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5115585,-9.7715807,icons/cafe.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5115076,-9.7709078,icons/restaurant.png,OSM
+Essaouira,Sweet Clock Literary Cafe,Café,Formel,Sweet Clock Literary Cafe,31.5124354,-9.76379,icons/cafe.png,OSM
+Essaouira,Restaurant du Coeur,Restaurant,Formel,Restaurant du Coeur,31.5124118,-9.7711906,icons/restaurant.png,OSM
+Essaouira,Dar Al Houma,Restaurant,Formel,Dar Al Houma,31.5125827,-9.7712085,icons/restaurant.png,OSM
+Essaouira,Vague bleue,Restaurant,Formel,Vague bleue,31.5131433,-9.7671637,icons/restaurant.png,OSM
+Essaouira,Association féminine de bienfaisance El Khir,Restaurant,Formel,Association féminine de bienfaisance El Khir,31.5147963,-9.7644679,icons/restaurant.png,OSM
+Essaouira,Cafe plus,Café,Formel,"Rue El Khemisset, Essaouira",31.5009305,-9.7564282,icons/cafe.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5051741,-9.7631658,icons/convenience.png,OSM
+Essaouira,Chez Krimo,Restaurant,Formel,Chez Krimo,31.5052779,-9.7631719,icons/restaurant.png,OSM
+Essaouira,Gusto,Restaurant,Formel,Gusto,31.5044358,-9.7629326,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5127612,-9.771452,icons/restaurant.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5128106,-9.7713038,icons/convenience.png,OSM
+Essaouira,Chez Said,Restaurant,Formel,Chez Said,31.5128255,-9.7712877,icons/restaurant.png,OSM
+Essaouira,Le Mogadorien,Restaurant,Formel,Le Mogadorien,31.5122981,-9.7710799,icons/restaurant.png,OSM
+Essaouira,Restaurant Cafe Mogador,Restaurant,Formel,Restaurant Cafe Mogador,31.5050138,-9.7635436,icons/restaurant.png,OSM
+Essaouira,L'Horloge,Restaurant,Formel,L'Horloge,31.5123175,-9.7708562,icons/restaurant.png,OSM
+Essaouira,L'Horloge,Restaurant,Formel,L'Horloge,31.5117149,-9.7703554,icons/restaurant.png,OSM
+Essaouira,Kiosque sans nom,Kiosque,Informel,Kiosque sans nom,31.5107906,-9.7670511,icons/kiosk.png,OSM
+Essaouira,Étoile,Café,Formel,Étoile,31.5041566,-9.7592994,icons/cafe.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5050051,-9.7584559,icons/restaurant.png,OSM
+Essaouira,Beach Hostel,Restaurant,Formel,Beach Hostel,31.5033334,-9.7627434,icons/restaurant.png,OSM
+Essaouira,Platinium,Restaurant,Formel,Platinium,31.5058787,-9.7609557,icons/restaurant.png,OSM
+Essaouira,Pause Cafe,Café,Formel,Pause Cafe,31.5058495,-9.7610845,icons/cafe.png,OSM
+Essaouira,Casa Italia,Restaurant,Formel,Casa Italia,31.5056803,-9.7628641,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.50579,-9.7613339,icons/cafe.png,OSM
+Essaouira,Sahakfé ساحة كفي,Restaurant,Formel,Place Chefchaoueni,31.5123762,-9.7710035,icons/restaurant.png,OSM
+Essaouira,Pharmacie Bouhaira صيدلية البحيرة,Parapharmacie,Formel,"Avenue Allal El Fassi شارع علال الفاسي, Essaouira الصويرة",31.5161079,-9.7569267,icons/pharmacy.png,OSM
+Essaouira,Umia,Restaurant,Formel,Rue De La Skala,31.5134195,-9.7724858,icons/restaurant.png,OSM
+Essaouira,Keltoum,Restaurant,Formel,rue Houmman,31.5129646,-9.7709217,icons/restaurant.png,OSM
+Essaouira,Chaabi Chic,Restaurant,Formel,Chaabi Chic,31.5154383,-9.7680251,icons/restaurant.png,OSM
+Essaouira,Delices et saveurs de mogador,Restaurant,Formel,Rue Boutouil,31.5153832,-9.7682026,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Rue Leopol Sedar Senghor,31.5054433,-9.7568424,icons/restaurant.png,OSM
+Essaouira,Chez Brixi,Restaurant,Formel,صوق جديد,31.5144998,-9.767608,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Avenue du 2 Mars,31.5175261,-9.7592267,icons/restaurant.png,OSM
+Essaouira,d'Orient et d'Ailleurs,Restaurant,Formel,Rue Touahen زنقة الطواحين,31.5146849,-9.7717909,icons/restaurant.png,OSM
+Essaouira,Adwak,Restaurant,Formel,Rue de Tétouan,31.5129204,-9.7711223,icons/restaurant.png,OSM
+Essaouira,Laayoune,Restaurant,Formel,Laayoune,31.5126513,-9.7711973,icons/restaurant.png,OSM
+Essaouira,Miyame,Restaurant,Formel,Miyame,31.5160527,-9.7656499,icons/restaurant.png,OSM
+Essaouira,Lo Sgarbo,Restaurant,Formel,Lo Sgarbo,31.5138262,-9.7707301,icons/restaurant.png,OSM
+Essaouira,La Maison du Cinéma,Restaurant,Formel,La Maison du Cinéma,31.5138022,-9.7711961,icons/restaurant.png,OSM
+Essaouira,L'or vert,Restaurant,Formel,L'or vert,31.5137676,-9.771234,icons/restaurant.png,OSM
+Essaouira,Shadma's,Restaurant,Formel,Shadma's,31.5136857,-9.7709277,icons/restaurant.png,OSM
+Essaouira,Superbe pastilla,Restaurant,Formel,Superbe pastilla,31.5135037,-9.7675211,icons/restaurant.png,OSM
+Essaouira,restaurant libanais,Restaurant,Formel,restaurant libanais,31.5116742,-9.7708654,icons/restaurant.png,OSM
+Essaouira,The Coast,Restaurant,Formel,The Coast,31.5131939,-9.7704741,icons/restaurant.png,OSM
+Essaouira,الحجر الزاوية,Restaurant,Formel,الصويرة,31.5144603,-9.7716274,icons/restaurant.png,OSM
+Essaouira,Chez Yosseuf عند يوسف,Restaurant,Formel,Chez Yosseuf عند يوسف,31.5140431,-9.7706278,icons/restaurant.png,OSM
+Essaouira,LA TABLE BY MADADA,Restaurant,Formel,LA TABLE BY MADADA,31.5116133,-9.7709453,icons/restaurant.png,OSM
+Essaouira,Pharmacie Bab Doukkala صيدلية باب دكالة,Parapharmacie,Formel,Essaouira ⵚⵚⵡⵉⵕⴰ الصويرة,31.5159071,-9.7652952,icons/pharmacy.png,OSM
+Essaouira,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,31.5151764,-9.7668952,icons/bakery.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5007132,-9.7576799,icons/convenience.png,OSM
+Essaouira,El Massira,Parapharmacie,Formel,El Massira,31.5159833,-9.7648725,icons/pharmacy.png,OSM
+Essaouira,Merjam,Restaurant,Formel,Merjam,31.5150845,-9.7687827,icons/restaurant.png,OSM
+Essaouira,Maison d'Art,Restaurant,Formel,Maison d'Art,31.5016776,-9.7581615,icons/restaurant.png,OSM
+Essaouira,Fruits and vegetables,Supérette / Mini-market,Formel,Fruits and vegetables,31.5017738,-9.7581045,icons/convenience.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5014109,-9.7580029,icons/convenience.png,OSM
+Essaouira,Pastisserie La Colombe Blanche,Boulangerie,Formel,Pastisserie La Colombe Blanche,31.5012552,-9.7580228,icons/bakery.png,OSM
+Essaouira,Taverna Bolognese da Maurizio,Restaurant,Formel,Taverna Bolognese da Maurizio,31.514591,-9.7694461,icons/restaurant.png,OSM
+Essaouira,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,31.5147928,-9.7675324,icons/greengrocer.png,OSM
+Essaouira,Chez Salah Grillades,Restaurant,Formel,Chez Salah Grillades,31.5040749,-9.7583241,icons/restaurant.png,OSM
+Essaouira,Pan choc et croissants 1dirham,Boulangerie,Formel,Pan choc et croissants 1dirham,31.514303,-9.7667858,icons/bakery.png,OSM
+Essaouira,Cafe Mekhla,Café,Formel,Cafe Mekhla,31.5070924,-9.7573608,icons/cafe.png,OSM
+Essaouira,Des Reve,Restaurant,Formel,Des Reve,31.5141409,-9.7698011,icons/restaurant.png,OSM
+Essaouira,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,31.5161378,-9.7654577,icons/greengrocer.png,OSM
+Essaouira,Kiosque sans nom,Kiosque,Informel,Kiosque sans nom,31.5154025,-9.7682453,icons/kiosk.png,OSM
+Essaouira,Taraa Essaouira,Café,Formel,Taraa Essaouira,31.5154752,-9.7681243,icons/cafe.png,OSM
+Essaouira,Pharmacie Principale الصيدلية الرئيسية,Parapharmacie,Formel,Essaouira ⵚⵚⵡⵉⵕⴰ الصويرة,31.5151071,-9.7672153,icons/pharmacy.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5140735,-9.7683565,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5127822,-9.7699735,icons/restaurant.png,OSM
+Essaouira,Kiosque sans nom,Kiosque,Informel,Kiosque sans nom,31.514975,-9.7688652,icons/kiosk.png,OSM
+Essaouira,La Roche,Restaurant,Formel,La Roche,31.5154194,-9.768312,icons/restaurant.png,OSM
+Essaouira,Le Marrakech,Restaurant,Formel,Le Marrakech,31.5121979,-9.7720695,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5130171,-9.7671175,icons/cafe.png,OSM
+Essaouira,Tara Cafe,Restaurant,Formel,Rue Boutouil,31.5154054,-9.7681698,icons/restaurant.png,OSM
+Essaouira,les saveurs de ma mére,Restaurant,Formel,les saveurs de ma mére,31.5143151,-9.7694518,icons/restaurant.png,OSM
+Essaouira,L'atelier,Café,Formel,L'atelier,31.5111456,-9.7704895,icons/cafe.png,OSM
+Essaouira,Caravane Cafe,Café,Formel,Caravane Cafe,31.5133033,-9.768719,icons/cafe.png,OSM
+Essaouira,زلفسترو,Restaurant,Formel,الصويرة,31.5142608,-9.7717398,icons/restaurant.png,OSM
+Essaouira,Chez Omar,Restaurant,Formel,Chez Omar,31.5135473,-9.76815,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.496836,-9.7632855,icons/restaurant.png,OSM
+Essaouira,Snap Food,Restaurant,Formel,Snap Food,31.5017947,-9.7577511,icons/restaurant.png,OSM
+Essaouira,مقهى الحرباء,Café,Formel,"زنقة الطواحين, الصويرة",31.5149612,-9.7714605,icons/cafe.png,OSM
+Essaouira,Café Tara,Restaurant,Formel,Taraa,31.5155014,-9.7681239,icons/restaurant.png,OSM
+Essaouira,Chez Miloud,Restaurant,Formel,Avenue De L'Istiqlal,31.5138284,-9.7686731,icons/restaurant.png,OSM
+Essaouira,Côté Crêpes,Restaurant,Formel,Côté Crêpes,31.5041759,-9.7558299,icons/restaurant.png,OSM
+Essaouira,Cheap Grilled Sardines,Restaurant,Formel,Cheap Grilled Sardines,31.5139479,-9.7678368,icons/restaurant.png,OSM
+Essaouira,Restaurante Vegetariano Local,Restaurant,Formel,Rue de Tétouan,31.5126262,-9.7707927,icons/restaurant.png,OSM
+Essaouira,Street food,Café,Formel,Street food,31.5164782,-9.759838,icons/cafe.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5115202,-9.7689811,icons/restaurant.png,OSM
+Essaouira,patachou,Boulangerie,Formel,patachou,31.504543,-9.7554937,icons/bakery.png,OSM
+Essaouira,patesserie Chef driss,Café,Formel,patesserie Chef driss,31.5127191,-9.7716206,icons/cafe.png,OSM
+Essaouira,la rose du sud,Restaurant,Formel,la rose du sud,31.5140026,-9.7709516,icons/restaurant.png,OSM
+Essaouira,O'Bleu Mogador,Restaurant,Formel,O'Bleu Mogador,31.5134688,-9.7666276,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5099168,-9.7743325,icons/restaurant.png,OSM
+Essaouira,Mandala Society,Café,Formel,"Avenue de L'Istiqlal, Essaouira",31.5134601,-9.7690345,icons/cafe.png,OSM
+Essaouira,Good coffee,Café,Formel,Good coffee,31.5076414,-9.7608879,icons/cafe.png,OSM
+Essaouira,Caverne d'Ali Baba,Restaurant,Formel,Caverne d'Ali Baba,31.5134225,-9.7690766,icons/restaurant.png,OSM
+Essaouira,Pastilla,Boulangerie,Formel,Pastilla,31.5129566,-9.7708617,icons/bakery.png,OSM
+Essaouira,Baguette+,Boulangerie,Formel,Baguette+,31.5140707,-9.7670195,icons/bakery.png,OSM
+Essaouira,Restaurant Seafood,Restaurant,Formel,Youseff Al Fassi,31.5113854,-9.7707682,icons/restaurant.png,OSM
+Essaouira,Salma & kaltoum,Restaurant,Formel,Salma & kaltoum,31.5144693,-9.7685225,icons/restaurant.png,OSM
+Essaouira,Pharmacie La Sakala صيدلية السقالة,Parapharmacie,Formel,Essaouira الصويرة,31.5219615,-9.7543919,icons/pharmacy.png,OSM
+Essaouira,café restaurant Teranga,Restaurant,Formel,Chrib Atay شريب أتاي,31.5138684,-9.7709761,icons/restaurant.png,OSM
+Essaouira,Le corail At Latifa,Restaurant,Formel,Chrib Atay شريب أتاي,31.5137654,-9.77102,icons/restaurant.png,OSM
+Essaouira,salon de thé - glaces,Café,Formel,salon de thé - glaces,31.4957194,-9.7524389,icons/cafe.png,OSM
+Essaouira,Yoo Healthy Restaurant,Restaurant,Formel,Yoo Healthy Restaurant,31.5130465,-9.7716519,icons/restaurant.png,OSM
+Essaouira,Chez Ahmed عند أحمد,Restaurant,Formel,Chez Ahmed عند أحمد,31.5143954,-9.7678491,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5123205,-9.7711104,icons/restaurant.png,OSM
+Essaouira,Trees little Birds,Restaurant,Formel,Trees little Birds,31.5150603,-9.768794,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5149412,-9.7690008,icons/restaurant.png,OSM
+Essaouira,AWRIRRTE,Restaurant,Formel,Rue d’Oujda,31.5148701,-9.7691243,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5044603,-9.7554343,icons/cafe.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5154029,-9.7706771,icons/cafe.png,OSM
+Essaouira,Khmissa,Restaurant,Formel,Khmissa,31.5137487,-9.7714346,icons/restaurant.png,OSM
+Essaouira,Sayef,Restaurant,Formel,Sayef,31.5129673,-9.7692409,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.497103,-9.7631482,icons/cafe.png,OSM
+Essaouira,Pharmacie Azlef صيدلية أزلف,Parapharmacie,Formel,Essaouira,31.505743,-9.7583099,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Erraounak صيدلية الرونق,Parapharmacie,Formel,Essaouira,31.4994725,-9.7533725,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Al Moustakbal صيدلية المستقبل,Parapharmacie,Formel,Essaouira,31.4986081,-9.7568228,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Essaouira,Parapharmacie,Formel,Essaouira,31.5032293,-9.757175,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Al Borj,Parapharmacie,Formel,Essaouira,31.5030414,-9.7588374,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Hizam Al Akhdar صيدلية الحزام الأخضر,Parapharmacie,Formel,Essaouira,31.5040498,-9.7543868,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Sidi Magdoul صيدلية سيدي مكدول,Parapharmacie,Formel,Essaouira,31.5089598,-9.7578162,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Populaire الصيدلية الشعبية,Parapharmacie,Formel,Essaouira,31.5074891,-9.7609797,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Chifa صيدلية الشفاء,Parapharmacie,Formel,Essaouira,31.5133596,-9.7550656,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Al Afaq صيدلية الأفاق,Parapharmacie,Formel,Essaouira,31.5086457,-9.7571031,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Tafoukt Al Koubra صيدلية تافوكت الكبرى,Parapharmacie,Formel,Essaouira,31.5163387,-9.7528888,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Najib صيدلية نجيب,Parapharmacie,Formel,Essaouira,31.5113287,-9.759934,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Koutoubia صيدلية كتبية,Parapharmacie,Formel,Essaouira,31.5118156,-9.7575245,icons/pharmacy.png,OSM
+Essaouira,Pharmacie La Gare صيدلية المحطة,Parapharmacie,Formel,Essaouira الصويرة,31.5161531,-9.7601048,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Smimou صيدلية سميمو,Parapharmacie,Formel,Essaouira ⵚⵚⵡⵉⵕⴰ الصويرة,31.5150638,-9.764448,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Mogador صيدلية موكادور,Parapharmacie,Formel,Essaouira الصويرة,31.5166647,-9.7624538,icons/pharmacy.png,OSM
+Essaouira,Pharmacie El Massira صيدلية المسيرة,Parapharmacie,Formel,Essaouira ⵚⵚⵡⵉⵕⴰ الصويرة,31.5142935,-9.7637187,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Mallah Kdim صيدلية ملاح قديم,Parapharmacie,Formel,Essaouira الصويرة,31.5145768,-9.7694615,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Les Dunes صيدلية التلال,Parapharmacie,Formel,"Avenue El Aqaba, Essaouira",31.5141168,-9.7586436,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Ibn Sina صيدلية ابن سينا,Parapharmacie,Formel,Essaouira الصويرة,31.5195945,-9.75607,icons/pharmacy.png,OSM
+Essaouira,Pharmacie Al Haddadah صيدلية الحدادة,Parapharmacie,Formel,Essaouira ⵚⵚⵡⵉⵕⴰ الصويرة,31.5135619,-9.7690238,icons/pharmacy.png,OSM
+Essaouira,Rosa Blanca,Restaurant,Formel,Rosa Blanca,31.5053111,-9.7630949,icons/restaurant.png,OSM
+Essaouira,La Tolérance,Restaurant,Formel,La Tolérance,31.5132733,-9.7705842,icons/restaurant.png,OSM
+Essaouira,Restaurante des Arcades,Restaurant,Formel,Restaurante des Arcades,31.5129462,-9.7697165,icons/restaurant.png,OSM
+Essaouira,Restaurant Baghdad,Restaurant,Formel,Restaurant Baghdad,31.515193,-9.7666581,icons/restaurant.png,OSM
+Essaouira,Snack Attack,Restaurant,Formel,Snack Attack,31.5140815,-9.7634501,icons/restaurant.png,OSM
+Essaouira,Patisserie La Jeunesse,Boulangerie,Formel,Patisserie La Jeunesse,31.5134438,-9.7690579,icons/bakery.png,OSM
+Essaouira,Restaurant Bismillah,Restaurant,Formel,Restaurant Bismillah,31.5143694,-9.7697622,icons/restaurant.png,OSM
+Essaouira,Casa Vera,Restaurant,Formel,Casa Vera,31.5119753,-9.7718069,icons/restaurant.png,OSM
+Essaouira,Taros,Restaurant,Formel,"Place Moulay Hassan درب عبدالله بن ياسين, Essaouira الصويرة",31.5122421,-9.7721515,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5143428,-9.7722615,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,"12 Rue Laalouj, Essaouira 44000, Marruecos",31.5137024,-9.771154,icons/restaurant.png,OSM
+Essaouira,Café Naples,Café,Formel,Café Naples,31.5149979,-9.7618631,icons/cafe.png,OSM
+Essaouira,La Coupole,Restaurant,Formel,Ave. Mohammd V,31.5051299,-9.7635581,icons/restaurant.png,OSM
+Essaouira,local Fried Fish,Restaurant,Formel,local Fried Fish,31.5156822,-9.7648429,icons/restaurant.png,OSM
+Essaouira,Mega Loft,Restaurant,Formel,Mega Loft,31.5132815,-9.7694758,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5016253,-9.7583943,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5148483,-9.7689843,icons/cafe.png,OSM
+Essaouira,Mercato all'aperto,Épicerie,Informel,Mercato all'aperto,31.5237522,-9.7532911,icons/greengrocer.png,OSM
+Essaouira,Café Essaouira,Café,Formel,Café Essaouira,31.5159302,-9.7591899,icons/cafe.png,OSM
+Essaouira,Arabico,Restaurant,Formel,Arabico,31.5131769,-9.7694634,icons/restaurant.png,OSM
+Essaouira,MBeach,Restaurant,Formel,"Boulevard Mohammed V شارع محمد الخامس, Essaouira الصويرة",31.507844,-9.7662173,icons/restaurant.png,OSM
+Essaouira,PickNick Cafè Essaouira,Restaurant,Formel,"Youssef Al Fassi زنقة يوسف الفاسي, Essaouira",31.5116472,-9.7708716,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.513932,-9.7699376,icons/cafe.png,OSM
+Essaouira,La Casa,Restaurant,Formel,La Casa,31.5139157,-9.7699204,icons/restaurant.png,OSM
+Essaouira,Zaytouna,Restaurant,Formel,Zaytouna,31.5140671,-9.7708976,icons/restaurant.png,OSM
+Essaouira,Tajines and more,Restaurant,Formel,Tajines and more,31.5139202,-9.7678731,icons/restaurant.png,OSM
+Essaouira,snack mogador,Restaurant,Formel,snack mogador,31.5139714,-9.7684553,icons/restaurant.png,OSM
+Essaouira,snack mimouna,Restaurant,Formel,snack mimouna,31.5134754,-9.7690071,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5134925,-9.7689974,icons/restaurant.png,OSM
+Essaouira,Mogador Nights,Restaurant,Formel,Mogador Nights,31.5134598,-9.769091,icons/restaurant.png,OSM
+Essaouira,Les 4 Saisons de Magador,Restaurant,Formel,Les 4 Saisons de Magador,31.513126,-9.7695171,icons/restaurant.png,OSM
+Essaouira,Pumpkin,Café,Formel,Pumpkin,31.5133014,-9.769309,icons/cafe.png,OSM
+Essaouira,Zerda Mogador,Restaurant,Formel,Zerda Mogador,31.5137629,-9.7700859,icons/restaurant.png,OSM
+Essaouira,Parapharmacie sans nom,Parapharmacie,Formel,Parapharmacie sans nom,31.5122099,-9.7671345,icons/pharmacy.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5141938,-9.7669194,icons/cafe.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5123854,-9.7675885,icons/restaurant.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5120505,-9.76633,icons/convenience.png,OSM
+Essaouira,La Smala,Restaurant,Formel,La Smala,31.5140966,-9.7722794,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5141271,-9.7722503,icons/cafe.png,OSM
+Essaouira,Restaurant La Licorne,Restaurant,Formel,Restaurant La Licorne,31.5144253,-9.7722272,icons/restaurant.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.5151792,-9.7673479,icons/convenience.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5155318,-9.7683054,icons/cafe.png,OSM
+Essaouira,Moga Style,Café,Formel,Moga Style,31.5105834,-9.7658329,icons/cafe.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5051978,-9.7635663,icons/restaurant.png,OSM
+Essaouira,Supermarché sans nom,Supermarché,Formel,Supermarché sans nom,31.5038513,-9.758377,icons/supermarket.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.5040005,-9.7578615,icons/cafe.png,OSM
+Essaouira,Dar Ayour,Restaurant,Formel,Dar Ayour,31.5126287,-9.7725941,icons/restaurant.png,OSM
+Essaouira,Snap Food,Restaurant,Formel,Snap Food,31.5091655,-9.7580566,icons/restaurant.png,OSM
+Essaouira,Matto,Restaurant,Formel,Matto,31.5091068,-9.7581116,icons/restaurant.png,OSM
+Essaouira,Abdessamad,Restaurant,Formel,Abdessamad,31.506244,-9.7564704,icons/restaurant.png,OSM
+Essaouira,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,31.5026079,-9.7574402,icons/bakery.png,OSM
+Essaouira,Lecheria,Restaurant,Formel,Lecheria,31.4997503,-9.7534223,icons/restaurant.png,OSM
+Essaouira,Boulangerie sans nom,Boulangerie,Formel,Boulangerie sans nom,31.5006265,-9.7564615,icons/bakery.png,OSM
+Essaouira,Pause Coffee,Café,Formel,Pause Coffee,31.5017175,-9.7584596,icons/cafe.png,OSM
+Essaouira,Grillade,Restaurant,Formel,Grillade,31.5076201,-9.7567412,icons/restaurant.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.5051172,-9.7558699,icons/restaurant.png,OSM
+Essaouira,Café sans nom,Café,Formel,Café sans nom,31.507022,-9.7574387,icons/cafe.png,OSM
+Essaouira,Petit déjeuner,Restaurant,Formel,Petit déjeuner,31.5013743,-9.7583327,icons/restaurant.png,OSM
+Essaouira,San Burza,Restaurant,Formel,San Burza,31.5063727,-9.7580457,icons/restaurant.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.4996988,-9.7535066,icons/convenience.png,OSM
+Essaouira,Supérette / Mini-market sans nom,Supérette / Mini-market,Formel,Supérette / Mini-market sans nom,31.4992629,-9.757198,icons/convenience.png,OSM
+Essaouira,Riat Yantiri,Restaurant,Formel,Riat Yantiri,31.5038203,-9.7566237,icons/restaurant.png,OSM
+Essaouira,Lamama Essaouira,Restaurant,Formel,"Place Chrib Atay, 15-16, Rue Laalouj, Essaouira, Marokko",31.5139245,-9.770553,icons/restaurant.png,OSM
+Essaouira,Chez Latifa,Restaurant,Formel,Essaouira الصويرة,31.5127545,-9.7668746,icons/restaurant.png,OSM
+Essaouira,La Campana,Restaurant,Formel,La Campana,31.516987,-9.7651774,icons/restaurant.png,OSM
+Essaouira,L'arôme des Alizés,Restaurant,Formel,L'arôme des Alizés,31.5044455,-9.7575577,icons/restaurant.png,OSM
+Essaouira,BOSCO Seafood Restaurant,Restaurant,Formel,BOSCO Seafood Restaurant,31.503292,-9.7565803,icons/restaurant.png,OSM
+Essaouira,Le Fondouk By Dar l'Oussia,Restaurant,Formel,Mohamed Ben Massoud,31.5112997,-9.7703138,icons/restaurant.png,OSM
+Essaouira,KSOU,Restaurant,Formel,KSOU,31.5120349,-9.7705966,icons/restaurant.png,OSM
+Essaouira,Le P'ti Bistrot,Restaurant,Formel,"lot Azlef, Essaouira الصويرة",31.5045802,-9.755124,icons/restaurant.png,OSM
+Essaouira,Snack la Plage,Restaurant,Formel,Snack la Plage,31.505412,-9.7633306,icons/restaurant.png,OSM
+Essaouira,Café Oasis,Restaurant,Formel,Café Oasis,31.4958699,-9.7548763,icons/restaurant.png,OSM
+Essaouira,Mogador,Supermarché,Formel,Mogador,31.5055329,-9.7631575,icons/supermarket.png,OSM
+Essaouira,Cote Plage,Restaurant,Formel,Cote Plage,31.507934,-9.7661161,icons/restaurant.png,OSM
+Essaouira,L`Ocean,Supermarché,Formel,L`Ocean,31.4990449,-9.7566681,icons/supermarket.png,OSM
+Essaouira,Restaurant de la Baie,Restaurant,Formel,Restaurant de la Baie,31.5070076,-9.7651031,icons/restaurant.png,OSM
+Essaouira,Fanatic,Café,Formel,Fanatic,31.5066658,-9.7646525,icons/cafe.png,OSM
+Essaouira,"fotocopies,papers",Supérette / Mini-market,Formel,"fotocopies,papers",31.5029123,-9.7618196,icons/convenience.png,OSM
+Essaouira,Souk Jedid صوق جديد,Épicerie,Informel,Souk Jedid صوق جديد,31.5143256,-9.7680106,icons/greengrocer.png,OSM
+Essaouira,Afriquia أفريقيا,Supérette / Mini-market,Formel,Afriquia أفريقيا,31.5071143,-9.7610181,icons/convenience.png,OSM
+Essaouira,Épicerie sans nom,Épicerie,Informel,Épicerie sans nom,31.5144484,-9.7681539,icons/greengrocer.png,OSM
+Essaouira,Carrefour,Supermarché,Formel,Carrefour,31.4957252,-9.7520643,icons/supermarket.png,OSM
+Essaouira,Aswak Assalam,Supermarché,Formel,Aswak Assalam,31.5245584,-9.7541636,icons/supermarket.png,OSM
+Essaouira,Restaurant sans nom,Restaurant,Formel,Restaurant sans nom,31.4955042,-9.7613575,icons/restaurant.png,OSM

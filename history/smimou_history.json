@@ -1,0 +1,21 @@
+{
+  "zone": "Smimou",
+  "created_at": "2026-01-03T23:41:46.857179",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:41:46.857190",
+      "operation": "save",
+      "stats": {
+        "added": 2,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 0,
+        "total_before": 2,
+        "total_after": 2,
+        "operation": "initial_import"
+      },
+      "log_file": "smimou_20260103_234146.log",
+      "backup_file": null
+    }
+  ]
+}

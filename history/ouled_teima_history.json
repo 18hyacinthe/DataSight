@@ -1,0 +1,21 @@
+{
+  "zone": "Ouled Teima",
+  "created_at": "2026-01-03T23:32:33.264089",
+  "updates": [
+    {
+      "timestamp": "2026-01-03T23:32:33.264098",
+      "operation": "save",
+      "stats": {
+        "added": 43,
+        "updated": 0,
+        "ignored": 0,
+        "duplicates_removed": 1,
+        "total_before": 44,
+        "total_after": 43,
+        "operation": "initial_import"
+      },
+      "log_file": "ouled_teima_20260103_233232.log",
+      "backup_file": null
+    }
+  ]
+}
